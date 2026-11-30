@@ -3,8 +3,10 @@ import hashlib
 import json
 import os
 import sys
+import threading
 import time
 import traceback
+from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 
@@ -16,6 +18,38 @@ from buildchecker.fullcheck import full_check
 
 ROOT = Path('/course').resolve()
 ROLE = os.environ['E14_ROLE']
+
+
+class Metrics:
+    def __init__(self):
+        self.lock = threading.Lock()
+        self.totals = {}
+        self.duration = 0.0
+
+    def observe(self, result, elapsed):
+        with self.lock:
+            self.totals[result] = self.totals.get(result, 0) + 1
+            self.duration += elapsed
+
+    def render(self):
+        with self.lock:
+            lines = ['# TYPE lab_jobs_total counter']
+            lines += [f'lab_jobs_total{{role="{ROLE}",result="{key}"}} {value}'
+                      for key, value in sorted(self.totals.items())]
+            lines += ['# TYPE lab_job_duration_seconds summary',
+                      f'lab_job_duration_seconds_count{{role="{ROLE}"}} {sum(self.totals.values())}',
+                      f'lab_job_duration_seconds_sum{{role="{ROLE}"}} {self.duration:.6f}']
+        return ('\n'.join(lines) + '\n').encode()
+
+
+METRICS = Metrics()
+
+
+def log_event(event, level, data, **fields):
+    entry = {'timestamp': datetime.now(timezone.utc).isoformat(), 'service': ROLE,
+             'level': level, 'event': event, 'stage': ROLE,
+             'job_id': data.get('job_id'), 'trace_id': data.get('trace_id'), **fields}
+    print(json.dumps(entry, ensure_ascii=False), flush=True)
 
 # The host clones the snapshot directories before the services read them. When
 # the container user differs from the workspace owner (CI runs the services as
@@ -123,10 +157,10 @@ def run(data):
 
 
 class Handler(BaseHTTPRequestHandler):
-    def reply(self, code, data):
-        body = (json.dumps(data, ensure_ascii=False) + '\n').encode()
+    def reply(self, code, data, content_type='application/json'):
+        body = data if isinstance(data, bytes) else (json.dumps(data, ensure_ascii=False) + '\n').encode()
         self.send_response(code)
-        self.send_header('Content-Type', 'application/json')
+        self.send_header('Content-Type', content_type)
         self.send_header('Content-Length', str(len(body)))
         self.end_headers()
         self.wfile.write(body)
@@ -134,6 +168,8 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path == '/health':
             self.reply(200, {'status': 'ok', 'role': ROLE})
+        elif self.path == '/metrics':
+            self.reply(200, METRICS.render(), 'text/plain; version=0.0.4; charset=utf-8')
         else:
             self.reply(404, {'error': 'NOT_FOUND'})
 
@@ -149,16 +185,19 @@ class Handler(BaseHTTPRequestHandler):
                 raise ValueError('Invalid request size')
             data = json.loads(self.rfile.read(length))
             result = run(data)
-            print(json.dumps({'role': ROLE, 'job_id': data.get('job_id'),
-                              'trace_id': data.get('trace_id'), 'status': 'SUCCEEDED',
-                              'elapsed_ms': round((time.monotonic()-start)*1000)}), flush=True)
+            elapsed = time.monotonic() - start
+            METRICS.observe('SUCCEEDED', elapsed)
+            log_event('job_finished', 'INFO', data, status='SUCCEEDED', result='SUCCEEDED',
+                      attempts=1, duration_ms=round(elapsed * 1000))
             self.reply(200, result)
         except Exception as exc:
             traceback.print_exc()
             code = 'TIMEOUT' if 'TIMED_OUT' in str(exc) else type(exc).__name__.upper()
-            print(json.dumps({'role': ROLE, 'job_id': data.get('job_id'),
-                              'trace_id': data.get('trace_id'), 'status': 'FAILED',
-                              'error_code': code, 'elapsed_ms': round((time.monotonic()-start)*1000)}), flush=True)
+            result_state = 'TIMED_OUT' if code == 'TIMEOUT' else 'FAILED'
+            elapsed = time.monotonic() - start
+            METRICS.observe(result_state, elapsed)
+            log_event('job_finished', 'ERROR', data, status='FAILED', result=result_state,
+                      error_code=code, attempts=1, duration_ms=round(elapsed * 1000))
             self.reply(422, {'status': 'FAILED', 'role': ROLE, 'error_code': code, 'error': str(exc)})
 
 
