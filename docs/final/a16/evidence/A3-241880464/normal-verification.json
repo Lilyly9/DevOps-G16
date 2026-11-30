@@ -1,0 +1,14 @@
+{
+  "job_id": "job-c0394805fa7e486b91905f25323b8085",
+  "trace_id": "trace-821670c9c60a45bd8b6b14f6a5cedd9d",
+  "target": "e7414083c4f1760cb234f96a9d75f2d0255e3f57",
+  "report_sha256": "1139dafae7fff923c29729c523b4fd4e43d6cf63be6aa1eeb420684451527451",
+  "artifact_count": 189,
+  "stages": [
+    "draft",
+    "full-check",
+    "incremental-check",
+    "repair",
+    "recheck"
+  ]
+}

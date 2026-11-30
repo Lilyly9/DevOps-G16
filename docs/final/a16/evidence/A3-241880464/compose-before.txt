@@ -1,0 +1,8 @@
+NAME                                   IMAGE                                            COMMAND                  SERVICE        CREATED         STATUS                   PORTS
+a16-final-real-mlo90t-buildchecker-1   course-e11e12:241880464                          "python3 labs/e13e14…"   buildchecker   6 seconds ago   Up 6 seconds (healthy)   127.0.0.1:39437->8080/tcp
+a16-final-real-mlo90t-draft-1          course-e11e12:241880464                          "python3 labs/e13e14…"   draft          6 seconds ago   Up 6 seconds (healthy)   127.0.0.1:34427->8080/tcp
+a16-final-real-mlo90t-echecker-1       course-e11e12:241880464                          "python3 labs/e13e14…"   echecker       6 seconds ago   Up 6 seconds (healthy)   127.0.0.1:43203->8080/tcp
+a16-final-real-mlo90t-grafana-1        m.daocloud.io/docker.io/grafana/grafana:13.3.0   "/run.sh"                grafana        6 seconds ago   Up 6 seconds             127.0.0.1:41553->3000/tcp
+a16-final-real-mlo90t-mdfixer-1        course-e11e12:241880464                          "python3 labs/e13e14…"   mdfixer        6 seconds ago   Up 6 seconds (healthy)   127.0.0.1:51489->8080/tcp
+a16-final-real-mlo90t-prometheus-1     m.daocloud.io/docker.io/prom/prometheus:v3.5.1   "/bin/prometheus --c…"   prometheus     6 seconds ago   Up 6 seconds             127.0.0.1:56835->9090/tcp
+a16-final-real-mlo90t-telemetry-1      course-e11e12:241880464                          "python3 /observe.py…"   telemetry      6 seconds ago   Up 6 seconds

@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-11-30T03:51:58.292461+00:00",
+  "role": "echecker",
+  "job_id": "job-b3c4a9720d3c469ca290fafba2b8521b",
+  "trace_id": "trace-6fb4497ceb364af588cdbe5f46517841",
+  "stage_response": "incremental-response.json",
+  "event": "call_failed",
+  "error_code": "DOWNSTREAM_UNAVAILABLE",
+  "reason": "<urlopen error [Errno 111] Connection refused>",
+  "duration_ms": 0
+}
