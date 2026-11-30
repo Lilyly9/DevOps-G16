@@ -1,0 +1,18 @@
+A2 manual target verification
+date=2026-11-30
+branch=student/241880496/final-microservice
+head=0f37cfd5883ad98f97057333352572f32a4d605b
+base=5ef9d829e2f893af23f60399dcb67095800d121e
+target=e7414083c4f1760cb234f96a9d75f2d0255e3f57
+docker=29.5.2
+compose=Docker Compose version v5.1.3
+course_image=course-e11e12:241880496
+course_image_id=sha256:dfa861b49a79b11fc10b3c58e3991c1760e985b5c58febc22194fa13ca0f5b83
+
+initial=eta_seconds=13
+after_header_edit=eta_seconds=13
+ordinary_test=transfer-eta smoke tests passed
+target_makefile_sha256=1D59DA25D908C93B3B1AFD85BD8AEEEB8F3D00CDB65895F6807F7FABF64B3869
+final_worktree_status=clean
+
+blocker=Microservice_Lab.zip not found on C: or D:
