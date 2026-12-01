@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "job_id": "job-aa78c877e2524b7f9c9d13bd01b4ce5e",
+  "trace_id": "trace-01a9cd6212b849c19e813ee00e5c25d1",
+  "missing_before": [
+    [
+      "eta_cli.o",
+      "defaults.h"
+    ]
+  ],
+  "findings_after": []
+}

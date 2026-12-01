@@ -1,0 +1,31 @@
+{
+  "job_id": "job-aa78c877e2524b7f9c9d13bd01b4ce5e",
+  "trace_id": "trace-01a9cd6212b849c19e813ee00e5c25d1",
+  "base": "5ef9d829e2f893af23f60399dcb67095800d121e",
+  "target": "e7414083c4f1760cb234f96a9d75f2d0255e3f57",
+  "digest_count": 235,
+  "draft_image_id": "sha256:f40d2cd52064ab04b6762eeae113965b74b18d8a8c63c23a8cbb676bd95e60a7",
+  "draft_execution_records": [
+    "baseline-full/build-execution.json",
+    "baseline-full/clean-execution.json",
+    "baseline-scan/01-gcc.json",
+    "baseline-scan/02-gcc.json",
+    "baseline-scan/03-gcc.json",
+    "final-full/build-execution.json",
+    "final-full/clean-execution.json",
+    "target-full/build-execution.json",
+    "target-full/clean-execution.json",
+    "target-scan/01-gcc.json",
+    "target-scan/02-gcc.json",
+    "target-scan/03-gcc.json",
+    "validation/execution/01-make.json",
+    "validation/execution/02-make.json",
+    "validation/execution/03-make.json",
+    "validation/execution/04-transfer-eta.json",
+    "validation/execution/05-make.json",
+    "validation/execution/06-transfer-eta.json",
+    "validation/execution/07-gcc.json",
+    "validation/execution/08-gcc.json",
+    "validation/execution/09-gcc.json"
+  ]
+}

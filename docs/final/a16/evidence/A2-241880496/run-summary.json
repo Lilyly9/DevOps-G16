@@ -1,0 +1,70 @@
+{
+  "student": "万宇 / 241880496",
+  "group": "G16 (A16)",
+  "track": "A",
+  "run_date": "2026-12-01",
+  "run_started_utc": "2026-12-01T00:52:06Z",
+  "source_sha": "83c9e4fc29ea82f995283d76b0f17b471d622012",
+  "base": "5ef9d829e2f893af23f60399dcb67095800d121e",
+  "target": "e7414083c4f1760cb234f96a9d75f2d0255e3f57",
+  "e12_service_image": "course-e11e12:241880496",
+  "e12_service_image_id": "sha256:dfa861b49a79b11fc10b3c58e3991c1760e985b5c58febc22194fa13ca0f5b83",
+  "draft_image_id": "sha256:f40d2cd52064ab04b6762eeae113965b74b18d8a8c63c23a8cbb676bd95e60a7",
+  "job_id": "job-aa78c877e2524b7f9c9d13bd01b4ce5e",
+  "trace_id": "trace-01a9cd6212b849c19e813ee00e5c25d1",
+  "stages": [
+    "draft",
+    "full-check",
+    "incremental-check",
+    "repair",
+    "recheck"
+  ],
+  "job_status": "SUCCEEDED",
+  "artifact_count": 235,
+  "same_image_commands": 21,
+  "missing_before": [
+    [
+      "eta_cli.o",
+      "defaults.h"
+    ]
+  ],
+  "findings_after": [],
+  "patch_rejection": {
+    "accepted": false,
+    "patch_applies": true,
+    "build": true,
+    "test": true,
+    "header_change": false,
+    "no_missing": false,
+    "source_unchanged": true,
+    "rollback": true,
+    "source_sha256_before": "84338a60d7e24c69a997faa64b12c86567318e4a38a4d32b8077a076e082cf29",
+    "source_sha256_after": "84338a60d7e24c69a997faa64b12c86567318e4a38a4d32b8077a076e082cf29",
+    "patch_sha256": "26e8f6270a81bca9601c59c92ae32ba4af35e5dd37d38cfb234a3eeb4780b522",
+    "outputs": {
+      "expected": "eta_seconds=13",
+      "actual": "eta_seconds=13",
+      "expected_after_header_change": "eta_seconds=20",
+      "actual_after_header_change": "eta_seconds=13"
+    },
+    "head_before": "e7414083c4f1760cb234f96a9d75f2d0255e3f57",
+    "head_after": "e7414083c4f1760cb234f96a9d75f2d0255e3f57",
+    "worktree_before": "",
+    "worktree_after": "",
+    "makefile_sha256_before": "84338a60d7e24c69a997faa64b12c86567318e4a38a4d32b8077a076e082cf29",
+    "makefile_sha256_after": "84338a60d7e24c69a997faa64b12c86567318e4a38a4d32b8077a076e082cf29"
+  },
+  "archive": {
+    "path": "docs/final/a16/evidence/A2-241880496/A2-241880496-E12-20261201.tar.gz",
+    "sha256": "620a26ad0f10ddf68a0383508b4b566e94ac0af553f1ac17659e558462f08bd8",
+    "bytes": 144636
+  },
+  "inputs": {
+    "microservice_lab_zip_sha256": "c21b2eca886792717cdd7513895deb0e4704738a53ac788a37c02e6dbf57fac7",
+    "candidate_dockerfile_sha256": "10d31438d296566851fda8fa45be9a6baf1ad0e5099bea3bd616316fe73b79db",
+    "teacher_client_sha256": [
+      "bb64f91c18ee679bb9b832cab5ab91fe4b25a05e0a359c31033ef99638848c5a",
+      "95fcb7d56211572796020138829e973b68a3a559d30711d350728788264e8a6e"
+    ]
+  }
+}
