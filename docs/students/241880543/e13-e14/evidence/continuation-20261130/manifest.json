@@ -1,0 +1,97 @@
+{
+  "created_utc": "2026-11-30T07:46:12.085860+00:00",
+  "source_commit": "719b4f55eba46509886f4179c47c77cbb7e5eaa8",
+  "source_state": "uncommitted B2 changes identified by raw file SHA256",
+  "implementation_sha256": {
+    "labs/e13e14/service.py": "a31b01bf7014535633f5edc3abaef8302d4aa9dc1e83358a945d7e63133d9ff6",
+    "labs/e13e14/orchestrate.py": "b905047af5f93d8efb3e8fa1c5ecfd5109697dd97989d8421e35280c84386723",
+    "labs/e13e14/test_mdfixer_241880543.py": "d16653825fd8785d5e10ca23107371d745b556c77b63c511d636e2a4651b344a",
+    "labs/e13e14/test_profile_241880543.py": "324ad005f3ca46a7c2183465ffa41705bc90d840f16cf2d1ff654b0903c46782",
+    "docs/students/241880543/e13-e14/run_review.py": "71e4e48074e9b65ed76af31a77e1819fc5f224311e7e3340a5c55951d336045f",
+    ".github/workflows/b2-mdfixer.yml": "262d41041dc64a5885efa6209ddb19e17859e1792aee452076c18f7c774fcf2e"
+  },
+  "checks": {
+    "e14-contracts": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "labs/e13e14",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0
+    },
+    "e12-rollback-contracts": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "labs/e11e12",
+        "-p",
+        "test_student_241880543_e13e14.py",
+        "-v"
+      ],
+      "exit_code": 0
+    },
+    "e12-admission-contracts": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "labs/e11e12",
+        "-p",
+        "test_contract.py",
+        "-v"
+      ],
+      "exit_code": 0
+    },
+    "diff-check": {
+      "argv": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0
+    },
+    "runtime-scan": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "labs/e13e14/scan_runtime_logs.py",
+        "work/e13-241880543-review-20261130-01",
+        "work/e13-241880543-c5-20261130-01",
+        "D:\\LearningResources\\大三上\\DevOps\\Project\\DevOps-G16\\docs\\students\\241880543\\e13-e14\\evidence\\continuation-20261130"
+      ],
+      "exit_code": 0
+    }
+  },
+  "archives": {
+    "report-replay.zip": {
+      "sha256": "bb920614ef3edc6b11f008090b539764c5f97bcf65f6bc0e57230406c09e1efc",
+      "bytes": 39037,
+      "files": 80,
+      "crc_passed": true
+    },
+    "c5-malformed.zip": {
+      "sha256": "fcfc0e1d21725d36605de55e777769c5f385c532f2679dfbf34b3147169b2174",
+      "bytes": 45492,
+      "files": 85,
+      "crc_passed": true
+    }
+  },
+  "scope": "local contracts, in-memory HTTP handler replays and actual Git malformed-patch rejection; no new Docker acceptance",
+  "pending": [
+    "real C7 successful E12 isolation run",
+    "same-image semantic rollback and four-container rerun on the changed source",
+    "latest remote CI",
+    "Compose, release-level rollback and group gate"
+  ],
+  "passed": true
+}

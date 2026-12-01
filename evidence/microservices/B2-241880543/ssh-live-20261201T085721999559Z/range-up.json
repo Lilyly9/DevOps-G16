@@ -1,0 +1,7 @@
+{
+  "url": "http://127.0.0.1:19090/api/v1/query_range?query=up%7Bjob%3D~%22e14-buildchecker%7Ce14-draft%7Ce14-echecker%7Ce14-mdfixer%22%7D&start=1796115423.646&end=1796115467.955&step=5",
+  "status": 200,
+  "content_type": "application/json",
+  "sha256": "9fbb459451f5e5069d889830aec1bb80cd71e41a9d918145631432f59962057a",
+  "bytes": 1170
+}

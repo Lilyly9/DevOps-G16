@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "D:\\Tools\\Software\\python\\python.exe",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "e5/A-buildchecker/tests/tooling",
+    "-p",
+    "test_secret*.py",
+    "-v"
+  ],
+  "exit_code": 0,
+  "tests_run": 5,
+  "skipped": 0
+}

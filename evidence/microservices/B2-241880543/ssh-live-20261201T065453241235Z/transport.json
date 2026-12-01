@@ -1,0 +1,15 @@
+{
+  "host": "root@47.97.103.111",
+  "remote_repository": "/root/241880555/DevOps-G16",
+  "compose_project": "e13e14",
+  "ssh_exit_code": 0,
+  "source_sha256": {
+    "labs/e11e12/observability.py": "619f897bb967a786ee03f3d3eaa2915948f91ae79dd868d733a9c692a68e5836",
+    "scripts/observability_evidence.py": "c858f4926e1b4719ce17098d2a40284fdd6dada24a6ee635fc39c4be2fef9bc7",
+    "scripts/collect_observability.py": "3019544cd6a20a75e105575e28a5ad86af1a62cbe6d84638bc0afbe3b9427706",
+    "scripts/b2_ssh_worker.py": "3a292fc3b26c63144c24055bc90f3c8cce1303961f1ffe61296152f97aedaa57",
+    "scripts/collect_b2_ssh.py": "af7e9480704f282d97b6767a5eb49def92be5cae12dec4d206db1a4b28e199c3"
+  },
+  "archive_sha256": "d20dd63f6d57e7cd2965a6253b675b07fa0da96e1c00316342f7d3f928ce7294",
+  "note": "This collector did not deploy, restart, change configuration or run a business task."
+}

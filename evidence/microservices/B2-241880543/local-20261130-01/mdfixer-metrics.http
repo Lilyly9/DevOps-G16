@@ -1,0 +1,62 @@
+HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.10.10
+Date: Mon, 30 Nov 2026 08:05:36 GMT
+Content-Type: text/plain; version=0.0.4; charset=utf-8
+Content-Length: 4978
+
+# HELP devops_service_info Business service identity.
+# TYPE devops_service_info gauge
+devops_service_info{service="mdfixer"} 1
+# HELP devops_tasks_total Completed service stage calls by result.
+# TYPE devops_tasks_total counter
+devops_tasks_total{service="mdfixer",stage="repair",result="succeeded"} 0
+devops_tasks_total{service="mdfixer",stage="repair",result="failed"} 1
+devops_tasks_total{service="mdfixer",stage="repair",result="timed_out"} 0
+# HELP devops_task_failures_total Failed or timed out service stage calls.
+# TYPE devops_task_failures_total counter
+devops_task_failures_total{service="mdfixer",stage="repair",result="failed"} 1
+devops_task_failures_total{service="mdfixer",stage="repair",result="timed_out"} 0
+# HELP devops_stage_duration_seconds Wall time of a service stage call in seconds.
+# TYPE devops_stage_duration_seconds histogram
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="succeeded",le="0.01"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="succeeded",le="0.05"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="succeeded",le="0.1"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="succeeded",le="0.5"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="succeeded",le="1"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="succeeded",le="5"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="succeeded",le="10"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="succeeded",le="30"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="succeeded",le="60"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="succeeded",le="300"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="succeeded",le="900"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="succeeded",le="+Inf"} 0
+devops_stage_duration_seconds_sum{service="mdfixer",stage="repair",result="succeeded"} 0
+devops_stage_duration_seconds_count{service="mdfixer",stage="repair",result="succeeded"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="failed",le="0.01"} 1
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="failed",le="0.05"} 1
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="failed",le="0.1"} 1
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="failed",le="0.5"} 1
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="failed",le="1"} 1
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="failed",le="5"} 1
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="failed",le="10"} 1
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="failed",le="30"} 1
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="failed",le="60"} 1
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="failed",le="300"} 1
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="failed",le="900"} 1
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="failed",le="+Inf"} 1
+devops_stage_duration_seconds_sum{service="mdfixer",stage="repair",result="failed"} 0
+devops_stage_duration_seconds_count{service="mdfixer",stage="repair",result="failed"} 1
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="timed_out",le="0.01"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="timed_out",le="0.05"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="timed_out",le="0.1"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="timed_out",le="0.5"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="timed_out",le="1"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="timed_out",le="5"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="timed_out",le="10"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="timed_out",le="30"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="timed_out",le="60"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="timed_out",le="300"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="timed_out",le="900"} 0
+devops_stage_duration_seconds_bucket{service="mdfixer",stage="repair",result="timed_out",le="+Inf"} 0
+devops_stage_duration_seconds_sum{service="mdfixer",stage="repair",result="timed_out"} 0
+devops_stage_duration_seconds_count{service="mdfixer",stage="repair",result="timed_out"} 0

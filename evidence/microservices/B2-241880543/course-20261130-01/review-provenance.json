@@ -1,0 +1,18 @@
+{
+  "source_archive": "docs\\students\\241880543\\e13-e14\\evidence\\continuation-20261123\\c1-b-recovery.zip",
+  "source_archive_sha256": "a4b947d23ff5cec31cb4f876cc8182b3e0b709c4de47b5cd639c008c3e311936",
+  "source_crc_passed": true,
+  "source_run_date": "2026-11-23",
+  "source_owner": "B2 / 241880543",
+  "scope": "new offline B2 artifact review of historical student E12 evidence; not a new E12 execution",
+  "teacher_demo_results_used_as_student_evidence": false,
+  "argv": [
+    "D:\\Tools\\Software\\python\\python.exe",
+    "scripts/verify_b2_project.py",
+    "D:\\LearningResources\\大三上\\DevOps\\Project\\DevOps-G16\\work\\b2-course-archive-20261130-01\\b",
+    "--out",
+    "D:\\LearningResources\\大三上\\DevOps\\Project\\DevOps-G16\\evidence\\microservices\\B2-241880543\\course-20261130-01\\native-e12-review",
+    "--require-image-handoff"
+  ],
+  "exit_code": 0
+}

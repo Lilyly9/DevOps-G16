@@ -1,0 +1,45 @@
+test_accepted_validation_must_belong_to_this_patch (test_course_b2_241880543.ProjectReviewB2) ... ok
+test_complete_course_format_has_correlated_patch_validation_and_images (test_course_b2_241880543.ProjectReviewB2) ... ok
+test_course_export_without_execution_records_does_not_prove_same_image (test_course_b2_241880543.ProjectReviewB2) ... ok
+test_execution_reference_cannot_escape_the_source_folder (test_course_b2_241880543.ProjectReviewB2) ... ok
+test_mismatched_execution_image_is_not_accepted_from_metadata_alone (test_course_b2_241880543.ProjectReviewB2) ... ok
+test_missing_incremental_header_check_is_not_a_complete_validation (test_course_b2_241880543.ProjectReviewB2) ... ok
+test_remaining_missing_dependency_rejects_final_success (test_course_b2_241880543.ProjectReviewB2) ... ok
+test_repair_must_reference_the_exact_current_incremental_report (test_course_b2_241880543.ProjectReviewB2) ... ok
+test_stale_inner_report_is_rejected_even_if_outer_artifact_hash_is_current (test_course_b2_241880543.ProjectReviewB2) ... ok
+test_tampered_patch_is_rejected_by_its_artifact_hash (test_course_b2_241880543.ProjectReviewB2) ... ok
+test_imported_teacher_sources_match_original_byte_hashes (test_course_b2_241880543.TeacherSourceImportB2) ... ok
+test_original_course_submission_cli_is_available_without_network (test_course_b2_241880543.TeacherSourceImportB2) ... ok
+test_changed_inner_artifact_is_rejected (test_handoff.HandoffTests) ... ok
+test_live_a_report_becomes_b_input_with_provenance (test_handoff.HandoffTests) ... ok
+test_other_target_is_rejected (test_handoff.HandoffTests) ... ok
+test_fresh_attempt_after_failure_keeps_previous_evidence_and_new_identity (test_mdfixer_241880543.FourServiceRollbackB2) ... ok
+test_missing_makefile_during_recheck_is_recreated (test_mdfixer_241880543.FourServiceRollbackB2) ... ok
+test_remaining_missing_dependency_restores_remote_candidate (test_mdfixer_241880543.FourServiceRollbackB2) ... ok
+test_remote_http_rejection_keeps_structured_error_and_response_evidence (test_mdfixer_241880543.FourServiceRollbackB2) ... ok
+test_remote_recheck_timeout_restores_remote_candidate (test_mdfixer_241880543.FourServiceRollbackB2) ... ok
+test_remote_repair_failure_restores_before_recheck (test_mdfixer_241880543.FourServiceRollbackB2) ... ok
+test_success_keeps_patch_and_five_stage_artifacts (test_mdfixer_241880543.FourServiceRollbackB2) ... ok
+test_http_handler_preserves_mdfixer_error_code_and_task_identity (test_mdfixer_241880543.ReportAdmissionB2) ... ok
+test_invalid_envelope_and_data_are_schema_errors (test_mdfixer_241880543.ReportAdmissionB2) ... ok
+test_outer_and_inner_stale_reports_are_rejected_before_output_creation (test_mdfixer_241880543.ReportAdmissionB2) ... ok
+test_tampered_report_is_rejected_with_transfer_error (test_mdfixer_241880543.ReportAdmissionB2) ... ok
+test_wrong_job_and_trace_cannot_consume_other_task_reports (test_mdfixer_241880543.ReportAdmissionB2) ... ok
+test_dashboard_has_all_three_required_panels_and_provisioned_datasource (test_observability_241880543.EvidenceContractsB2) ... ok
+test_job_filter_matches_exact_id_through_docker_prefix_and_orders_utc (test_observability_241880543.EvidenceContractsB2) ... ok
+test_targets_require_four_real_service_names_and_distinguish_down (test_observability_241880543.EvidenceContractsB2) ... ok
+test_trace_filter_refuses_mixed_trace_or_incomplete_failure_fields (test_observability_241880543.EvidenceContractsB2) ... ok
+test_concurrent_updates_do_not_lose_counts_or_histogram_samples (test_observability_241880543.MetricContractsB2) ... ok
+test_histogram_boundaries_counters_and_failures_match_observations (test_observability_241880543.MetricContractsB2) ... ok
+test_invalid_duration_and_unbounded_stage_are_rejected_without_new_series (test_observability_241880543.MetricContractsB2) ... ok
+test_metrics_can_be_read_while_business_execution_holds_its_lock (test_observability_241880543.ServiceInstrumentationB2) ... ok
+test_metrics_route_has_prometheus_content_type_and_does_not_count_scrapes (test_observability_241880543.ServiceInstrumentationB2) ... ok
+test_nonobject_json_is_rejected_and_logs_do_not_dump_request_or_exception (test_observability_241880543.ServiceInstrumentationB2) ... ok
+test_success_and_timeout_have_correlated_unified_logs_and_result_metrics (test_observability_241880543.ServiceInstrumentationB2) ... ok
+test_project_path_cannot_escape_snapshot (test_profile_241880543.RealProjectSnapshots) ... ok
+test_real_profile_preserves_source_and_snapshot_identity (test_profile_241880543.RealProjectSnapshots) ... skipped 'Git snapshot integration requires the Linux course host'
+
+----------------------------------------------------------------------
+Ran 40 tests in 33.783s
+
+OK (skipped=1)

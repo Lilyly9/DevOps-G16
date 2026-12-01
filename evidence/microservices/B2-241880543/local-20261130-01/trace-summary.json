@@ -1,0 +1,47 @@
+{
+  "started_at": "2026-11-30T08:05:37.545428+00:00",
+  "job_id": "job-20487ab947954ea3a43c1ec1c4858cf6",
+  "trace_id": "trace-858c421db0a9410eb2b0d5a2bff4954c",
+  "checks": {
+    "source_identity": true,
+    "copy_service_logs": true,
+    "job_trace": true
+  },
+  "errors": [],
+  "scope": "existing logs only",
+  "acceptance_passed": false,
+  "source_commit": "719b4f55eba46509886f4179c47c77cbb7e5eaa8",
+  "log_services": [
+    "mdfixer"
+  ],
+  "log_records": 2,
+  "status": "COLLECTED",
+  "finished_at": "2026-11-30T08:05:37.604864+00:00",
+  "artifacts": [
+    {
+      "path": "job-trace.log",
+      "sha256": "511b0cb5170ae04dbaa72ea3b93d41f3ebe641f1836e93aacefb4492d46a3de8",
+      "bytes": 670
+    },
+    {
+      "path": "services.log",
+      "sha256": "511b0cb5170ae04dbaa72ea3b93d41f3ebe641f1836e93aacefb4492d46a3de8",
+      "bytes": 670
+    },
+    {
+      "path": "source-commit.json",
+      "sha256": "f0f0bc983182b8be57ac7348f6eb5e5abdb1bc9f2a05e5160e5b26de2f128731",
+      "bytes": 85
+    },
+    {
+      "path": "source-commit.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "source-commit.stdout.log",
+      "sha256": "1c6dc846b69b3d860939761063b21c84615caa849e898abce300e07d8c251efc",
+      "bytes": 41
+    }
+  ]
+}

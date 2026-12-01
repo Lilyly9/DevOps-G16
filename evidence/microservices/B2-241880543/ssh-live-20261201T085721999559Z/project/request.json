@@ -1,0 +1,9 @@
+{
+  "repo": "/course/data/e13-pair-b1/repo",
+  "candidate": "/course/data/e13-pair-b1/candidate.Dockerfile",
+  "base": "adf19dc421c99eb44f9be2d2fcc8f2addbd89318",
+  "target": "1b1b0c4712e67e38c703ef6e310776e0c4ce4cb9",
+  "expected_output": "eta_seconds=13",
+  "build_timeout": 600,
+  "profile": true
+}

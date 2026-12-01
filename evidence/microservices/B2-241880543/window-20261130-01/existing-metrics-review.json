@@ -1,0 +1,45 @@
+{
+  "scope": "new read-only audit of earlier local in-memory Handler originals; not live HTTP",
+  "files": [
+    {
+      "path": "evidence/microservices/B2-241880543/local-20261130-01/buildchecker.prom",
+      "sha256": "41d2e81afcde7852a499ab2007b961a2946fff9fb9b2da3a5df3e01202208e49",
+      "result": {
+        "service": "buildchecker",
+        "series": 95,
+        "stage_calls": 0,
+        "failures": 0
+      }
+    },
+    {
+      "path": "evidence/microservices/B2-241880543/local-20261130-01/draft.prom",
+      "sha256": "da96792213ee542a4bd3089fc7ddd17f2ba2e624967727e4c78a45a79c6cd85e",
+      "result": {
+        "service": "draft",
+        "series": 48,
+        "stage_calls": 0,
+        "failures": 0
+      }
+    },
+    {
+      "path": "evidence/microservices/B2-241880543/local-20261130-01/echecker.prom",
+      "sha256": "41df5d0e22736f6d814822b9d9825bf5b3730615a3924eeb3360c54c94b9c09d",
+      "result": {
+        "service": "echecker",
+        "series": 48,
+        "stage_calls": 0,
+        "failures": 0
+      }
+    },
+    {
+      "path": "evidence/microservices/B2-241880543/local-20261130-01/mdfixer.prom",
+      "sha256": "8b5e5996656cd0be0a56a450fb7f087bbcc6d2cf290cbdfccc65d0d49e4ceada",
+      "result": {
+        "service": "mdfixer",
+        "series": 48,
+        "stage_calls": 1,
+        "failures": 1
+      }
+    }
+  ]
+}

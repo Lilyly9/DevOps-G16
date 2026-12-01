@@ -1,0 +1,186 @@
+{
+  "started_at": "2026-11-30T08:05:37.829982+00:00",
+  "job_id": "job-20487ab947954ea3a43c1ec1c4858cf6",
+  "trace_id": "trace-858c421db0a9410eb2b0d5a2bff4954c",
+  "checks": {
+    "source_identity": true,
+    "compose_config": false,
+    "compose_ps": false,
+    "prometheus_targets": false,
+    "metrics_buildchecker": false,
+    "metrics_echecker": false,
+    "metrics_draft": false,
+    "metrics_mdfixer": false,
+    "query_up": false,
+    "query_task-results": false,
+    "query_failures": false,
+    "query_stage-p95": false,
+    "grafana_health": false,
+    "grafana_dashboard_and_datasource": false,
+    "copy_service_logs": true,
+    "job_trace": true
+  },
+  "errors": [
+    {
+      "step": "compose_config",
+      "type": "FileNotFoundError",
+      "message": "[WinError 2] 系统找不到指定的文件。"
+    },
+    {
+      "step": "compose_ps",
+      "type": "FileNotFoundError",
+      "message": "[WinError 2] 系统找不到指定的文件。"
+    },
+    {
+      "step": "prometheus_targets",
+      "type": "URLError",
+      "message": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "step": "metrics_buildchecker",
+      "type": "URLError",
+      "message": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "step": "metrics_echecker",
+      "type": "URLError",
+      "message": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "step": "metrics_draft",
+      "type": "URLError",
+      "message": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "step": "metrics_mdfixer",
+      "type": "URLError",
+      "message": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "step": "query_up",
+      "type": "URLError",
+      "message": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "step": "query_task-results",
+      "type": "URLError",
+      "message": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "step": "query_failures",
+      "type": "URLError",
+      "message": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "step": "query_stage-p95",
+      "type": "URLError",
+      "message": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "step": "grafana_health",
+      "type": "URLError",
+      "message": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "step": "grafana_dashboard_and_datasource",
+      "type": "ValueError",
+      "message": "Set GRAFANA_ADMIN_PASSWORD in the process environment"
+    }
+  ],
+  "scope": "live monitoring evidence",
+  "acceptance_passed": false,
+  "source_commit": "719b4f55eba46509886f4179c47c77cbb7e5eaa8",
+  "log_services": [
+    "mdfixer"
+  ],
+  "log_records": 2,
+  "status": "FAILED",
+  "finished_at": "2026-11-30T08:05:38.179439+00:00",
+  "artifacts": [
+    {
+      "path": "compose-config.json",
+      "sha256": "6042ef48a6a105c5d96bf9158e26eac32f49bd6e97a5d57c289307728c872d6d",
+      "bytes": 343
+    },
+    {
+      "path": "compose-ps.json",
+      "sha256": "16e04709801b2e33789a1b528234fa3a8ec3e226d0bf48337404940bd75fec2e",
+      "bytes": 353
+    },
+    {
+      "path": "grafana-health.json",
+      "sha256": "b2264e07164b86c9ce42e47e30d5e20c55a5b06e34cef72f2e39001f5c3601b5",
+      "bytes": 227
+    },
+    {
+      "path": "job-trace.log",
+      "sha256": "511b0cb5170ae04dbaa72ea3b93d41f3ebe641f1836e93aacefb4492d46a3de8",
+      "bytes": 670
+    },
+    {
+      "path": "metrics-buildchecker.json",
+      "sha256": "c6187cefaf7c8a5d01a230410b47b009d0fa99caf2d41f6cc5e9b241a0a6f6f4",
+      "bytes": 224
+    },
+    {
+      "path": "metrics-draft.json",
+      "sha256": "1a3f5af3d71fb8adee8e4ad726076d6400cc585ef1f8e1b3ca3ad0e9378e5e31",
+      "bytes": 224
+    },
+    {
+      "path": "metrics-echecker.json",
+      "sha256": "396dc0a9b3383604dfaec04937e7fc5002c901d15fa06e53fc111217ed797dcb",
+      "bytes": 224
+    },
+    {
+      "path": "metrics-mdfixer.json",
+      "sha256": "fbe7ba75545811ef160158cf6dc90bb0144c3eec16ead983e58b963cc2fd3beb",
+      "bytes": 224
+    },
+    {
+      "path": "prometheus-targets.json",
+      "sha256": "1c4835abda1c254d61b91210605ca4664e2e9f628ec1c16429fdb146a407e4e3",
+      "bytes": 231
+    },
+    {
+      "path": "query-failures.json",
+      "sha256": "23a73198a612dc85db8336af6807b12b08a28502d5c5edc1f0d0fc9ac30d7e6a",
+      "bytes": 299
+    },
+    {
+      "path": "query-stage-p95.json",
+      "sha256": "6a1e607380531efd6a69fbb0148941e2e59eca24e9f3f4131c127ed86a266687",
+      "bytes": 364
+    },
+    {
+      "path": "query-task-results.json",
+      "sha256": "fec4da160ab6b061469430cc833a86a1be87139e27e1ea64f4403c9afb2b0ee1",
+      "bytes": 291
+    },
+    {
+      "path": "query-up.json",
+      "sha256": "45e52d4ba1cb8b73762ee9b59ee1034b4d3daf54253cdefe460e7ca109af9b5f",
+      "bytes": 271
+    },
+    {
+      "path": "services.log",
+      "sha256": "511b0cb5170ae04dbaa72ea3b93d41f3ebe641f1836e93aacefb4492d46a3de8",
+      "bytes": 670
+    },
+    {
+      "path": "source-commit.json",
+      "sha256": "f0f0bc983182b8be57ac7348f6eb5e5abdb1bc9f2a05e5160e5b26de2f128731",
+      "bytes": 85
+    },
+    {
+      "path": "source-commit.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "source-commit.stdout.log",
+      "sha256": "1c6dc846b69b3d860939761063b21c84615caa849e898abce300e07d8c251efc",
+      "bytes": 41
+    }
+  ]
+}

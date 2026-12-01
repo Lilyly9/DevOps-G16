@@ -1,0 +1,86 @@
+{
+  "source_archive": "Microservice_Lab.zip",
+  "source_sha256": "8daf3fcc9031d62d881efcf46a8e75e350c46e1eccfe3bdd0ac7afd557b03bd6",
+  "source_bytes": 722886,
+  "crc_passed": true,
+  "course_sources": [
+    {
+      "path": ".gitignore",
+      "sha256": "b3a62e7fe487624e92e5907f8a3d50dfc828eefa327f9d3c6579ab3f57b97a1c",
+      "bytes": 30
+    },
+    {
+      "path": "README.md",
+      "sha256": "7490c35fdf22053ffde826434c2c1a6bd4c013fd2a738470d074157bb855faf3",
+      "bytes": 1164
+    },
+    {
+      "path": "app/dependencies.json",
+      "sha256": "f589a0d5b05c8d8db5391c60cb31f8ef825e8da1ad0b6a03fd3ed78c76de5819",
+      "bytes": 99
+    },
+    {
+      "path": "app/service.py",
+      "sha256": "8c144ea4da5dcd2913ae3fb582df1d54459883ff382256e8ad72b052ec5bb337",
+      "bytes": 8706
+    },
+    {
+      "path": "compose.yaml",
+      "sha256": "dc5930e651bedb015d66bc49ffe1cc3bb86b29404a4a3b578c7d00907cf39f29",
+      "bytes": 1581
+    },
+    {
+      "path": "docs/01_样例操作.md",
+      "sha256": "fd8c7087ff8a63a7819c0c6906d7133280ea44a2984476bab4f7fc97514aff9b",
+      "bytes": 4381
+    },
+    {
+      "path": "docs/02_本组项目接入.md",
+      "sha256": "77faaf1c6136669fa24aa333257e7458a074738dcbfbccf4a079d425e07d22a3",
+      "bytes": 3250
+    },
+    {
+      "path": "docs/03_验收与排错.md",
+      "sha256": "a9432c5d17996afc3c152b6cf2a0fe32452ca84b864d56b52b822c405beaa5af",
+      "bytes": 1781
+    },
+    {
+      "path": "monitoring/grafana/dashboards/lab.json",
+      "sha256": "d191054d207eb1412a5f9bf44948c570e717d2fb38f979d640f2e303043b1cd6",
+      "bytes": 1849
+    },
+    {
+      "path": "monitoring/grafana/provisioning/dashboards/lab.yml",
+      "sha256": "79c8cfb7260da2c50e8ebd5b4a35b37c19f972906384b0a5bbf96755afd7f813",
+      "bytes": 120
+    },
+    {
+      "path": "monitoring/grafana/provisioning/datasources/prometheus.yml",
+      "sha256": "c551277bf1e95a232039f6d806852151bb5c01e528c46cbfa44384118b0c90ea",
+      "bytes": 167
+    },
+    {
+      "path": "monitoring/prometheus.yml",
+      "sha256": "3109db43b2bd17beebce230899afe04198884bb341075647f945e549523b95be",
+      "bytes": 217
+    },
+    {
+      "path": "scripts/lab.py",
+      "sha256": "95fcb7d56211572796020138829e973b68a3a559d30711d350728788264e8a6e",
+      "bytes": 5482
+    },
+    {
+      "path": "scripts/project.py",
+      "sha256": "bb64f91c18ee679bb9b832cab5ab91fe4b25a05e0a359c31033ef99638848c5a",
+      "bytes": 4809
+    },
+    {
+      "path": "templates/实验记录.md",
+      "sha256": "171c47a674d5a6048d8745f12b65017e3b99f146d1ab11feb681ffefce93e504",
+      "bytes": 845
+    }
+  ],
+  "teacher_runtime_evidence_imported": false,
+  "local_configuration_imported": false,
+  "scope": "unaltered teacher sources; B16 integration is documented separately"
+}

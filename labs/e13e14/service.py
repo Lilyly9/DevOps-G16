@@ -2,20 +2,27 @@
 import hashlib
 import json
 import os
+import subprocess
 import sys
+import threading
 import time
-import traceback
-from http.server import BaseHTTPRequestHandler, HTTPServer
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-sys.path[:0] = ['/course/labs/e8e10', '/course/labs/e11e12', '/course/labs/e11e12/vendor', '/app']
+ROOT = Path(__file__).resolve().parents[2]
+sys.path[:0] = [str(ROOT / 'labs/e8e10'), str(ROOT / 'labs/e11e12'),
+               str(ROOT / 'labs/e11e12/vendor'),
+               str(ROOT / 'labs/e11e12/environment/services/buildchecker'), '/app']
 from lab import scan, patch, validate
+from pipeline import Failure, load_artifact, repair_input
+from observability import CONTENT_TYPE, ServiceMetrics, log_event
 from project_profile import load_profile
 from draft.autobuild import auto_build
 from buildchecker.fullcheck import full_check
 
-ROOT = Path('/course').resolve()
 ROLE = os.environ['E14_ROLE']
+METRICS = ServiceMetrics(ROLE)
+RUN_LOCK = threading.Lock()
 
 
 def local(value, area='work'):
@@ -91,30 +98,33 @@ def run(data):
                 'sha256': sha(out / 'incremental-check.json'), 'findings': current['findings']}
     if ROLE == 'mdfixer':
         report = local(data['report'])
-        if sha(report) != data['report_sha256']:
-            raise ValueError('Report transfer hash mismatch')
-        envelope = json.loads(report.read_text())
-        if (envelope['schema_version'], envelope['kind'], envelope['status'],
-            envelope['commit'], envelope['job_id'], envelope['trace_id']) != (
-                'e11e12-1', 'incremental-check', 'SUCCEEDED', data['target_commit'],
-                data['job_id'], data['trace_id']):
-            raise ValueError('Report identity mismatch')
+        # Hash and parse the same bytes; never re-open an already verified report.
+        envelope = load_artifact(report, data['report_sha256'])
+        if not isinstance(envelope, dict) or not isinstance(envelope.get('data'), dict):
+            raise Failure('SCHEMA_MISMATCH', 'Report and data must be JSON objects')
+        current = repair_input(envelope, data['target_commit'], 'incremental-check')
+        if (envelope.get('job_id'), envelope.get('trace_id')) != (data['job_id'], data['trace_id']):
+            raise Failure('REPORT_IDENTITY_MISMATCH', 'Report job/trace differs from this task')
         out.mkdir(parents=True)
-        diff, edits = patch(project, envelope['data'], isolate_shared_macros=True)
+        diff, edits = patch(project, current, isolate_shared_macros=True)
         if not diff:
-            raise ValueError('No missing dependency to repair')
+            raise Failure('NO_MISSING_DEPENDENCY', 'No missing dependency to repair')
         candidate = out / 'candidate.patch'
         candidate.write_text(diff, encoding='utf-8')
         save(out / 'repair-plan.json', edits)
         verdict = validate(project, candidate, out / 'validation', profile=profile)
         if not verdict['accepted']:
-            raise ValueError('Patch rejected: ' + str(verdict))
+            raise Failure('REPAIR_REJECTED', 'Patch rejected: ' + str(verdict))
         return {'status': 'SUCCEEDED', 'patch': str(candidate),
                 'sha256': sha(candidate), 'validation': verdict}
     raise ValueError('Unknown role')
 
 
 class Handler(BaseHTTPRequestHandler):
+    def log_message(self, _format, *_args):
+        # Business events are JSON; scrapes must not add unstructured log noise.
+        pass
+
     def reply(self, code, data):
         body = (json.dumps(data, ensure_ascii=False) + '\n').encode()
         self.send_response(code)
@@ -126,6 +136,13 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path == '/health':
             self.reply(200, {'status': 'ok', 'role': ROLE})
+        elif self.path == '/metrics':
+            body = METRICS.render()
+            self.send_response(200)
+            self.send_header('Content-Type', CONTENT_TYPE)
+            self.send_header('Content-Length', str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
         else:
             self.reply(404, {'error': 'NOT_FOUND'})
 
@@ -135,26 +152,47 @@ class Handler(BaseHTTPRequestHandler):
             return
         start = time.monotonic()
         data = {}
+        stage = METRICS.stages[0]
+        retry_count = 0
+        code = None
+        outcome = 'succeeded'
         try:
             length = int(self.headers.get('Content-Length', '0'))
             if length < 1 or length > 100000:
                 raise ValueError('Invalid request size')
-            data = json.loads(self.rfile.read(length))
-            result = run(data)
-            print(json.dumps({'role': ROLE, 'job_id': data.get('job_id'),
-                              'trace_id': data.get('trace_id'), 'status': 'SUCCEEDED',
-                              'elapsed_ms': round((time.monotonic()-start)*1000)}), flush=True)
-            self.reply(200, result)
+            parsed = json.loads(self.rfile.read(length))
+            if not isinstance(parsed, dict):
+                raise Failure('INVALID_REQUEST', 'Request must be a JSON object')
+            data = parsed
+            stage = METRICS.stage(data)
+            retry_count = data.get('retry_count', 0)
+            if type(retry_count) is not int or retry_count < 0:
+                raise Failure('INVALID_REQUEST', 'retry_count must be a non-negative integer')
+            # Keep business execution serial, while /metrics and /health stay
+            # responsive on other HTTP threads during a long build.
+            with RUN_LOCK:
+                start = time.monotonic()
+                log_event(ROLE, stage, 'stage_started', job_id=data.get('job_id'),
+                          trace_id=data.get('trace_id'), retry_count=retry_count)
+                result = run(data)
+            http_status = 200
         except Exception as exc:
-            traceback.print_exc()
-            code = 'TIMEOUT' if 'TIMED_OUT' in str(exc) else type(exc).__name__.upper()
-            print(json.dumps({'role': ROLE, 'job_id': data.get('job_id'),
-                              'trace_id': data.get('trace_id'), 'status': 'FAILED',
-                              'error_code': code, 'elapsed_ms': round((time.monotonic()-start)*1000)}), flush=True)
-            self.reply(422, {'status': 'FAILED', 'role': ROLE, 'error_code': code, 'error': str(exc)})
+            timed_out = isinstance(exc, (TimeoutError, subprocess.TimeoutExpired)) or 'TIMED_OUT' in str(exc)
+            code = getattr(exc, 'code', 'TIMEOUT' if timed_out else type(exc).__name__.upper())
+            outcome = 'timed_out' if timed_out else 'failed'
+            http_status = 422
+            result = {'status': 'FAILED', 'role': ROLE, 'error_code': code, 'error': str(exc)}
+            if type(retry_count) is not int or retry_count < 0:
+                retry_count = 0
+        duration = time.monotonic() - start
+        METRICS.observe(stage, outcome, duration)
+        log_event(ROLE, stage, 'stage_' + outcome, job_id=data.get('job_id'),
+                  trace_id=data.get('trace_id'), duration_ms=duration * 1000,
+                  error_code=code, retry_count=retry_count, status=outcome.upper())
+        self.reply(http_status, result)
 
 
 if __name__ == '__main__':
     if ROLE not in {'draft', 'buildchecker', 'echecker', 'mdfixer'}:
         raise SystemExit('Invalid E14_ROLE')
-    HTTPServer(('0.0.0.0', 8080), Handler).serve_forever()
+    ThreadingHTTPServer(('0.0.0.0', 8080), Handler).serve_forever()

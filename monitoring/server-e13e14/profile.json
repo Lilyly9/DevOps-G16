@@ -1,0 +1,33 @@
+{
+  "schema_version": "b2-existing-server-1",
+  "host": "root@47.97.103.111",
+  "repository": "/root/241880555/DevOps-G16",
+  "project": "e13e14",
+  "source_commit": "74743a2e8f25a478f93ac27c47e7f9b13072206c",
+  "original_service_sha256": "d70bceb5b78e7652a8d204dc922c9f09321495bab4351480126fc7fae40b30b7",
+  "target_jobs": {
+    "buildchecker": "e14-buildchecker",
+    "draft": "e14-draft",
+    "echecker": "e14-echecker",
+    "mdfixer": "e14-mdfixer"
+  },
+  "datasource_uid": "PBFA97CFB590B2093",
+  "dashboard_uid": "b16-b2-241880543",
+  "observed_images": {
+    "grafana": "grafana/grafana:13.3.0",
+    "prometheus": "prom/prometheus:v3.5.1",
+    "mdfixer": "course-e11e12:241880555",
+    "echecker": "course-e11e12:241880555",
+    "buildchecker": "course-e11e12:241880555",
+    "draft": "course-e11e12:241880555"
+  },
+  "basis": "evidence/microservices/B2-241880543/ssh-live-20261201T065453241235Z",
+  "credentials_included": false,
+  "original_files_sha256": {
+    "labs/e13e14/service.py": "d70bceb5b78e7652a8d204dc922c9f09321495bab4351480126fc7fae40b30b7",
+    "labs/e13e14/orchestrate.py": "100ebbc73b5be43cf3a8425d6df66c537b4e3e3f3d835c8ed0a4f672c345b007",
+    "labs/e13e14/compose.yaml": "4c3c15e511bd3a534f4dea74adfabb6ba091b4ea6278470fafeb6602460faa1b"
+  },
+  "source_snapshot": "evidence/microservices/B2-241880543/ssh-live-20261201T071316650872Z",
+  "preferred_successful_run": "work/e14-real-pair-b1-01"
+}

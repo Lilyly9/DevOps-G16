@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "D:\\Tools\\Software\\python\\python.exe",
+    "labs/e13e14/scan_runtime_logs.py",
+    "D:\\LearningResources\\大三上\\DevOps\\Project\\DevOps-G16\\evidence\\microservices\\B2-241880543\\local-20261130-01",
+    "D:\\LearningResources\\大三上\\DevOps\\Project\\DevOps-G16\\work\\final-b2-observability-20261130-02"
+  ],
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "passed": true
+}

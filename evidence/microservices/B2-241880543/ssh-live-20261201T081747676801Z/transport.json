@@ -1,0 +1,21 @@
+{
+  "host": "root@47.97.103.111",
+  "remote_repository": "/root/241880555/DevOps-G16",
+  "compose_project": "e13e14",
+  "ssh_exit_code": 0,
+  "source_sha256": {
+    "labs/e11e12/observability.py": "619f897bb967a786ee03f3d3eaa2915948f91ae79dd868d733a9c692a68e5836",
+    "scripts/observability_evidence.py": "61669bf044edb907a52f702f2cf5d5dbf63eb55dffbbb927c136e9cdf94e3494",
+    "scripts/collect_observability.py": "3019544cd6a20a75e105575e28a5ad86af1a62cbe6d84638bc0afbe3b9427706",
+    "scripts/b2_ssh_worker.py": "218fca56e403bd7a0aa8f64fe6ba1c3df21f042a3a87d8160b0e88e2bde5045e",
+    "scripts/collect_b2_ssh.py": "a9bdfb37422a15a3b0957cee85424d6e7b5b085bffdda5e7d11a187a4cfec4fb",
+    "labs/e13e14/b2_service.py": "fc8813ce1ce9aef88e5437198160deaba747c4b888ef3662485125c985fff29c",
+    "labs/e13e14/compose.b2-observability.yaml": "158ed4832528f23986c295b3cda0e8871db202221cfb0165be4bc3eb0d2df2e3",
+    "monitoring/server-e13e14/dashboard.json": "f359875e586a14f500d3feff76b67d4a2ab2bc3ce3e177848fb0364f519a2bf6",
+    "scripts/b2_deploy_worker.py": "1fc7dbb729bba12841417a6444831b3a6a9dc73c03d49465f4852c13808a2829",
+    "monitoring/server-e13e14/profile.json": "902ae0af62c0c2e53e0aed8f5aa72323c5b47206b9073f7f7d3b4f1bdcc51aab"
+  },
+  "archive_sha256": "d1ab06ee53454d5cc7d887075223228f310fcb0c5fcb8cf4903aab2b87371d0e",
+  "deployment_requested": true,
+  "note": "See deployment/deployment.json for the actual deployment and verification results."
+}

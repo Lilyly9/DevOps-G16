@@ -1,0 +1,442 @@
+[
+  {
+    "directory": "api-jobs",
+    "files": [
+      "job-8cf5ddbc7aa243d19f56fde8eac99201",
+      "job-e927bd59d9224e79861b891bc712c8c1"
+    ]
+  },
+  {
+    "directory": "e14-final-regression-b1",
+    "files": [
+      "base-project",
+      "baseline-full",
+      "baseline-response.json",
+      "draft-build",
+      "draft-response.json",
+      "draft.json",
+      "final-full",
+      "full-check.json",
+      "incremental",
+      "incremental-check.json",
+      "incremental-response.json",
+      "logs",
+      "recheck-response.json",
+      "recheck.json",
+      "repair-response.json",
+      "repair-work",
+      "repair.json",
+      "request.json",
+      "result.json",
+      "target-full",
+      "target-project",
+      "target-response.json"
+    ]
+  },
+  {
+    "directory": "e14-real-pair-b1-01",
+    "files": [
+      "base-project",
+      "baseline-full",
+      "baseline-response.json",
+      "draft-build",
+      "draft-response.json",
+      "draft.json",
+      "final-full",
+      "full-check.json",
+      "incremental",
+      "incremental-check.json",
+      "incremental-response.json",
+      "logs",
+      "recheck-response.json",
+      "recheck.json",
+      "repair-response.json",
+      "repair-work",
+      "repair.json",
+      "request.json",
+      "result.json",
+      "target-full",
+      "target-project",
+      "target-response.json"
+    ]
+  },
+  {
+    "directory": "e13-c4-pair-b1-01",
+    "files": [
+      "candidate.Dockerfile",
+      "console.log",
+      "done.flag",
+      "out",
+      "repo",
+      "request.json",
+      "residue-check"
+    ]
+  },
+  {
+    "directory": "e13-c1-pair-b1-01",
+    "files": [
+      "candidate.Dockerfile",
+      "console.log",
+      "done.flag",
+      "out",
+      "repo",
+      "request.json"
+    ]
+  },
+  {
+    "directory": "e14-compose-recovery-241880555-01",
+    "files": [
+      "base-project",
+      "baseline-full",
+      "baseline-response.json",
+      "draft-build",
+      "draft-response.json",
+      "draft.json",
+      "final-full",
+      "full-check.json",
+      "incremental",
+      "incremental-check.json",
+      "incremental-response.json",
+      "logs",
+      "recheck-response.json",
+      "recheck.json",
+      "repair-response.json",
+      "repair-work",
+      "repair.json",
+      "request.json",
+      "result.json",
+      "target-full",
+      "target-project",
+      "target-response.json"
+    ]
+  },
+  {
+    "directory": "e14-compose-fault-241880555-01",
+    "files": [
+      "base-project",
+      "draft-build",
+      "draft-response.json",
+      "logs",
+      "request.json",
+      "residue-check",
+      "result.json",
+      "target-project"
+    ]
+  },
+  {
+    "directory": "e14-compose-241880555",
+    "files": [
+      "compose-ps.txt",
+      "compose-services.log"
+    ]
+  },
+  {
+    "directory": "e14-compose-sample-241880555-02",
+    "files": [
+      "base-project",
+      "baseline-full",
+      "baseline-response.json",
+      "draft-build",
+      "draft-response.json",
+      "draft.json",
+      "final-full",
+      "full-check.json",
+      "incremental",
+      "incremental-check.json",
+      "incremental-response.json",
+      "logs",
+      "recheck-response.json",
+      "recheck.json",
+      "repair-response.json",
+      "repair-work",
+      "repair.json",
+      "request.json",
+      "result.json",
+      "target-full",
+      "target-project",
+      "target-response.json"
+    ]
+  },
+  {
+    "directory": "e14-compose-sample-241880555-01",
+    "files": [
+      "base-project",
+      "draft-build",
+      "draft-response.json",
+      "logs",
+      "request.json",
+      "result.json",
+      "target-project"
+    ]
+  },
+  {
+    "directory": "e13-H2-inih-241880555-02",
+    "files": [
+      "base-project",
+      "baseline-cache.json",
+      "baseline-full",
+      "baseline-scan",
+      "candidate.patch",
+      "draft-build",
+      "draft.json",
+      "final-full",
+      "full-check.json",
+      "incremental-check.json",
+      "incremental-report.json",
+      "logs",
+      "recheck.json",
+      "repair-plan.json",
+      "repair.json",
+      "request.json",
+      "result.json",
+      "target-full",
+      "target-project",
+      "target-scan",
+      "validation"
+    ]
+  },
+  {
+    "directory": "e13-H2-inih-241880555-01",
+    "files": [
+      "base-project",
+      "baseline-full",
+      "draft-build",
+      "draft.json",
+      "logs",
+      "request.json",
+      "result.json",
+      "target-project"
+    ]
+  },
+  {
+    "directory": "e13-c4-241880555-01",
+    "files": [
+      "base-project",
+      "draft-build",
+      "logs",
+      "request.json",
+      "residue-check",
+      "result.json",
+      "target-project"
+    ]
+  },
+  {
+    "directory": "e13-b-project-b1-05",
+    "files": [
+      "base-project",
+      "baseline-cache.json",
+      "baseline-full",
+      "baseline-scan",
+      "candidate.patch",
+      "draft-build",
+      "draft.json",
+      "final-full",
+      "full-check.json",
+      "incremental-check.json",
+      "incremental-report.json",
+      "logs",
+      "project-profile.json",
+      "recheck.json",
+      "repair-plan.json",
+      "repair.json",
+      "request.json",
+      "result.json",
+      "target-full",
+      "target-project",
+      "target-scan",
+      "validation"
+    ]
+  },
+  {
+    "directory": "e13-b-project-b1-04",
+    "files": [
+      "base-project",
+      "baseline-cache.json",
+      "baseline-full",
+      "baseline-scan",
+      "candidate.patch",
+      "draft-build",
+      "draft.json",
+      "full-check.json",
+      "incremental-check.json",
+      "incremental-report.json",
+      "logs",
+      "repair-plan.json",
+      "repair.json",
+      "request.json",
+      "result.json",
+      "target-full",
+      "target-project",
+      "target-scan",
+      "validation"
+    ]
+  },
+  {
+    "directory": "e13-b-project-b1-03",
+    "files": [
+      "base-project",
+      "baseline-full",
+      "draft-build",
+      "draft.json",
+      "logs",
+      "request.json",
+      "result.json",
+      "target-project"
+    ]
+  },
+  {
+    "directory": "e13-b-project-b1-02",
+    "files": [
+      "base-project",
+      "baseline-full",
+      "draft-build",
+      "draft.json",
+      "logs",
+      "request.json",
+      "result.json",
+      "target-project"
+    ]
+  },
+  {
+    "directory": "e13-b-project-b1-01",
+    "files": [
+      "base-project",
+      "logs",
+      "request.json",
+      "result.json",
+      "target-project"
+    ]
+  },
+  {
+    "directory": "e11-b-241880555-mismatch-20261113",
+    "files": [
+      "base-project",
+      "draft-build",
+      "logs",
+      "request.json",
+      "result.json",
+      "target-project"
+    ]
+  },
+  {
+    "directory": "e12-241880555-20261113a",
+    "files": [
+      "base-project",
+      "baseline-cache.json",
+      "baseline-full",
+      "candidate.patch",
+      "draft-build",
+      "draft-execution",
+      "draft.json",
+      "final-full",
+      "full-check.json",
+      "incremental-check.json",
+      "incremental-report.json",
+      "logs",
+      "recheck.json",
+      "repair-plan.json",
+      "repair.json",
+      "request.json",
+      "result.json",
+      "target-full",
+      "target-project",
+      "validation"
+    ]
+  },
+  {
+    "directory": "e11-b-241880555-20261113b",
+    "files": [
+      "base-project",
+      "candidate.patch",
+      "draft-build",
+      "draft.json",
+      "final-full",
+      "fixed-md-input.json",
+      "fixed-md.json",
+      "logs",
+      "recheck.json",
+      "repair-plan.json",
+      "repair.json",
+      "request.json",
+      "result.json",
+      "target-project",
+      "validation"
+    ]
+  },
+  {
+    "directory": "e11-b-241880555-20261113a",
+    "files": [
+      "base-project",
+      "draft-build",
+      "logs",
+      "request.json",
+      "result.json",
+      "target-project"
+    ]
+  },
+  {
+    "directory": "ci-e8e10",
+    "files": [
+      "41582298352",
+      "41632418582"
+    ]
+  },
+  {
+    "directory": "e10-B-manual.i9gc5v",
+    "files": [
+      "accept",
+      "broken.patch",
+      "candidate.patch",
+      "environment-image-id.txt",
+      "fixed-md-report.json",
+      "gate.json",
+      "patch-plan.json",
+      "project",
+      "recheck-buildchecker",
+      "reject-patch",
+      "reject-test",
+      "results.csv",
+      "source-after-accept.Makefile",
+      "source-before.Makefile",
+      "steps",
+      "student-source-commit.txt",
+      "结论.txt"
+    ]
+  },
+  {
+    "directory": "e9-B-manual.KUAgZz",
+    "files": [
+      "apply-demo",
+      "direct",
+      "direct-input.json",
+      "direct-plan.json",
+      "direct.patch",
+      "environment-image-id.txt",
+      "macro",
+      "macro-input.json",
+      "macro-plan.json",
+      "macro.patch",
+      "mixed",
+      "mixed-input.json",
+      "mixed-plan.json",
+      "mixed.patch",
+      "steps",
+      "student-source-commit.txt",
+      "结论.txt"
+    ]
+  },
+  {
+    "directory": "e8-B-manual.qsW6Xo",
+    "files": [
+      "candidate.patch",
+      "environment-image-id.txt",
+      "expected-failure.json",
+      "fixed-md-report.json",
+      "patch-plan.json",
+      "project",
+      "steps",
+      "student-source-commit.txt",
+      "结论.txt"
+    ]
+  }
+]

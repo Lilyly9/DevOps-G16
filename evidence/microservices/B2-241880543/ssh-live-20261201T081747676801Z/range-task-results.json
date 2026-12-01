@@ -1,0 +1,7 @@
+{
+  "url": "http://127.0.0.1:19090/api/v1/query_range?query=sum+by+%28service%2C+result%29+%28devops_tasks_total%7Bjob%3D~%22e14-buildchecker%7Ce14-draft%7Ce14-echecker%7Ce14-mdfixer%22%7D%29&start=1796111350.274644&end=1796113150.274644&step=5",
+  "status": 200,
+  "content_type": "application/json",
+  "sha256": "fe0a9c4bea7cb81f79535a435811514abe6143f88e0b2daf22791f84363d4f56",
+  "bytes": 1724
+}

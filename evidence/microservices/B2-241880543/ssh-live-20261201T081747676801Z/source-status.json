@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "git",
+    "--no-optional-locks",
+    "-C",
+    "/root/241880555/DevOps-G16",
+    "status",
+    "--short",
+    "--branch"
+  ],
+  "exit_code": 0
+}

@@ -1,0 +1,47 @@
+{
+  "recorded_at_utc": "2026-12-01T06:51:35.729584+00:00",
+  "checks": {
+    "e14-contracts": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "labs/e13e14",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "tests_run": 59,
+      "skipped": 1,
+      "duration_seconds": 32.953
+    },
+    "ssh-launcher-check": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "scripts/collect_b2_ssh.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "tests_run": 0,
+      "skipped": 0,
+      "duration_seconds": 0.219
+    }
+  },
+  "source_sha256": {
+    "scripts/collect_b2_ssh.py": "06360863e53a37dad4dd6c52ed2a89a23f61b010e245325fb65eca100ed2f938",
+    "scripts/b2_ssh_worker.py": "fec1e554da6b59a4c74ee0ea0a147037590d93f768d686f3b81c8d8964c55feb",
+    "labs/e13e14/test_ssh_collection_241880543.py": "2c8f7309c66ec237b3752a1a5a00d8741dbf8a947593700eb3b1e3f13dd2462e",
+    "labs/e11e12/observability.py": "619f897bb967a786ee03f3d3eaa2915948f91ae79dd868d733a9c692a68e5836",
+    "scripts/observability_evidence.py": "c858f4926e1b4719ce17098d2a40284fdd6dada24a6ee635fc39c4be2fef9bc7",
+    "scripts/collect_observability.py": "3019544cd6a20a75e105575e28a5ad86af1a62cbe6d84638bc0afbe3b9427706"
+  },
+  "test_scope": "Offline SSH evidence consumer tests with explicitly synthetic server responses; not a live server run",
+  "new_ssh_tests": 6,
+  "actual_agent_cloud_connection": false,
+  "cloud_acceptance_passed": false,
+  "user_reported_existing_server_running": true,
+  "checks_passed": true
+}

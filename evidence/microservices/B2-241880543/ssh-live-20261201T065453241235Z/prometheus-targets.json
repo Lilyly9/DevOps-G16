@@ -1,0 +1,7 @@
+{
+  "url": "http://127.0.0.1:19090/api/v1/targets",
+  "status": 200,
+  "content_type": "application/json",
+  "sha256": "41f317dbbf594560d6caf11675aa8ff5487d91035a2e0dbfa8b0aba72f7dc74b",
+  "bytes": 2163
+}

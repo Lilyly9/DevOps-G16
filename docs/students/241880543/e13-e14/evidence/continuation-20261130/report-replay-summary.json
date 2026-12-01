@@ -1,0 +1,179 @@
+{
+  "source_commit": "719b4f55eba46509886f4179c47c77cbb7e5eaa8",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "python": "3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)]",
+  "cases": {
+    "stale-outer": {
+      "status": "SUCCEEDED",
+      "expected_rejection": "STALE_REPORT",
+      "handler_http_status": 422,
+      "transport": "in-memory production HTTP handler; no network connection",
+      "input_source": "MANUAL_TEACHING_FIXTURE, not a live paired A report",
+      "commit_before": "2df066ad3a85fc4da7f7965994b0586e69fe4ebc",
+      "commit_after": "2df066ad3a85fc4da7f7965994b0586e69fe4ebc",
+      "job_id": "job-0ba1299917f14960b3fe570d441b8c13",
+      "trace_id": "trace-85a1c2de545b468a81aefc132b9afc89",
+      "source_sha256_before": {
+        ".gitignore": "409f1ed0e6ca8fbf206bc32835f8df4812167b15423cfb52e72ef3a00820e811",
+        "config.h": "3e0a94208536b4647200d58d19ade2b8acd6cd8f7cb331533d74a0e4c16a4b10",
+        "extra.h": "7c7df2268b892c1b83edbfee39299b8e25393fa63d5b0564fbbd55c9c6be6035",
+        "helper.c": "b101efc06a8ac24eeacadf1b5fafa0666b6cc0c4c6da8f6ad109381b17172a57",
+        "main.c": "ca2613d0044667cf77d1ae418793fdcdf99562f892db10104a6e284c2a602623",
+        "Makefile": "0d52e5cba413195deac93215751def0cac8c63998ed60eecce6fbdedf671787a",
+        "unused.h": "e0e2338f9322f463189535ea289d8821df0f4a9dd43e9e350f0728622290b92e"
+      },
+      "source_sha256_after": {
+        ".gitignore": "409f1ed0e6ca8fbf206bc32835f8df4812167b15423cfb52e72ef3a00820e811",
+        "config.h": "3e0a94208536b4647200d58d19ade2b8acd6cd8f7cb331533d74a0e4c16a4b10",
+        "extra.h": "7c7df2268b892c1b83edbfee39299b8e25393fa63d5b0564fbbd55c9c6be6035",
+        "helper.c": "b101efc06a8ac24eeacadf1b5fafa0666b6cc0c4c6da8f6ad109381b17172a57",
+        "main.c": "ca2613d0044667cf77d1ae418793fdcdf99562f892db10104a6e284c2a602623",
+        "Makefile": "0d52e5cba413195deac93215751def0cac8c63998ed60eecce6fbdedf671787a",
+        "unused.h": "e0e2338f9322f463189535ea289d8821df0f4a9dd43e9e350f0728622290b92e"
+      },
+      "original_report_sha256": "f51a030619fa0167f990e582af7af63f97641f0272f397f07b3f9e0cd7dbf0ca",
+      "supplied_report_sha256": "c89068414ebe6561f7b7e2d514301ec5bf8e95a10bcecd5d56d9111a06bf62be",
+      "exit_code": 0
+    },
+    "stale-inner": {
+      "status": "SUCCEEDED",
+      "expected_rejection": "STALE_REPORT",
+      "handler_http_status": 422,
+      "transport": "in-memory production HTTP handler; no network connection",
+      "input_source": "MANUAL_TEACHING_FIXTURE, not a live paired A report",
+      "commit_before": "2df066ad3a85fc4da7f7965994b0586e69fe4ebc",
+      "commit_after": "2df066ad3a85fc4da7f7965994b0586e69fe4ebc",
+      "job_id": "job-8d5c1eefc8c64173b5253fa2ab46b2e3",
+      "trace_id": "trace-2d38fe18e23247c89b6484f6c517a231",
+      "source_sha256_before": {
+        ".gitignore": "409f1ed0e6ca8fbf206bc32835f8df4812167b15423cfb52e72ef3a00820e811",
+        "config.h": "3e0a94208536b4647200d58d19ade2b8acd6cd8f7cb331533d74a0e4c16a4b10",
+        "extra.h": "7c7df2268b892c1b83edbfee39299b8e25393fa63d5b0564fbbd55c9c6be6035",
+        "helper.c": "b101efc06a8ac24eeacadf1b5fafa0666b6cc0c4c6da8f6ad109381b17172a57",
+        "main.c": "ca2613d0044667cf77d1ae418793fdcdf99562f892db10104a6e284c2a602623",
+        "Makefile": "0d52e5cba413195deac93215751def0cac8c63998ed60eecce6fbdedf671787a",
+        "unused.h": "e0e2338f9322f463189535ea289d8821df0f4a9dd43e9e350f0728622290b92e"
+      },
+      "source_sha256_after": {
+        ".gitignore": "409f1ed0e6ca8fbf206bc32835f8df4812167b15423cfb52e72ef3a00820e811",
+        "config.h": "3e0a94208536b4647200d58d19ade2b8acd6cd8f7cb331533d74a0e4c16a4b10",
+        "extra.h": "7c7df2268b892c1b83edbfee39299b8e25393fa63d5b0564fbbd55c9c6be6035",
+        "helper.c": "b101efc06a8ac24eeacadf1b5fafa0666b6cc0c4c6da8f6ad109381b17172a57",
+        "main.c": "ca2613d0044667cf77d1ae418793fdcdf99562f892db10104a6e284c2a602623",
+        "Makefile": "0d52e5cba413195deac93215751def0cac8c63998ed60eecce6fbdedf671787a",
+        "unused.h": "e0e2338f9322f463189535ea289d8821df0f4a9dd43e9e350f0728622290b92e"
+      },
+      "original_report_sha256": "10a0710efafd097f3787da468c4d807b194d11d629627b0a335fef110097b401",
+      "supplied_report_sha256": "981909b3679c07b3d89794e60eb1705bafc6eb18b8ac41dc481a65fb4794d875",
+      "exit_code": 0
+    },
+    "wrong-job": {
+      "status": "SUCCEEDED",
+      "expected_rejection": "REPORT_IDENTITY_MISMATCH",
+      "handler_http_status": 422,
+      "transport": "in-memory production HTTP handler; no network connection",
+      "input_source": "MANUAL_TEACHING_FIXTURE, not a live paired A report",
+      "commit_before": "2df066ad3a85fc4da7f7965994b0586e69fe4ebc",
+      "commit_after": "2df066ad3a85fc4da7f7965994b0586e69fe4ebc",
+      "job_id": "job-fbf54a45244146a0aad2c0cd159785a4",
+      "trace_id": "trace-79282148846646e99cc9913bd37d1c2a",
+      "source_sha256_before": {
+        ".gitignore": "409f1ed0e6ca8fbf206bc32835f8df4812167b15423cfb52e72ef3a00820e811",
+        "config.h": "3e0a94208536b4647200d58d19ade2b8acd6cd8f7cb331533d74a0e4c16a4b10",
+        "extra.h": "7c7df2268b892c1b83edbfee39299b8e25393fa63d5b0564fbbd55c9c6be6035",
+        "helper.c": "b101efc06a8ac24eeacadf1b5fafa0666b6cc0c4c6da8f6ad109381b17172a57",
+        "main.c": "ca2613d0044667cf77d1ae418793fdcdf99562f892db10104a6e284c2a602623",
+        "Makefile": "0d52e5cba413195deac93215751def0cac8c63998ed60eecce6fbdedf671787a",
+        "unused.h": "e0e2338f9322f463189535ea289d8821df0f4a9dd43e9e350f0728622290b92e"
+      },
+      "source_sha256_after": {
+        ".gitignore": "409f1ed0e6ca8fbf206bc32835f8df4812167b15423cfb52e72ef3a00820e811",
+        "config.h": "3e0a94208536b4647200d58d19ade2b8acd6cd8f7cb331533d74a0e4c16a4b10",
+        "extra.h": "7c7df2268b892c1b83edbfee39299b8e25393fa63d5b0564fbbd55c9c6be6035",
+        "helper.c": "b101efc06a8ac24eeacadf1b5fafa0666b6cc0c4c6da8f6ad109381b17172a57",
+        "main.c": "ca2613d0044667cf77d1ae418793fdcdf99562f892db10104a6e284c2a602623",
+        "Makefile": "0d52e5cba413195deac93215751def0cac8c63998ed60eecce6fbdedf671787a",
+        "unused.h": "e0e2338f9322f463189535ea289d8821df0f4a9dd43e9e350f0728622290b92e"
+      },
+      "original_report_sha256": "dd9a4b6b2aef9fee7bcec49093373f81b2e8a867b5b7fbf0142f273be3d50a7c",
+      "supplied_report_sha256": "89b7777fd2d42a781971fac88ebabbd86e18103d83410e1571ce26730c5547a1",
+      "exit_code": 0
+    },
+    "wrong-trace": {
+      "status": "SUCCEEDED",
+      "expected_rejection": "REPORT_IDENTITY_MISMATCH",
+      "handler_http_status": 422,
+      "transport": "in-memory production HTTP handler; no network connection",
+      "input_source": "MANUAL_TEACHING_FIXTURE, not a live paired A report",
+      "commit_before": "2df066ad3a85fc4da7f7965994b0586e69fe4ebc",
+      "commit_after": "2df066ad3a85fc4da7f7965994b0586e69fe4ebc",
+      "job_id": "job-e1d680e3e9e941d080692638be33a87b",
+      "trace_id": "trace-6c23f3d4763f472fba26b262edb54d2a",
+      "source_sha256_before": {
+        ".gitignore": "409f1ed0e6ca8fbf206bc32835f8df4812167b15423cfb52e72ef3a00820e811",
+        "config.h": "3e0a94208536b4647200d58d19ade2b8acd6cd8f7cb331533d74a0e4c16a4b10",
+        "extra.h": "7c7df2268b892c1b83edbfee39299b8e25393fa63d5b0564fbbd55c9c6be6035",
+        "helper.c": "b101efc06a8ac24eeacadf1b5fafa0666b6cc0c4c6da8f6ad109381b17172a57",
+        "main.c": "ca2613d0044667cf77d1ae418793fdcdf99562f892db10104a6e284c2a602623",
+        "Makefile": "0d52e5cba413195deac93215751def0cac8c63998ed60eecce6fbdedf671787a",
+        "unused.h": "e0e2338f9322f463189535ea289d8821df0f4a9dd43e9e350f0728622290b92e"
+      },
+      "source_sha256_after": {
+        ".gitignore": "409f1ed0e6ca8fbf206bc32835f8df4812167b15423cfb52e72ef3a00820e811",
+        "config.h": "3e0a94208536b4647200d58d19ade2b8acd6cd8f7cb331533d74a0e4c16a4b10",
+        "extra.h": "7c7df2268b892c1b83edbfee39299b8e25393fa63d5b0564fbbd55c9c6be6035",
+        "helper.c": "b101efc06a8ac24eeacadf1b5fafa0666b6cc0c4c6da8f6ad109381b17172a57",
+        "main.c": "ca2613d0044667cf77d1ae418793fdcdf99562f892db10104a6e284c2a602623",
+        "Makefile": "0d52e5cba413195deac93215751def0cac8c63998ed60eecce6fbdedf671787a",
+        "unused.h": "e0e2338f9322f463189535ea289d8821df0f4a9dd43e9e350f0728622290b92e"
+      },
+      "original_report_sha256": "138c89620de4ac3735c69fabe3e71bb07d9e06119172aee9e5c33b366d4903b0",
+      "supplied_report_sha256": "a94d943b1d6162dc34c21216574c3322b195eef3e6edad919c8b9c677492d276",
+      "exit_code": 0
+    },
+    "tampered": {
+      "status": "SUCCEEDED",
+      "expected_rejection": "ARTIFACT_HASH_MISMATCH",
+      "handler_http_status": 422,
+      "transport": "in-memory production HTTP handler; no network connection",
+      "input_source": "MANUAL_TEACHING_FIXTURE, not a live paired A report",
+      "commit_before": "2df066ad3a85fc4da7f7965994b0586e69fe4ebc",
+      "commit_after": "2df066ad3a85fc4da7f7965994b0586e69fe4ebc",
+      "job_id": "job-e160a4a7ce604771b0fb7d82c28520fc",
+      "trace_id": "trace-7d2ba577c1ff477eb9fa0dd70dc646a3",
+      "source_sha256_before": {
+        ".gitignore": "409f1ed0e6ca8fbf206bc32835f8df4812167b15423cfb52e72ef3a00820e811",
+        "config.h": "3e0a94208536b4647200d58d19ade2b8acd6cd8f7cb331533d74a0e4c16a4b10",
+        "extra.h": "7c7df2268b892c1b83edbfee39299b8e25393fa63d5b0564fbbd55c9c6be6035",
+        "helper.c": "b101efc06a8ac24eeacadf1b5fafa0666b6cc0c4c6da8f6ad109381b17172a57",
+        "main.c": "ca2613d0044667cf77d1ae418793fdcdf99562f892db10104a6e284c2a602623",
+        "Makefile": "0d52e5cba413195deac93215751def0cac8c63998ed60eecce6fbdedf671787a",
+        "unused.h": "e0e2338f9322f463189535ea289d8821df0f4a9dd43e9e350f0728622290b92e"
+      },
+      "source_sha256_after": {
+        ".gitignore": "409f1ed0e6ca8fbf206bc32835f8df4812167b15423cfb52e72ef3a00820e811",
+        "config.h": "3e0a94208536b4647200d58d19ade2b8acd6cd8f7cb331533d74a0e4c16a4b10",
+        "extra.h": "7c7df2268b892c1b83edbfee39299b8e25393fa63d5b0564fbbd55c9c6be6035",
+        "helper.c": "b101efc06a8ac24eeacadf1b5fafa0666b6cc0c4c6da8f6ad109381b17172a57",
+        "main.c": "ca2613d0044667cf77d1ae418793fdcdf99562f892db10104a6e284c2a602623",
+        "Makefile": "0d52e5cba413195deac93215751def0cac8c63998ed60eecce6fbdedf671787a",
+        "unused.h": "e0e2338f9322f463189535ea289d8821df0f4a9dd43e9e350f0728622290b92e"
+      },
+      "original_report_sha256": "f656827cc797e937d89a7fb6148a5665ae70f3a4a8d25e2ebec93b0a2b679d0d",
+      "supplied_report_sha256": "bbe537d3b66aaf01666fbe5833adba58894d91e2d525a9aa6b11f79724c82d9b",
+      "exit_code": 0
+    }
+  },
+  "implementation_sha256": {
+    "labs/e13e14/service.py": "a31b01bf7014535633f5edc3abaef8302d4aa9dc1e83358a945d7e63133d9ff6",
+    "labs/e13e14/orchestrate.py": "b905047af5f93d8efb3e8fa1c5ecfd5109697dd97989d8421e35280c84386723",
+    "docs/students/241880543/e13-e14/run_review.py": "71e4e48074e9b65ed76af31a77e1819fc5f224311e7e3340a5c55951d336045f"
+  },
+  "scope": "B2 local report rejection replay; not group or container acceptance",
+  "c7": {
+    "status": "NOT_RUN",
+    "reason": "Supply --c7-request on the Linux Docker host"
+  },
+  "status": "SUCCEEDED",
+  "exit_code": 0
+}

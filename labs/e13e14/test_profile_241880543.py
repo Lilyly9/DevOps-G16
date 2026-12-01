@@ -1,6 +1,7 @@
 """E14 must preserve real project Git snapshots and reject unsafe selection."""
 import hashlib
 import importlib.util
+import os
 from pathlib import Path
 import shutil
 import subprocess
@@ -10,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[2]
 spec = importlib.util.spec_from_file_location('e14_orchestrate', ROOT/'labs/e13e14/orchestrate.py')
 e14 = importlib.util.module_from_spec(spec); spec.loader.exec_module(e14)
 class RealProjectSnapshots(unittest.TestCase):
+    @unittest.skipUnless(os.name == 'posix', 'Git snapshot integration requires the Linux course host')
     def test_real_profile_preserves_source_and_snapshot_identity(self):
         with tempfile.TemporaryDirectory() as folder:
             root=Path(folder);repo=root/'repo'

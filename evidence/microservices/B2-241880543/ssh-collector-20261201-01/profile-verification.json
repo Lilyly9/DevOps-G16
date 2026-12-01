@@ -1,0 +1,56 @@
+{
+  "recorded_at_utc": "2026-12-01T07:11:47.812959+00:00",
+  "checks": {
+    "profile-consumer-tests": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "labs/e13e14",
+        "-p",
+        "test_ssh_collection_241880543.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "tests_run": 10
+    },
+    "profile-window-tests": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "labs/e13e14",
+        "-p",
+        "test_observability_window_241880543.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "tests_run": 13
+    },
+    "final-diff-check": {
+      "argv": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "tests_run": 0
+    }
+  },
+  "source_sha256": {
+    "scripts/b2_ssh_worker.py": "286208e11f171ef19fea40f8059f00fb00c6e062f29a71dbf0fecebaa04a5dd6",
+    "scripts/collect_b2_ssh.py": "c1a2a54b41111ad579843e4beaf91bbfa95c9748fced2ceaa005b4da1ed1a876",
+    "scripts/observability_evidence.py": "61669bf044edb907a52f702f2cf5d5dbf63eb55dffbbb927c136e9cdf94e3494",
+    "labs/e13e14/test_ssh_collection_241880543.py": "db29d5927ef633328121865037dd5d94cb0e2539de3c42886d038b86066f4035",
+    "monitoring/server-e13e14/profile.json": "8669f118bf3d85b2d09e5d060b56a6bd50adedcd948acd1e5f0d1e49a67ede63",
+    "monitoring/server-e13e14/dashboard.json": "f359875e586a14f500d3feff76b67d4a2ab2bc3ce3e177848fb0364f519a2bf6"
+  },
+  "test_scope": "Synthetic consumer regressions, plus a separate read-only review of actual server originals",
+  "real_server_originals": "evidence/microservices/B2-241880543/ssh-live-20261201T065453241235Z",
+  "server_config_updated": false,
+  "cloud_acceptance_passed": false
+}

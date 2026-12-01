@@ -1,0 +1,87 @@
+test_a_different_dashboard_is_not_overwritten (test_b2_deployment_241880543.B2DeploymentGuards) ... ok
+test_changed_b1_sources_are_refused_without_replacing_files (test_b2_deployment_241880543.B2DeploymentGuards) ... ok
+test_combined_ssh_program_loads_without_running_deployment_and_is_target_scoped (test_b2_deployment_241880543.B2DeploymentGuards) ... ok
+test_existing_successful_real_input_is_selected_and_secrets_are_not_copied (test_b2_deployment_241880543.B2DeploymentGuards) ... ok
+test_incompatible_preferred_request_is_skipped (test_b2_deployment_241880543.B2DeploymentGuards) ... ok
+test_legacy_real_layout_requires_existing_declared_configuration (test_b2_deployment_241880543.B2DeploymentGuards) ... ok
+test_modern_dashboard_create_uses_dedicated_name_and_no_overwrite (test_b2_deployment_241880543.B2DeploymentGuards) ... ok
+test_profile_transfer_changes_only_fresh_snapshot_and_retains_git_commit (test_b2_deployment_241880543.B2DeploymentGuards) ... ok
+test_profile_transfer_preserves_existing_snapshot_configuration (test_b2_deployment_241880543.B2DeploymentGuards) ... ok
+test_request_inspection_binds_prior_profile_to_exact_repo_and_commit_pair (test_b2_deployment_241880543.B2DeploymentGuards) ... ok
+test_verification_uses_the_existing_image_and_host_loopback_with_scoped_git_trust (test_b2_deployment_241880543.B2DeploymentGuards) ... ok
+test_b1_final_full_path_is_recheck_and_original_business_payload_is_preserved (test_b2_entry_241880543.B2ExistingEntry) ... ok
+test_existing_health_and_legacy_metrics_remain_available (test_b2_entry_241880543.B2ExistingEntry) ... ok
+test_explicit_stage_overrides_the_legacy_folder_inference (test_b2_entry_241880543.B2ExistingEntry) ... ok
+test_long_business_call_does_not_block_metrics_handler (test_b2_entry_241880543.B2ExistingEntry) ... ok
+test_nonobject_input_is_rejected_before_business_execution (test_b2_entry_241880543.B2ExistingEntry) ... ok
+test_rejection_has_identifiable_error_and_retry_fields_without_raw_traceback (test_b2_entry_241880543.B2ExistingEntry) ... ok
+test_accepted_validation_must_belong_to_this_patch (test_course_b2_241880543.ProjectReviewB2) ... ok
+test_complete_course_format_has_correlated_patch_validation_and_images (test_course_b2_241880543.ProjectReviewB2) ... ok
+test_course_export_without_execution_records_does_not_prove_same_image (test_course_b2_241880543.ProjectReviewB2) ... ok
+test_execution_reference_cannot_escape_the_source_folder (test_course_b2_241880543.ProjectReviewB2) ... ok
+test_mismatched_execution_image_is_not_accepted_from_metadata_alone (test_course_b2_241880543.ProjectReviewB2) ... ok
+test_missing_incremental_header_check_is_not_a_complete_validation (test_course_b2_241880543.ProjectReviewB2) ... ok
+test_remaining_missing_dependency_rejects_final_success (test_course_b2_241880543.ProjectReviewB2) ... ok
+test_repair_must_reference_the_exact_current_incremental_report (test_course_b2_241880543.ProjectReviewB2) ... ok
+test_stale_inner_report_is_rejected_even_if_outer_artifact_hash_is_current (test_course_b2_241880543.ProjectReviewB2) ... ok
+test_tampered_patch_is_rejected_by_its_artifact_hash (test_course_b2_241880543.ProjectReviewB2) ... ok
+test_imported_teacher_sources_match_original_byte_hashes (test_course_b2_241880543.TeacherSourceImportB2) ... ok
+test_original_course_submission_cli_is_available_without_network (test_course_b2_241880543.TeacherSourceImportB2) ... ok
+test_changed_inner_artifact_is_rejected (test_handoff.HandoffTests) ... ok
+test_live_a_report_becomes_b_input_with_provenance (test_handoff.HandoffTests) ... ok
+test_other_target_is_rejected (test_handoff.HandoffTests) ... ok
+test_fresh_attempt_after_failure_keeps_previous_evidence_and_new_identity (test_mdfixer_241880543.FourServiceRollbackB2) ... ok
+test_missing_makefile_during_recheck_is_recreated (test_mdfixer_241880543.FourServiceRollbackB2) ... ok
+test_remaining_missing_dependency_restores_remote_candidate (test_mdfixer_241880543.FourServiceRollbackB2) ... ok
+test_remote_http_rejection_keeps_structured_error_and_response_evidence (test_mdfixer_241880543.FourServiceRollbackB2) ... ok
+test_remote_recheck_timeout_restores_remote_candidate (test_mdfixer_241880543.FourServiceRollbackB2) ... ok
+test_remote_repair_failure_restores_before_recheck (test_mdfixer_241880543.FourServiceRollbackB2) ... ok
+test_success_keeps_patch_and_five_stage_artifacts (test_mdfixer_241880543.FourServiceRollbackB2) ... ok
+test_http_handler_preserves_mdfixer_error_code_and_task_identity (test_mdfixer_241880543.ReportAdmissionB2) ... ok
+test_invalid_envelope_and_data_are_schema_errors (test_mdfixer_241880543.ReportAdmissionB2) ... ok
+test_outer_and_inner_stale_reports_are_rejected_before_output_creation (test_mdfixer_241880543.ReportAdmissionB2) ... ok
+test_tampered_report_is_rejected_with_transfer_error (test_mdfixer_241880543.ReportAdmissionB2) ... ok
+test_wrong_job_and_trace_cannot_consume_other_task_reports (test_mdfixer_241880543.ReportAdmissionB2) ... ok
+test_dashboard_has_all_three_required_panels_and_provisioned_datasource (test_observability_241880543.EvidenceContractsB2) ... ok
+test_job_filter_matches_exact_id_through_docker_prefix_and_orders_utc (test_observability_241880543.EvidenceContractsB2) ... ok
+test_targets_require_four_real_service_names_and_distinguish_down (test_observability_241880543.EvidenceContractsB2) ... ok
+test_trace_filter_refuses_mixed_trace_or_incomplete_failure_fields (test_observability_241880543.EvidenceContractsB2) ... ok
+test_concurrent_updates_do_not_lose_counts_or_histogram_samples (test_observability_241880543.MetricContractsB2) ... ok
+test_histogram_boundaries_counters_and_failures_match_observations (test_observability_241880543.MetricContractsB2) ... ok
+test_invalid_duration_and_unbounded_stage_are_rejected_without_new_series (test_observability_241880543.MetricContractsB2) ... ok
+test_metrics_can_be_read_while_business_execution_holds_its_lock (test_observability_241880543.ServiceInstrumentationB2) ... ok
+test_metrics_route_has_prometheus_content_type_and_does_not_count_scrapes (test_observability_241880543.ServiceInstrumentationB2) ... ok
+test_nonobject_json_is_rejected_and_logs_do_not_dump_request_or_exception (test_observability_241880543.ServiceInstrumentationB2) ... ok
+test_success_and_timeout_have_correlated_unified_logs_and_result_metrics (test_observability_241880543.ServiceInstrumentationB2) ... ok
+test_collector_accepts_full_fixture_but_fault_mode_never_claims_acceptance (test_observability_window_241880543.CollectorModeB2)
+Exercise the CLI with injected HTTP/subprocess responses, with no sockets or Docker. ... ok
+test_complete_job_needs_all_five_start_and_terminal_pairs (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_endpoint_serving_another_roles_metrics_is_rejected (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_failure_counter_disagreement_is_rejected (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_histogram_bucket_that_exceeds_count_is_rejected (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_missing_role_cannot_pass_full_range_acceptance (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_missing_series_and_job_labels_are_rejected (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_nonfinite_and_fractional_counts_are_rejected (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_prometheus_millisecond_resolution_matches_microsecond_collection_time (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_range_queries_preserve_down_samples_and_idle_duration_nan (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_range_rejects_wrong_target_outside_window_and_invalid_up_values (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_raw_metrics_from_each_real_producer_pass_the_consumer (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_trace_outside_metric_window_is_rejected_and_partial_fault_chain_is_marked (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_windows_require_timezone_both_endpoints_and_bounded_resolution (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_project_path_cannot_escape_snapshot (test_profile_241880543.RealProjectSnapshots) ... ok
+test_real_profile_preserves_source_and_snapshot_identity (test_profile_241880543.RealProjectSnapshots) ... skipped 'Git snapshot integration requires the Linux course host'
+test_archive_checks_saved_hashes_and_never_asserts_complete_course_acceptance (test_ssh_collection_241880543.SSHCollectionB2) ... ok
+test_existing_b1_target_jobs_are_validated_without_rewriting_the_original_labels (test_ssh_collection_241880543.SSHCollectionB2) ... ok
+test_full_synthetic_snapshot_uses_production_metric_validators_and_redacts_secrets (test_ssh_collection_241880543.SSHCollectionB2) ... ok
+test_healthy_but_misidentified_or_duplicate_targets_are_rejected (test_ssh_collection_241880543.SSHCollectionB2) ... ok
+test_json_escaped_credentials_are_redacted_with_their_original_hash_retained (test_ssh_collection_241880543.SSHCollectionB2) ... ok
+test_one_login_command_keeps_credentials_out_and_rejects_option_injection (test_ssh_collection_241880543.SSHCollectionB2) ... ok
+test_partial_newest_job_does_not_hide_an_older_complete_job (test_ssh_collection_241880543.SSHCollectionB2) ... ok
+test_source_inspection_is_scoped_and_never_reads_environment_files_or_runs_http (test_ssh_collection_241880543.SSHCollectionB2) ... ok
+test_unsafe_and_windows_alias_archive_paths_are_refused_before_any_write (test_ssh_collection_241880543.SSHCollectionB2) ... ok
+test_unstructured_logs_and_unavailable_http_produce_gaps_without_fake_job_ids (test_ssh_collection_241880543.SSHCollectionB2) ... ok
+
+----------------------------------------------------------------------
+Ran 81 tests in 25.138s
+
+OK (skipped=1)

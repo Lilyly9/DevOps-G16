@@ -1,0 +1,19 @@
+test_collector_accepts_full_fixture_but_fault_mode_never_claims_acceptance (test_observability_window_241880543.CollectorModeB2)
+Exercise the CLI with injected HTTP/subprocess responses, with no sockets or Docker. ... ok
+test_complete_job_needs_all_five_start_and_terminal_pairs (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_endpoint_serving_another_roles_metrics_is_rejected (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_failure_counter_disagreement_is_rejected (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_histogram_bucket_that_exceeds_count_is_rejected (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_missing_role_cannot_pass_full_range_acceptance (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_missing_series_and_job_labels_are_rejected (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_nonfinite_and_fractional_counts_are_rejected (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_range_queries_preserve_down_samples_and_idle_duration_nan (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_range_rejects_wrong_target_outside_window_and_invalid_up_values (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_raw_metrics_from_each_real_producer_pass_the_consumer (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_trace_outside_metric_window_is_rejected_and_partial_fault_chain_is_marked (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+test_windows_require_timezone_both_endpoints_and_bounded_resolution (test_observability_window_241880543.MonitoringEvidenceB2) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.124s
+
+OK

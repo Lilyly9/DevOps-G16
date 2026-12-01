@@ -1,0 +1,10 @@
+# Merge with B1's existing compose.yaml. Business implementations are retained.
+services:
+  draft:
+    command: [python3, -B, labs/e13e14/b2_service.py]
+  buildchecker:
+    command: [python3, -B, labs/e13e14/b2_service.py]
+  echecker:
+    command: [python3, -B, labs/e13e14/b2_service.py]
+  mdfixer:
+    command: [python3, -B, labs/e13e14/b2_service.py]

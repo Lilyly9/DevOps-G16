@@ -1,0 +1,19 @@
+{
+  "name": "incremental-check",
+  "commit": "1b1b0c4712e67e38c703ef6e310776e0c4ce4cb9",
+  "job_id": "job-b3caf2fc2bba444e8430b12400114f90",
+  "trace_id": "trace-b8470e90ea8f4ba4994d5372fa2d455a",
+  "status": "SUCCEEDED",
+  "data": {
+    "status": "SUCCEEDED",
+    "report": "/course/work/b2-observability-job-20261201T085726825470Z/incremental/incremental-check.json",
+    "sha256": "67a0f512645f6c4be113e1517b8685cbbf1ecf7fe5b8578b85abf603ab784eef",
+    "findings": [
+      {
+        "type": "MISSING",
+        "target": "eta_cli.o",
+        "dependency": "defaults.h"
+      }
+    ]
+  }
+}

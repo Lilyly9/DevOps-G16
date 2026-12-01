@@ -35,11 +35,20 @@ def credential_lookup(expression):
         node = ast.parse(expression.strip(), mode="eval").body
     except (SyntaxError, ValueError):
         return False
-    return (isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute)
-            and isinstance(node.func.value, ast.Name) and node.func.attr == "get"
-            and len(node.args) == 1 and not node.keywords
-            and isinstance(node.args[0], ast.Constant)
-            and node.args[0].value in ("password", "token", "api_key", "secret"))
+    if not (isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute)
+            and node.func.attr == "get" and len(node.args) == 1 and not node.keywords
+            and isinstance(node.args[0], ast.Constant) and isinstance(node.args[0].value, str)):
+        return False
+    owner = node.func.value
+    environment = (isinstance(owner, ast.Attribute) and owner.attr == "environ"
+                   and isinstance(owner.value, ast.Name) and owner.value.id == "os")
+    return environment or (isinstance(owner, ast.Name)
+                           and node.args[0].value in ("password", "token", "api_key", "secret", "GF_SECURITY_ADMIN_PASSWORD"))
+
+
+def generated_secret(value):
+    """The course template generates this value at runtime; suffixes still fail."""
+    return re.fullmatch(r"\{secrets\.token_urlsafe\([0-9]+\)\}(?:\\n)?", value) is not None
 
 
 def scan_text(text, where):
@@ -49,7 +58,7 @@ def scan_text(text, where):
             for m in pat.finditer(line):
                 value = m.group(m.lastindex or 0)
                 if name == "密钥赋值" and (PLACEHOLDER.search(value) or
-                        credential_lookup(line[m.start(1):])):
+                        credential_lookup(line[m.start(1):]) or generated_secret(value)):
                     continue
                 hits.append(f"{where}:{n}  {name}  {mask(value)}")
     return hits

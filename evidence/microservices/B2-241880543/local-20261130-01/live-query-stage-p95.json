@@ -1,0 +1,6 @@
+{
+  "url": "http://127.0.0.1:19090/api/v1/query?query=histogram_quantile%280.95%2C+sum+by+%28le%2C+service%2C+stage%29+%28rate%28devops_stage_duration_seconds_bucket%5B1m%5D%29%29%29",
+  "status": null,
+  "error_type": "URLError",
+  "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+}

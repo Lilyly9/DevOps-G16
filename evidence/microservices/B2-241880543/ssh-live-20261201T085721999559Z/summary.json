@@ -1,0 +1,210 @@
+{
+  "started_at": "2026-12-01T08:57:47.817383+00:00",
+  "scope": "SSH collection of existing server services; no new business task or deployment",
+  "repository": "/root/241880555/DevOps-G16",
+  "compose_project": "e13e14",
+  "checks": {
+    "hostname": true,
+    "docker_version": true,
+    "compose_version": true,
+    "source_commit": true,
+    "source_status": true,
+    "container_list": true,
+    "container_inspect": true,
+    "business_containers_healthy": true,
+    "logs_buildchecker": true,
+    "logs_echecker": true,
+    "logs_draft": true,
+    "logs_mdfixer": true,
+    "collection_window": true,
+    "complete_job_trace": true,
+    "prometheus_targets": true,
+    "target_identity": true,
+    "business_targets_up": true,
+    "metrics_http_buildchecker": true,
+    "metrics_buildchecker": true,
+    "metrics_http_echecker": true,
+    "metrics_echecker": true,
+    "metrics_http_draft": true,
+    "metrics_draft": true,
+    "metrics_http_mdfixer": true,
+    "metrics_mdfixer": true,
+    "query_up": true,
+    "range_up": true,
+    "query_task-results": true,
+    "range_task-results": true,
+    "query_failures": true,
+    "range_failures": true,
+    "query_stage-p95": true,
+    "range_stage-p95": true,
+    "grafana_health": true,
+    "grafana_database": true,
+    "grafana_credentials_available": true,
+    "grafana_datasources": true,
+    "grafana_datasource_url": true,
+    "grafana_search": true,
+    "grafana_dashboard_0": true,
+    "grafana_required_queries": true
+  },
+  "errors": [],
+  "job_id": "job-b3caf2fc2bba444e8430b12400114f90",
+  "trace_id": "trace-b8470e90ea8f4ba4994d5372fa2d455a",
+  "acceptance_passed": false,
+  "pending": [
+    "actual Targets UI screenshot",
+    "B1 independent review",
+    "PR and remote CI",
+    "B1/B3 current integration and fault-window evidence when not already available"
+  ],
+  "job_candidates": 2,
+  "trace_chain": {
+    "complete_successful_chain": true,
+    "finished_stages": [
+      "buildchecker/full-check",
+      "buildchecker/recheck",
+      "draft/draft",
+      "echecker/incremental-check",
+      "mdfixer/repair"
+    ],
+    "unfinished_stages": [],
+    "missing_stages": []
+  },
+  "metric_window": {
+    "start": "2026-12-01T08:57:03.646000+00:00",
+    "end": "2026-12-01T08:57:47.955000+00:00",
+    "start_epoch": 1796115423.646,
+    "end_epoch": 1796115467.955,
+    "step_seconds": 5
+  },
+  "target_identity": {
+    "target_jobs": {
+      "buildchecker": "e14-buildchecker",
+      "draft": "e14-draft",
+      "echecker": "e14-echecker",
+      "mdfixer": "e14-mdfixer"
+    },
+    "health": {
+      "buildchecker": "up",
+      "draft": "up",
+      "echecker": "up",
+      "mdfixer": "up"
+    },
+    "targets_all_up": true,
+    "note": "Job labels are preserved exactly; service identity is checked against the Compose endpoint."
+  },
+  "observed_metric_names": {
+    "buildchecker": [
+      "devops_service_info",
+      "devops_stage_duration_seconds",
+      "devops_task_failures_total",
+      "devops_tasks_total",
+      "lab_job_duration_seconds",
+      "lab_jobs_total"
+    ],
+    "echecker": [
+      "devops_service_info",
+      "devops_stage_duration_seconds",
+      "devops_task_failures_total",
+      "devops_tasks_total",
+      "lab_job_duration_seconds",
+      "lab_jobs_total"
+    ],
+    "draft": [
+      "devops_service_info",
+      "devops_stage_duration_seconds",
+      "devops_task_failures_total",
+      "devops_tasks_total",
+      "lab_job_duration_seconds",
+      "lab_jobs_total"
+    ],
+    "mdfixer": [
+      "devops_service_info",
+      "devops_stage_duration_seconds",
+      "devops_task_failures_total",
+      "devops_tasks_total",
+      "lab_job_duration_seconds",
+      "lab_jobs_total"
+    ]
+  },
+  "metric_contracts": {
+    "buildchecker": {
+      "service": "buildchecker",
+      "series": 95,
+      "stage_calls": 3,
+      "failures": 0
+    },
+    "echecker": {
+      "service": "echecker",
+      "series": 48,
+      "stage_calls": 1,
+      "failures": 0
+    },
+    "draft": {
+      "service": "draft",
+      "series": 48,
+      "stage_calls": 1,
+      "failures": 0
+    },
+    "mdfixer": {
+      "service": "mdfixer",
+      "series": 48,
+      "stage_calls": 2,
+      "failures": 1
+    }
+  },
+  "matching_dashboard_uids": [
+    "b16-b2-241880543"
+  ],
+  "automated_checks_passed": true,
+  "status": "AUTOMATED_CHECKS_PASSED",
+  "finished_at": "2026-12-01T08:57:47.992633+00:00",
+  "deployment": {
+    "status": "DEPLOYED_AND_VERIFIED",
+    "verification_directory": "/root/241880555/DevOps-G16/work/b2-observability-job-20261201T085726825470Z",
+    "project_review": {
+      "job_id": "job-b3caf2fc2bba444e8430b12400114f90",
+      "trace_id": "trace-b8470e90ea8f4ba4994d5372fa2d455a",
+      "target_commit": "1b1b0c4712e67e38c703ef6e310776e0c4ce4cb9",
+      "patch_sha256": "02c5087bea9a505a77f83a2fd7955419db8c0a9aa193337a9f26aaa79a8795f0",
+      "validation": {
+        "accepted": true,
+        "checks": {
+          "patch_applies": true,
+          "build": true,
+          "project_make_test": true,
+          "test": true,
+          "header_change": true,
+          "no_missing": true
+        },
+        "error": null,
+        "source_unchanged": false,
+        "rollback": false,
+        "source_sha256_before": "84338a60d7e24c69a997faa64b12c86567318e4a38a4d32b8077a076e082cf29",
+        "source_sha256_after": "1d59da25d908c93b3b1afd85bd8aeeeb8f3d00cdb65895f6807f7fabf64b3869",
+        "patch_sha256": "02c5087bea9a505a77f83a2fd7955419db8c0a9aa193337a9f26aaa79a8795f0",
+        "outputs": {
+          "expected": "eta_seconds=13",
+          "actual": "eta_seconds=13",
+          "expected_after_header_change": "eta_seconds=20",
+          "actual_after_header_change": "eta_seconds=20"
+        }
+      },
+      "remaining_missing": 0,
+      "draft_image_handoff": "not independently established by this E14 observability verification"
+    },
+    "negative_probe": {
+      "job_id": "job-53020bcff3104746ae86badc88fd98ac",
+      "trace_id": "trace-9ec624e68dfc45e79cbaa797dd9e3138",
+      "http_status": 422,
+      "response": {
+        "status": "FAILED",
+        "role": "mdfixer",
+        "error_code": "REPORT_IDENTITY_MISMATCH",
+        "error": "Report identity mismatch"
+      },
+      "makefile_unchanged": true,
+      "output_created": false,
+      "scope": "MDFixer report identity rejection, not the B3 service-stop fault experiment"
+    }
+  }
+}

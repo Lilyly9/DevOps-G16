@@ -1,0 +1,15 @@
+test_archive_checks_saved_hashes_and_never_asserts_complete_course_acceptance (test_ssh_collection_241880543.SSHCollectionB2) ... ok
+test_existing_b1_target_jobs_are_validated_without_rewriting_the_original_labels (test_ssh_collection_241880543.SSHCollectionB2) ... ok
+test_full_synthetic_snapshot_uses_production_metric_validators_and_redacts_secrets (test_ssh_collection_241880543.SSHCollectionB2) ... ok
+test_healthy_but_misidentified_or_duplicate_targets_are_rejected (test_ssh_collection_241880543.SSHCollectionB2) ... ok
+test_json_escaped_credentials_are_redacted_with_their_original_hash_retained (test_ssh_collection_241880543.SSHCollectionB2) ... ok
+test_one_login_command_keeps_credentials_out_and_rejects_option_injection (test_ssh_collection_241880543.SSHCollectionB2) ... ok
+test_partial_newest_job_does_not_hide_an_older_complete_job (test_ssh_collection_241880543.SSHCollectionB2) ... ok
+test_source_inspection_is_scoped_and_never_reads_environment_files_or_runs_http (test_ssh_collection_241880543.SSHCollectionB2) ... ok
+test_unsafe_and_windows_alias_archive_paths_are_refused_before_any_write (test_ssh_collection_241880543.SSHCollectionB2) ... ok
+test_unstructured_logs_and_unavailable_http_produce_gaps_without_fake_job_ids (test_ssh_collection_241880543.SSHCollectionB2) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.135s
+
+OK

@@ -1,0 +1,80 @@
+{
+  "schema_version": "e14-compose-1",
+  "job_id": "job-a7add9c1d5954ba4a69ed56b82e1a575",
+  "trace_id": "trace-48f47a5bb68a41e594ab531a97458a10",
+  "status": "FAILED",
+  "stages": [],
+  "error": "Unsupported teaching project profile",
+  "artifacts": [
+    {
+      "uri": "base-project/.dockerignore",
+      "sha256": "b62cb46a052729bfd832eecf492950a74b992029a2ad8637cd4868cda250388e",
+      "bytes": 39
+    },
+    {
+      "uri": "base-project/.gitignore",
+      "sha256": "58d1112c71ba229bbc8f48379e03a9182fa2cdb6ace7bb0de2cb9467c87cfa9d",
+      "bytes": 37
+    },
+    {
+      "uri": "base-project/Dockerfile.broken",
+      "sha256": "13477a1c4b56ff6fc53448404b72bb44fa960a026d252968cddf0e83081af491",
+      "bytes": 132
+    },
+    {
+      "uri": "base-project/Makefile",
+      "sha256": "84338a60d7e24c69a997faa64b12c86567318e4a38a4d32b8077a076e082cf29",
+      "bytes": 377
+    },
+    {
+      "uri": "base-project/README.md",
+      "sha256": "a650c50e288033025a98f55413f95d5eb9a7f03305efffb73a0d11dfd320adde",
+      "bytes": 681
+    },
+    {
+      "uri": "base-project/candidate.Dockerfile",
+      "sha256": "d634531efe4f317a72f8eb4d1ff314c67e8c40070382d031314b2afe9dda2467",
+      "bytes": 574
+    },
+    {
+      "uri": "base-project/estimate.c",
+      "sha256": "d4d7d905d36f981088920867e11cf56977993df6d409b9e91f6575d288c39bcb",
+      "bytes": 196
+    },
+    {
+      "uri": "base-project/estimate.h",
+      "sha256": "4da25ca715130882e710c767bb742b863ed97f0de93db64a89fe41fd6403f03f",
+      "bytes": 241
+    },
+    {
+      "uri": "base-project/eta_cli.c",
+      "sha256": "58b49fd97bd57af881e2e2b66df80493a490185f0d52b8518b68ffae4a1451b4",
+      "bytes": 1184
+    },
+    {
+      "uri": "base-project/tests/smoke.sh",
+      "sha256": "47634c0ebc61dd53e8266d5402f50e46852cdb33abd4691291997b2571ce8ba8",
+      "bytes": 702
+    },
+    {
+      "uri": "logs/base-project-checkout.log",
+      "sha256": "3c0c1389534f019dc89ef97795a635e589d452107e057fb3ee577c8ddbfae2d4",
+      "bytes": 89
+    },
+    {
+      "uri": "logs/base-project-clone.log",
+      "sha256": "15f0441f75a73156c79825ab5563644065380861f9194678d63efe240b6e1394",
+      "bytes": 94
+    },
+    {
+      "uri": "logs/base-project-resolve.log",
+      "sha256": "0da0ed83a4b1a6052eb936ef6d909532d1fc515b92f5db306638b6b64a9cc655",
+      "bytes": 41
+    },
+    {
+      "uri": "request.json",
+      "sha256": "73a96745040e16f0dd147eacfc4cf1dd3570889a317436eb1a193b6f1cf6c89a",
+      "bytes": 283
+    }
+  ]
+}

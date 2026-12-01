@@ -1,0 +1,18 @@
+# E14 four-container roles scraped over the Compose network by service name
+# and container port (all roles serve :8080 in-container).
+global:
+  scrape_interval: 4s
+  scrape_timeout: 2s
+scrape_configs:
+  - job_name: e14-draft
+    static_configs:
+      - targets: ['draft:8080']
+  - job_name: e14-buildchecker
+    static_configs:
+      - targets: ['buildchecker:8080']
+  - job_name: e14-echecker
+    static_configs:
+      - targets: ['echecker:8080']
+  - job_name: e14-mdfixer
+    static_configs:
+      - targets: ['mdfixer:8080']

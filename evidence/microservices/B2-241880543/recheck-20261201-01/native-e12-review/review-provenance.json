@@ -1,0 +1,18 @@
+{
+  "source_archive": "docs/students/241880543/e13-e14/evidence/continuation-20261123/c1-b-recovery.zip",
+  "source_archive_sha256": "a4b947d23ff5cec31cb4f876cc8182b3e0b709c4de47b5cd639c008c3e311936",
+  "source_crc_passed": true,
+  "source_run_date": "2026-11-23",
+  "source_owner": "B2 / 241880543",
+  "scope": "2026-12-01 read-only review of historical E12 evidence, not a new execution",
+  "source_result_sha256": "7d4f73e3b3387d3bef3b311920400a18b46baa310ef6e5646326c5fa61cf420e",
+  "argv": [
+    "D:\\Tools\\Software\\python\\python.exe",
+    "scripts/verify_b2_project.py",
+    "work/b2-course-archive-20261130-01/b",
+    "--out",
+    "evidence/microservices/B2-241880543/recheck-20261201-01/native-e12-review",
+    "--require-image-handoff"
+  ],
+  "exit_code": 0
+}

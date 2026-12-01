@@ -1,0 +1,61 @@
+{
+  "started_at": "2026-12-01T02:37:59.319773+00:00",
+  "job_id": "job-2537dfb29a8048f395abdc3d7d2ac282",
+  "trace_id": "trace-9d4b8be27dc049c3b8ce1274bc66c36b",
+  "checks": {
+    "source_identity": true,
+    "copy_service_logs": true,
+    "job_trace": true,
+    "job_trace_chain": true
+  },
+  "errors": [],
+  "scope": "existing logs only",
+  "acceptance_passed": false,
+  "source_commit": "719b4f55eba46509886f4179c47c77cbb7e5eaa8",
+  "log_services": [
+    "mdfixer"
+  ],
+  "log_records": 2,
+  "trace_chain": {
+    "complete_successful_chain": false,
+    "finished_stages": [
+      "mdfixer/repair"
+    ],
+    "unfinished_stages": [],
+    "missing_stages": [
+      "buildchecker/full-check",
+      "buildchecker/recheck",
+      "draft/draft",
+      "echecker/incremental-check"
+    ]
+  },
+  "status": "COLLECTED",
+  "finished_at": "2026-12-01T02:37:59.436768+00:00",
+  "artifacts": [
+    {
+      "path": "job-trace.log",
+      "sha256": "0f3ce5c0d4a1bc7a371a625088a2121dfbb1107e417e488b6c3134e8f20c212a",
+      "bytes": 670
+    },
+    {
+      "path": "services.log",
+      "sha256": "0f3ce5c0d4a1bc7a371a625088a2121dfbb1107e417e488b6c3134e8f20c212a",
+      "bytes": 670
+    },
+    {
+      "path": "source-commit.json",
+      "sha256": "f0f0bc983182b8be57ac7348f6eb5e5abdb1bc9f2a05e5160e5b26de2f128731",
+      "bytes": 85
+    },
+    {
+      "path": "source-commit.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "source-commit.stdout.log",
+      "sha256": "1c6dc846b69b3d860939761063b21c84615caa849e898abce300e07d8c251efc",
+      "bytes": 41
+    }
+  ]
+}

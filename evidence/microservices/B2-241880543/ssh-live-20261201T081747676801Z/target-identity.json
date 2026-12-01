@@ -1,0 +1,16 @@
+{
+  "target_jobs": {
+    "buildchecker": "e14-buildchecker",
+    "draft": "e14-draft",
+    "echecker": "e14-echecker",
+    "mdfixer": "e14-mdfixer"
+  },
+  "health": {
+    "buildchecker": "up",
+    "draft": "up",
+    "echecker": "up",
+    "mdfixer": "up"
+  },
+  "targets_all_up": true,
+  "note": "Job labels are preserved exactly; service identity is checked against the Compose endpoint."
+}

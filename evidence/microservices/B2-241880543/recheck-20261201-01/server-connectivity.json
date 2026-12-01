@@ -1,0 +1,7 @@
+{
+  "host": "47.97.103.111",
+  "port": 22,
+  "tcp_reachable": false,
+  "authenticated": false,
+  "error": "[WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。"
+}

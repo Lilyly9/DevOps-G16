@@ -1,0 +1,167 @@
+{
+  "created_utc": "2026-12-01T02:38:00.099728+00:00",
+  "source_commit": "719b4f55eba46509886f4179c47c77cbb7e5eaa8",
+  "checks": {
+    "e14-contracts": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "labs/e13e14",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 39.625,
+      "tests_run": 53,
+      "skipped": 1
+    },
+    "e12-rollback": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "labs/e11e12",
+        "-p",
+        "test_student_241880543_e13e14.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 27.687,
+      "tests_run": 10,
+      "skipped": 0
+    },
+    "e12-admission": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "labs/e11e12",
+        "-p",
+        "test_contract.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.704,
+      "tests_run": 10,
+      "skipped": 0
+    },
+    "scanner-contracts": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "e5/A-buildchecker/tests/tooling",
+        "-p",
+        "test_secret*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 2.812,
+      "tests_run": 5,
+      "skipped": 0
+    },
+    "handler-evidence": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "scripts/verify_observability.py",
+        "--out",
+        "work/b2-handlers-20261201-01"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 1.766,
+      "tests_run": 0,
+      "skipped": 0
+    },
+    "job-trace": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "scripts/collect_observability.py",
+        "--trace-only",
+        "--logs-file",
+        "work/b2-handlers-20261201-01/services.log",
+        "--job",
+        "job-2537dfb29a8048f395abdc3d7d2ac282",
+        "--trace",
+        "trace-9d4b8be27dc049c3b8ce1274bc66c36b",
+        "--out",
+        "work/b2-trace-20261201-01"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.437,
+      "tests_run": 0,
+      "skipped": 0
+    },
+    "runtime-scan": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "labs/e13e14/scan_runtime_logs.py",
+        "D:\\LearningResources\\大三上\\DevOps\\Project\\DevOps-G16\\evidence\\microservices\\B2-241880543\\recheck-20261201-01"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.25,
+      "tests_run": 0,
+      "skipped": 0
+    },
+    "diff-check": {
+      "argv": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.297,
+      "tests_run": 0,
+      "skipped": 0
+    }
+  },
+  "tests_passed": 72,
+  "tests_skipped": 1,
+  "scanner_tests_passed": 5,
+  "tested_source_sha256": {
+    "labs/e11e12/observability.py": "619f897bb967a786ee03f3d3eaa2915948f91ae79dd868d733a9c692a68e5836",
+    "labs/e13e14/service.py": "f6f63f77f101d678049f05c1f02aa2b0e4a39a6308961102363624312bce116f",
+    "labs/e13e14/orchestrate.py": "525fc785ece83ee5001f4ffae43c082f7dae9f1498a6872615023d5a2c2fe8a3",
+    "scripts/collect_observability.py": "3019544cd6a20a75e105575e28a5ad86af1a62cbe6d84638bc0afbe3b9427706",
+    "scripts/observability_evidence.py": "c858f4926e1b4719ce17098d2a40284fdd6dada24a6ee635fc39c4be2fef9bc7",
+    "scripts/verify_b2_project.py": "c33581f9fa7218156ef3caada24a2e884164244e47778669017ea7aa2da173a6",
+    "monitoring/prometheus.yml": "360463a846835cde00b693e2d445f3f51b73d550b9fcf29ca3f442e35db3d0af",
+    "monitoring/grafana/dashboards/b16-observability.json": "4e8c680430c9b24471436f7749f090b3bf2865c451ea4e52c6c7f89ede690961",
+    ".github/workflows/b2-mdfixer.yml": "342cd452c2e8aa9e82e40a7829f4d94f1b9115af71da5bb1bf53256ff99d69d6"
+  },
+  "local_checks_passed": true,
+  "actual_cloud_run": false,
+  "actual_commit_or_push": false,
+  "server_connectivity": {
+    "host": "47.97.103.111",
+    "port": 22,
+    "tcp_reachable": false,
+    "authenticated": false,
+    "error": "[WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。"
+  },
+  "pending": [
+    "cloud sample warmup",
+    "cloud HTTP metrics, Prometheus Targets and Grafana acceptance",
+    "B1/B3 live task and fault-window collection",
+    "B1 independent review",
+    "commit, push, PR and remote CI"
+  ],
+  "historical_e12_artifact_review": {
+    "status": "VERIFIED_ARTIFACTS",
+    "exit_code": 0,
+    "job_id": "job-a551c109139047baaa9a9d5d459e92d5",
+    "source_run_date": "2026-11-23",
+    "image_handoff_verified": true,
+    "image_execution_record_count": 21,
+    "new_cloud_execution": false
+  }
+}

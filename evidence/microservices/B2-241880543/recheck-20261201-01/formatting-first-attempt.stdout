@@ -1,0 +1,24 @@
+AI_USAGE.md:363: trailing whitespace.
++
+AI_USAGE.md:364: trailing whitespace.
++### B2 期末要求与当前交付复核（2026-12-01）
+AI_USAGE.md:365: trailing whitespace.
++
+AI_USAGE.md:366: trailing whitespace.
++- Codex读取B16分工和老师期末要求全文，检查现有实现与材料，补充HANDOFF_20261201.md，列清本人主责、配合、全员报告/汇报义务及未完成项；本次未改业务源码。
+AI_USAGE.md:367: trailing whitespace.
++- 实际复跑72项相关测试及5项扫描器回归通过，1项Linux专用测试跳过；另保存生产Handler内存请求、真实Git过期报告拒绝、精确job日志检索、扫描及diff检查原件。再次只读复核本人2026-11-23真实E12的MD/补丁/验证和21条同镜像执行记录，未声称新云任务。
+AI_USAGE.md:368: trailing whitespace.
++- 只查看SSH文件元数据，未读取私钥；电脑控制初始化失败、历史服务器22端口连接被WinError10013拒绝。未认证、未操作云端、未写受保护Git元数据，也未代填人工复核或远端CI通过。B1及本人仍需结合真实服务器原件进行人工验收。
+CONTRIBUTIONS.md:205: trailing whitespace.
++
+CONTRIBUTIONS.md:206: trailing whitespace.
++### B2 期末交付复核（李敏君，241880543，2026-12-01）
+CONTRIBUTIONS.md:207: trailing whitespace.
++
+CONTRIBUTIONS.md:208: trailing whitespace.
++- 逐项核对B16分工及老师期末要求，新增本人交付、额外配合任务与小组报告/汇报清单，更新个人报告及证据索引；未接管B1/B3主责。
+CONTRIBUTIONS.md:209: trailing whitespace.
++- 当前代码复跑72项相关测试、5项扫描器测试通过，1项Linux测试跳过；新增四服务Handler原始指标、真实Git拒绝及job日志检索证据，再次独立核验历史真实E12的MDFixer关联和21条镜像记录。
+CONTRIBUTIONS.md:210: trailing whitespace.
++- 保留云端、人工交叉复核、提交/推送/PR/CI待办；真实连接失败和本地验证分别留证于 `evidence/microservices/B2-241880543/recheck-20261201-01/`。

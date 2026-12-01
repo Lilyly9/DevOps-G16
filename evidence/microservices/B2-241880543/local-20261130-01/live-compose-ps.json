@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "docker",
+    "compose",
+    "--project-name",
+    "b16",
+    "-f",
+    "labs/e13e14/compose.yaml",
+    "-f",
+    "monitoring/compose.observability.yaml",
+    "ps",
+    "--format",
+    "json"
+  ],
+  "exit_code": null,
+  "error_type": "FileNotFoundError",
+  "error": "[WinError 2] 系统找不到指定的文件。"
+}

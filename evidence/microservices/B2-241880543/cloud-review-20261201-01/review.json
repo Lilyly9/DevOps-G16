@@ -1,0 +1,199 @@
+{
+  "status": "CLOUD_ORIGINALS_REVIEWED",
+  "source": "evidence/microservices/B2-241880543/ssh-live-20261201T085721999559Z",
+  "provenance": "Independent local read-only review of actual SSH originals; no new cloud execution",
+  "manifest_files_verified": 124,
+  "transport_archive_sha256": "51524d251cc20367282939df30dbfef3976aecfc986e076befbf2411b90de57e",
+  "summary_sha256": "50ee4fa1c01692673a9f845cf71eadc5fc0c30821fcd683b70920f65af9e2ab6",
+  "job_id": "job-b3caf2fc2bba444e8430b12400114f90",
+  "trace_id": "trace-b8470e90ea8f4ba4994d5372fa2d455a",
+  "base_commit": "adf19dc421c99eb44f9be2d2fcc8f2addbd89318",
+  "target_commit": "1b1b0c4712e67e38c703ef6e310776e0c4ce4cb9",
+  "trace_records": 12,
+  "trace_chain": {
+    "complete_successful_chain": true,
+    "finished_stages": [
+      "buildchecker/full-check",
+      "buildchecker/recheck",
+      "draft/draft",
+      "echecker/incremental-check",
+      "mdfixer/repair"
+    ],
+    "unfinished_stages": [],
+    "missing_stages": []
+  },
+  "target_identity": {
+    "target_jobs": {
+      "buildchecker": "e14-buildchecker",
+      "draft": "e14-draft",
+      "echecker": "e14-echecker",
+      "mdfixer": "e14-mdfixer"
+    },
+    "health": {
+      "buildchecker": "up",
+      "draft": "up",
+      "echecker": "up",
+      "mdfixer": "up"
+    },
+    "targets_all_up": true,
+    "note": "Job labels are preserved exactly; service identity is checked against the Compose endpoint."
+  },
+  "metrics": {
+    "buildchecker": {
+      "service": "buildchecker",
+      "series": 95,
+      "stage_calls": 3,
+      "failures": 0
+    },
+    "draft": {
+      "service": "draft",
+      "series": 48,
+      "stage_calls": 1,
+      "failures": 0
+    },
+    "echecker": {
+      "service": "echecker",
+      "series": 48,
+      "stage_calls": 1,
+      "failures": 0
+    },
+    "mdfixer": {
+      "service": "mdfixer",
+      "series": 48,
+      "stage_calls": 2,
+      "failures": 1
+    }
+  },
+  "ranges": {
+    "up": {
+      "services": [
+        "buildchecker",
+        "draft",
+        "echecker",
+        "mdfixer"
+      ],
+      "series": 4,
+      "samples": 36,
+      "nan_samples": 0,
+      "complete_series": true,
+      "down_samples_by_service": {
+        "draft": 0,
+        "buildchecker": 0,
+        "echecker": 0,
+        "mdfixer": 0
+      }
+    },
+    "task-results": {
+      "services": [
+        "buildchecker",
+        "draft",
+        "echecker",
+        "mdfixer"
+      ],
+      "series": 12,
+      "samples": 108,
+      "nan_samples": 0,
+      "complete_series": true,
+      "down_samples_by_service": {}
+    },
+    "failures": {
+      "services": [
+        "buildchecker",
+        "draft",
+        "echecker",
+        "mdfixer"
+      ],
+      "series": 8,
+      "samples": 72,
+      "nan_samples": 0,
+      "complete_series": true,
+      "down_samples_by_service": {}
+    },
+    "stage-p95": {
+      "services": [
+        "buildchecker",
+        "draft",
+        "echecker",
+        "mdfixer"
+      ],
+      "series": 5,
+      "samples": 45,
+      "nan_samples": 39,
+      "complete_series": true,
+      "down_samples_by_service": {}
+    }
+  },
+  "incremental_report_sha256": "67a0f512645f6c4be113e1517b8685cbbf1ecf7fe5b8578b85abf603ab784eef",
+  "missing_before_repair": [
+    {
+      "type": "MISSING",
+      "target": "eta_cli.o",
+      "dependency": "defaults.h"
+    }
+  ],
+  "patch_sha256": "02c5087bea9a505a77f83a2fd7955419db8c0a9aa193337a9f26aaa79a8795f0",
+  "validation": {
+    "accepted": true,
+    "checks": {
+      "patch_applies": true,
+      "build": true,
+      "project_make_test": true,
+      "test": true,
+      "header_change": true,
+      "no_missing": true
+    },
+    "error": null,
+    "source_unchanged": false,
+    "rollback": false,
+    "source_sha256_before": "84338a60d7e24c69a997faa64b12c86567318e4a38a4d32b8077a076e082cf29",
+    "source_sha256_after": "1d59da25d908c93b3b1afd85bd8aeeeb8f3d00cdb65895f6807f7fabf64b3869",
+    "patch_sha256": "02c5087bea9a505a77f83a2fd7955419db8c0a9aa193337a9f26aaa79a8795f0",
+    "outputs": {
+      "expected": "eta_seconds=13",
+      "actual": "eta_seconds=13",
+      "expected_after_header_change": "eta_seconds=20",
+      "actual_after_header_change": "eta_seconds=20"
+    }
+  },
+  "remaining_missing": 0,
+  "source_input_preservation": {
+    "before": {
+      "head": "1b1b0c4712e67e38c703ef6e310776e0c4ce4cb9",
+      "status": "",
+      "candidate_sha256": "10d31438d296566851fda8fa45be9a6baf1ad0e5099bea3bd616316fe73b79db"
+    },
+    "after": {
+      "head": "1b1b0c4712e67e38c703ef6e310776e0c4ce4cb9",
+      "status": "",
+      "candidate_sha256": "10d31438d296566851fda8fa45be9a6baf1ad0e5099bea3bd616316fe73b79db"
+    },
+    "unchanged": true
+  },
+  "negative_probe": {
+    "job_id": "job-53020bcff3104746ae86badc88fd98ac",
+    "trace_id": "trace-9ec624e68dfc45e79cbaa797dd9e3138",
+    "http_status": 422,
+    "response": {
+      "status": "FAILED",
+      "role": "mdfixer",
+      "error_code": "REPORT_IDENTITY_MISMATCH",
+      "error": "Report identity mismatch"
+    },
+    "makefile_unchanged": true,
+    "output_created": false,
+    "scope": "MDFixer report identity rejection, not the B3 service-stop fault experiment"
+  },
+  "automated_checks_passed": true,
+  "acceptance_passed": false,
+  "pending": [
+    "actual Targets UI screenshot",
+    "B1 independent review",
+    "PR and remote CI",
+    "B1/B3 current integration and fault-window evidence when not already available"
+  ],
+  "limitations": [
+    "The SSH summary scope describes its collector phase; deployment/deployment.json records the actual fresh business run.",
+    "E14 observability verification alone does not establish native E12 DRAFT image handoff.",
+    "Original result artifact list includes remote files not all downloaded; this review verifies the exported stage/MD/patch/final findings."
+  ]
+}

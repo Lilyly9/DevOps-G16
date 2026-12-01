@@ -1,0 +1,107 @@
+# TYPE lab_jobs_total counter
+# TYPE lab_job_duration_seconds summary
+lab_job_duration_seconds_count{role="buildchecker"} 0
+lab_job_duration_seconds_sum{role="buildchecker"} 0.000000
+# HELP devops_service_info Business service identity.
+# TYPE devops_service_info gauge
+devops_service_info{service="buildchecker"} 1
+# HELP devops_tasks_total Completed service stage calls by result.
+# TYPE devops_tasks_total counter
+devops_tasks_total{service="buildchecker",stage="full-check",result="succeeded"} 0
+devops_tasks_total{service="buildchecker",stage="full-check",result="failed"} 0
+devops_tasks_total{service="buildchecker",stage="full-check",result="timed_out"} 0
+devops_tasks_total{service="buildchecker",stage="recheck",result="succeeded"} 0
+devops_tasks_total{service="buildchecker",stage="recheck",result="failed"} 0
+devops_tasks_total{service="buildchecker",stage="recheck",result="timed_out"} 0
+# HELP devops_task_failures_total Failed or timed out service stage calls.
+# TYPE devops_task_failures_total counter
+devops_task_failures_total{service="buildchecker",stage="full-check",result="failed"} 0
+devops_task_failures_total{service="buildchecker",stage="full-check",result="timed_out"} 0
+devops_task_failures_total{service="buildchecker",stage="recheck",result="failed"} 0
+devops_task_failures_total{service="buildchecker",stage="recheck",result="timed_out"} 0
+# HELP devops_stage_duration_seconds Wall time of a service stage call in seconds.
+# TYPE devops_stage_duration_seconds histogram
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="succeeded",le="0.01"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="succeeded",le="0.05"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="succeeded",le="0.1"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="succeeded",le="0.5"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="succeeded",le="1"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="succeeded",le="5"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="succeeded",le="10"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="succeeded",le="30"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="succeeded",le="60"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="succeeded",le="300"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="succeeded",le="900"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="succeeded",le="+Inf"} 0
+devops_stage_duration_seconds_sum{service="buildchecker",stage="full-check",result="succeeded"} 0
+devops_stage_duration_seconds_count{service="buildchecker",stage="full-check",result="succeeded"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="failed",le="0.01"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="failed",le="0.05"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="failed",le="0.1"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="failed",le="0.5"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="failed",le="1"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="failed",le="5"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="failed",le="10"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="failed",le="30"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="failed",le="60"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="failed",le="300"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="failed",le="900"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="failed",le="+Inf"} 0
+devops_stage_duration_seconds_sum{service="buildchecker",stage="full-check",result="failed"} 0
+devops_stage_duration_seconds_count{service="buildchecker",stage="full-check",result="failed"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="timed_out",le="0.01"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="timed_out",le="0.05"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="timed_out",le="0.1"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="timed_out",le="0.5"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="timed_out",le="1"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="timed_out",le="5"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="timed_out",le="10"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="timed_out",le="30"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="timed_out",le="60"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="timed_out",le="300"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="timed_out",le="900"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="full-check",result="timed_out",le="+Inf"} 0
+devops_stage_duration_seconds_sum{service="buildchecker",stage="full-check",result="timed_out"} 0
+devops_stage_duration_seconds_count{service="buildchecker",stage="full-check",result="timed_out"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="succeeded",le="0.01"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="succeeded",le="0.05"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="succeeded",le="0.1"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="succeeded",le="0.5"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="succeeded",le="1"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="succeeded",le="5"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="succeeded",le="10"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="succeeded",le="30"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="succeeded",le="60"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="succeeded",le="300"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="succeeded",le="900"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="succeeded",le="+Inf"} 0
+devops_stage_duration_seconds_sum{service="buildchecker",stage="recheck",result="succeeded"} 0
+devops_stage_duration_seconds_count{service="buildchecker",stage="recheck",result="succeeded"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="failed",le="0.01"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="failed",le="0.05"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="failed",le="0.1"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="failed",le="0.5"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="failed",le="1"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="failed",le="5"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="failed",le="10"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="failed",le="30"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="failed",le="60"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="failed",le="300"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="failed",le="900"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="failed",le="+Inf"} 0
+devops_stage_duration_seconds_sum{service="buildchecker",stage="recheck",result="failed"} 0
+devops_stage_duration_seconds_count{service="buildchecker",stage="recheck",result="failed"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="timed_out",le="0.01"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="timed_out",le="0.05"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="timed_out",le="0.1"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="timed_out",le="0.5"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="timed_out",le="1"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="timed_out",le="5"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="timed_out",le="10"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="timed_out",le="30"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="timed_out",le="60"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="timed_out",le="300"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="timed_out",le="900"} 0
+devops_stage_duration_seconds_bucket{service="buildchecker",stage="recheck",result="timed_out",le="+Inf"} 0
+devops_stage_duration_seconds_sum{service="buildchecker",stage="recheck",result="timed_out"} 0
+devops_stage_duration_seconds_count{service="buildchecker",stage="recheck",result="timed_out"} 0

@@ -1,0 +1,54 @@
+# Merge with labs/e13e14/compose.yaml using the same Compose project/network.
+# Bind paths use the explicit repository root rather than overlay-relative paths.
+services:
+  prometheus:
+    image: ${PROMETHEUS_IMAGE:-prom/prometheus:v3.16.0}
+    restart: unless-stopped
+    command:
+      - --config.file=/etc/prometheus/prometheus.yml
+      - --storage.tsdb.path=/prometheus
+      - --storage.tsdb.retention.time=7d
+    volumes:
+      - ${E14_ROOT:?set E14_ROOT}/monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - b16_prometheus:/prometheus
+    ports: ["127.0.0.1:${PROMETHEUS_PORT:-19090}:9090"]
+    depends_on:
+      buildchecker: {condition: service_healthy}
+      echecker: {condition: service_healthy}
+      draft: {condition: service_healthy}
+      mdfixer: {condition: service_healthy}
+    healthcheck:
+      test: [CMD-SHELL, "wget -q -O /dev/null http://127.0.0.1:9090/-/healthy"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    mem_limit: 512m
+    security_opt: [no-new-privileges:true]
+
+  grafana:
+    image: ${GRAFANA_IMAGE:-grafana/grafana:13.3.2}
+    restart: unless-stopped
+    environment:
+      GF_SECURITY_ADMIN_USER: ${GRAFANA_ADMIN_USER:-admin}
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:?set GRAFANA_ADMIN_PASSWORD}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_AUTH_ANONYMOUS_ENABLED: "false"
+    volumes:
+      - ${E14_ROOT:?set E14_ROOT}/monitoring/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ${E14_ROOT:?set E14_ROOT}/monitoring/grafana/dashboards:/var/lib/grafana/dashboards:ro
+      - b16_grafana:/var/lib/grafana
+    ports: ["127.0.0.1:${GRAFANA_PORT:-13000}:3000"]
+    depends_on:
+      prometheus: {condition: service_healthy}
+    healthcheck:
+      test: [CMD-SHELL, "wget -q -O /dev/null http://127.0.0.1:3000/api/health"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+      start_period: 20s
+    mem_limit: 512m
+    security_opt: [no-new-privileges:true]
+
+volumes:
+  b16_prometheus:
+  b16_grafana:

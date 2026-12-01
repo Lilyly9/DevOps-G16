@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-12-01T03:07:32.414628+00:00",
+  "user_confirmed_connection": "ssh root@47.97.103.111",
+  "argv": [
+    "ssh",
+    "-o",
+    "BatchMode=yes",
+    "-o",
+    "ConnectTimeout=8",
+    "-o",
+    "ConnectionAttempts=1",
+    "-o",
+    "StrictHostKeyChecking=yes",
+    "-o",
+    "UpdateHostKeys=no",
+    "root@47.97.103.111",
+    "hostname; whoami; pwd; command -v docker; git --version"
+  ],
+  "observed_exit_code": 1,
+  "stdout": "",
+  "stderr": "ssh: connect to host 47.97.103.111 port 22: Permission denied\n",
+  "authentication_reached": false,
+  "remote_commands_executed": false,
+  "cloud_acceptance_passed": false,
+  "scope": "Observed result of the actual exec_command and write_stdin SSH attempt; no remote login or cloud run"
+}

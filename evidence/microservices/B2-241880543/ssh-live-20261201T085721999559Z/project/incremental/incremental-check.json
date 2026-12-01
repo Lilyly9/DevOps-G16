@@ -1,0 +1,99 @@
+{
+  "schema_version": "e11e12-1",
+  "kind": "incremental-check",
+  "status": "SUCCEEDED",
+  "commit": "1b1b0c4712e67e38c703ef6e310776e0c4ce4cb9",
+  "job_id": "job-b3caf2fc2bba444e8430b12400114f90",
+  "trace_id": "trace-b8470e90ea8f4ba4994d5372fa2d455a",
+  "data": {
+    "schema_version": "e8e10-1",
+    "profile": "GCC_LOCAL_HEADERS_EXPLICIT_MAKE",
+    "commit": "1b1b0c4712e67e38c703ef6e310776e0c4ce4cb9",
+    "key": {
+      "directives": {
+        "defaults.h": [
+          "#ifndef TRANSFER_ETA_DEFAULTS_H",
+          "#define TRANSFER_ETA_DEFAULTS_H",
+          "#define DEFAULT_RATE_MIB_S 8",
+          "#endif"
+        ],
+        "estimate.c": [
+          "#include \"estimate.h\""
+        ],
+        "estimate.h": [
+          "#ifndef TRANSFER_ETA_ESTIMATE_H",
+          "#define TRANSFER_ETA_ESTIMATE_H",
+          "#include <stdint.h>",
+          "#endif"
+        ],
+        "eta_cli.c": [
+          "#include <errno.h>",
+          "#include <inttypes.h>",
+          "#include <stdio.h>",
+          "#include <string.h>",
+          "#include \"defaults.h\"",
+          "#include \"estimate.h\""
+        ]
+      },
+      "recipes": [
+        "\tgcc $(CFLAGS) eta_cli.o estimate.o -o transfer-eta",
+        "\tgcc $(CFLAGS) -c eta_cli.c -o eta_cli.o",
+        "\tgcc $(CFLAGS) -c estimate.c -o estimate.o",
+        "\trm -f transfer-eta transfer-eta.exe eta_cli.o estimate.o",
+        "\tsh tests/smoke.sh"
+      ],
+      "flags": "-O0",
+      "compiler": "gcc (Debian 14.2.0-19) 14.2.0",
+      "targets": {
+        "eta_cli.o": "eta_cli.c",
+        "estimate.o": "estimate.c"
+      }
+    },
+    "actual": {
+      "eta_cli.o": [
+        "defaults.h",
+        "estimate.h",
+        "eta_cli.c"
+      ],
+      "estimate.o": [
+        "estimate.c",
+        "estimate.h"
+      ]
+    },
+    "declared": {
+      "eta_cli.o": [
+        "estimate.h",
+        "eta_cli.c"
+      ],
+      "estimate.o": [
+        "estimate.c",
+        "estimate.h"
+      ]
+    },
+    "findings": [
+      {
+        "type": "MISSING",
+        "target": "eta_cli.o",
+        "dependency": "defaults.h"
+      }
+    ],
+    "added": [
+      [
+        "MISSING",
+        "eta_cli.o",
+        "defaults.h"
+      ]
+    ],
+    "resolved": [],
+    "refreshed": [
+      "eta_cli.o",
+      "estimate.o"
+    ],
+    "reused": [],
+    "invalidation": [
+      "defaults.h",
+      "eta_cli.c"
+    ],
+    "elapsed_s": 0.019132421351969242
+  }
+}

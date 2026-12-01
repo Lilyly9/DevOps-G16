@@ -1,0 +1,12 @@
+{
+  "schema_version": "e11e12-1",
+  "kind": "incremental-check",
+  "status": "SUCCEEDED",
+  "commit": "320c77937362ceef0c1088aafcd0bb4624cf62a6",
+  "job_id": "manual-old-job",
+  "trace_id": "manual-old-trace",
+  "data": {
+    "commit": "0000000000000000000000000000000000000000",
+    "findings": []
+  }
+}

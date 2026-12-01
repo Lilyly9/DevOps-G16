@@ -1,5 +1,6 @@
 """Run E14's four Compose services on one pinned teaching project."""
 import argparse
+from contextlib import contextmanager
 import hashlib
 import json
 import re
@@ -13,7 +14,7 @@ from pathlib import Path
 PORTS = {'buildchecker': 18081, 'echecker': 18082, 'draft': 18083, 'mdfixer': 18084}
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'labs/e11e12'))
-from pipeline import project_subdir
+from pipeline import Failure, project_subdir
 from project_profile import load_profile
 
 
@@ -24,6 +25,30 @@ def save(path, data):
 
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+@contextmanager
+def repair_transaction(project, out, *, commit, job_id, trace_id):
+    """Keep the repair only when the remote final check also succeeds."""
+    makefile = project / 'Makefile'
+    before = makefile.read_bytes()
+    transaction = {'phase': 'repair', 'verified': False}
+    try:
+        yield transaction
+    finally:
+        if not transaction['verified']:
+            candidate = digest(makefile) if makefile.exists() else None
+            makefile.write_bytes(before)
+            after = makefile.read_bytes()
+            patchfile = out / 'repair-work/candidate.patch'
+            save(out / 'rollback.json', {
+                'commit': commit, 'job_id': job_id, 'trace_id': trace_id,
+                'phase': transaction['phase'], 'rollback': after == before,
+                'source_sha256_before': hashlib.sha256(before).hexdigest(),
+                'candidate_makefile_sha256': candidate,
+                'source_sha256_after': hashlib.sha256(after).hexdigest(),
+                'patch_sha256': digest(patchfile) if patchfile.is_file() else None,
+            })
 
 
 def container_path(path):
@@ -77,7 +102,11 @@ def call(role, payload, evidence):
     except urllib.error.HTTPError as exc:
         body = exc.read().decode(errors='replace')
         save(evidence, {'role': role, 'http': exc.code, 'error': body})
-        raise ValueError(f'{role} HTTP {exc.code}: {body}') from exc
+        try:
+            error_code = json.loads(body).get('error_code', 'REMOTE_FAILED')
+        except (ValueError, AttributeError):
+            error_code = 'REMOTE_FAILED'
+        raise Failure(error_code, f'{role} HTTP {exc.code}: {body}') from exc
     save(evidence, data)
     if data['status'] != 'SUCCEEDED':
         raise ValueError(f'{role} did not succeed')
@@ -126,36 +155,38 @@ def execute(request, out):
             selected_profile.validate_sources(target)
         result.update(base_commit=base_sha, target_commit=target_sha)
 
-        drafted = call('draft', payload(target, out / 'draft-build',
+        drafted = call('draft', payload(target, out / 'draft-build', stage='draft',
                                         candidate=container_path(candidate),
                                         expected_output=request.get('expected_output', '1'),
                                         build_timeout=request.get('build_timeout', 600)),
                        out / 'draft-response.json')
         stage('draft', target_sha, drafted)
 
-        base_full = call('buildchecker', payload(base, out / 'baseline-full'), out / 'baseline-response.json')
-        target_full = call('buildchecker', payload(target, out / 'target-full'), out / 'target-response.json')
+        base_full = call('buildchecker', payload(base, out / 'baseline-full', stage='full-check'), out / 'baseline-response.json')
+        target_full = call('buildchecker', payload(target, out / 'target-full', stage='full-check'), out / 'target-response.json')
         stage('full-check', base_sha, {'base': base_full, 'target': target_full})
 
-        increment = call('echecker', payload(target, out / 'incremental', base=container_path(base),
+        increment = call('echecker', payload(target, out / 'incremental', stage='incremental-check', base=container_path(base),
                                             baseline_graph=container_path(out / 'baseline-full/actual-graph.json'),
                                             target_findings=container_path(out / 'target-full/findings.json'),
                                             target_commit=target_sha), out / 'incremental-response.json')
         stage('incremental-check', target_sha, increment)
 
-        repair = call('mdfixer', payload(target, out / 'repair-work',
-                                        report=increment['report'], report_sha256=increment['sha256'],
-                                        target_commit=target_sha), out / 'repair-response.json')
-        stage('repair', target_sha, repair)
-
-        final = call('buildchecker', payload(target, out / 'final-full'), out / 'recheck-response.json')
-        missing = [x for x in final['result']['findings'] if x['type'] == 'MISSING']
-        if missing:
-            raise ValueError(f'Recheck has {len(missing)} missing dependencies')
-        stage('recheck', target_sha, {'result': final, 'remaining_missing': 0})
+        with repair_transaction(target, out, commit=target_sha, job_id=job, trace_id=trace) as transaction:
+            repair = call('mdfixer', payload(target, out / 'repair-work', stage='repair',
+                                            report=increment['report'], report_sha256=increment['sha256'],
+                                            target_commit=target_sha), out / 'repair-response.json')
+            stage('repair', target_sha, repair)
+            transaction['phase'] = 'recheck'
+            final = call('buildchecker', payload(target, out / 'final-full', stage='recheck'), out / 'recheck-response.json')
+            missing = [x for x in final['result']['findings'] if x['type'] == 'MISSING']
+            if missing:
+                raise Failure('RECHECK_FAILED', f'Recheck has {len(missing)} missing dependencies')
+            stage('recheck', target_sha, {'result': final, 'remaining_missing': 0})
+            transaction['verified'] = True
         result['status'] = 'SUCCEEDED'
     except Exception as exc:
-        result.update(status='FAILED', error=str(exc))
+        result.update(status='FAILED', error=str(exc), error_code=getattr(exc, 'code', type(exc).__name__.upper()))
     result['artifacts'] = [{'uri': path.relative_to(out).as_posix(), 'sha256': digest(path),
                             'bytes': path.stat().st_size} for path in sorted(out.rglob('*'))
                            if path.is_file() and '.git' not in path.parts and not path.is_symlink()]

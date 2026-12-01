@@ -1,0 +1,181 @@
+{
+  "started_at": "2026-12-01T08:19:09.764175+00:00",
+  "scope": "SSH collection of existing server services; no new business task or deployment",
+  "repository": "/root/241880555/DevOps-G16",
+  "compose_project": "e13e14",
+  "checks": {
+    "hostname": true,
+    "docker_version": true,
+    "compose_version": true,
+    "source_commit": true,
+    "source_status": true,
+    "container_list": true,
+    "container_inspect": true,
+    "business_containers_healthy": true,
+    "logs_buildchecker": true,
+    "logs_echecker": true,
+    "logs_draft": true,
+    "logs_mdfixer": true,
+    "collection_window": true,
+    "complete_job_trace": false,
+    "prometheus_targets": true,
+    "target_identity": true,
+    "business_targets_up": true,
+    "metrics_http_buildchecker": true,
+    "metrics_buildchecker": true,
+    "metrics_http_echecker": true,
+    "metrics_echecker": true,
+    "metrics_http_draft": true,
+    "metrics_draft": true,
+    "metrics_http_mdfixer": true,
+    "metrics_mdfixer": true,
+    "query_up": true,
+    "range_up": false,
+    "query_task-results": true,
+    "range_task-results": false,
+    "query_failures": true,
+    "range_failures": false,
+    "query_stage-p95": true,
+    "range_stage-p95": false,
+    "grafana_health": true,
+    "grafana_database": true,
+    "grafana_credentials_available": true,
+    "grafana_datasources": true,
+    "grafana_datasource_url": true,
+    "grafana_search": true,
+    "grafana_dashboard_0": true,
+    "grafana_required_queries": true
+  },
+  "errors": [
+    {
+      "step": "complete_job_trace",
+      "type": "ValueError",
+      "message": "No complete successful five-stage job with the current unified log contract was found"
+    },
+    {
+      "step": "range_up",
+      "type": "ValueError",
+      "message": "Range samples are unordered or outside the requested window"
+    },
+    {
+      "step": "range_task-results",
+      "type": "ValueError",
+      "message": "Range samples are unordered or outside the requested window"
+    },
+    {
+      "step": "range_failures",
+      "type": "ValueError",
+      "message": "Range samples are unordered or outside the requested window"
+    },
+    {
+      "step": "range_stage-p95",
+      "type": "ValueError",
+      "message": "Range samples are unordered or outside the requested window"
+    }
+  ],
+  "job_id": null,
+  "trace_id": null,
+  "acceptance_passed": false,
+  "pending": [
+    "actual Targets UI screenshot",
+    "B1 independent review",
+    "PR and remote CI",
+    "B1/B3 current integration and fault-window evidence when not already available"
+  ],
+  "job_candidates": 0,
+  "metric_window": {
+    "start": "2026-12-01T07:49:10.274644+00:00",
+    "end": "2026-12-01T08:19:10.274644+00:00",
+    "start_epoch": 1796111350.274644,
+    "end_epoch": 1796113150.274644,
+    "step_seconds": 5
+  },
+  "target_identity": {
+    "target_jobs": {
+      "buildchecker": "e14-buildchecker",
+      "draft": "e14-draft",
+      "echecker": "e14-echecker",
+      "mdfixer": "e14-mdfixer"
+    },
+    "health": {
+      "buildchecker": "up",
+      "draft": "up",
+      "echecker": "up",
+      "mdfixer": "up"
+    },
+    "targets_all_up": true,
+    "note": "Job labels are preserved exactly; service identity is checked against the Compose endpoint."
+  },
+  "observed_metric_names": {
+    "buildchecker": [
+      "devops_service_info",
+      "devops_stage_duration_seconds",
+      "devops_task_failures_total",
+      "devops_tasks_total",
+      "lab_job_duration_seconds",
+      "lab_jobs_total"
+    ],
+    "echecker": [
+      "devops_service_info",
+      "devops_stage_duration_seconds",
+      "devops_task_failures_total",
+      "devops_tasks_total",
+      "lab_job_duration_seconds",
+      "lab_jobs_total"
+    ],
+    "draft": [
+      "devops_service_info",
+      "devops_stage_duration_seconds",
+      "devops_task_failures_total",
+      "devops_tasks_total",
+      "lab_job_duration_seconds",
+      "lab_jobs_total"
+    ],
+    "mdfixer": [
+      "devops_service_info",
+      "devops_stage_duration_seconds",
+      "devops_task_failures_total",
+      "devops_tasks_total",
+      "lab_job_duration_seconds",
+      "lab_jobs_total"
+    ]
+  },
+  "metric_contracts": {
+    "buildchecker": {
+      "service": "buildchecker",
+      "series": 95,
+      "stage_calls": 0,
+      "failures": 0
+    },
+    "echecker": {
+      "service": "echecker",
+      "series": 48,
+      "stage_calls": 0,
+      "failures": 0
+    },
+    "draft": {
+      "service": "draft",
+      "series": 48,
+      "stage_calls": 0,
+      "failures": 0
+    },
+    "mdfixer": {
+      "service": "mdfixer",
+      "series": 48,
+      "stage_calls": 0,
+      "failures": 0
+    }
+  },
+  "matching_dashboard_uids": [
+    "b16-b2-241880543"
+  ],
+  "automated_checks_passed": false,
+  "status": "COLLECTED_WITH_GAPS",
+  "finished_at": "2026-12-01T08:19:10.358261+00:00",
+  "deployment": {
+    "status": "FAILED",
+    "verification_directory": "/root/241880555/DevOps-G16/work/b2-observability-job-20261201T081802352757Z",
+    "project_review": null,
+    "negative_probe": null
+  }
+}

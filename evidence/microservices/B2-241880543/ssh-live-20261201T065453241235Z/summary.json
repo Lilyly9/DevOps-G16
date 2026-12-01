@@ -1,0 +1,143 @@
+{
+  "started_at": "2026-12-01T06:55:18.743833+00:00",
+  "scope": "SSH collection of existing server services; no new business task or deployment",
+  "repository": "/root/241880555/DevOps-G16",
+  "compose_project": "e13e14",
+  "checks": {
+    "hostname": true,
+    "docker_version": true,
+    "compose_version": true,
+    "source_commit": true,
+    "source_status": true,
+    "container_list": true,
+    "container_inspect": true,
+    "business_containers_healthy": true,
+    "logs_buildchecker": true,
+    "logs_echecker": true,
+    "logs_draft": true,
+    "logs_mdfixer": true,
+    "collection_window": true,
+    "complete_job_trace": false,
+    "prometheus_targets": true,
+    "business_targets_up": false,
+    "metrics_http_buildchecker": true,
+    "metrics_buildchecker": false,
+    "metrics_http_echecker": true,
+    "metrics_echecker": false,
+    "metrics_http_draft": true,
+    "metrics_draft": false,
+    "metrics_http_mdfixer": true,
+    "metrics_mdfixer": false,
+    "query_up": true,
+    "range_up": false,
+    "query_task-results": true,
+    "range_task-results": false,
+    "query_failures": true,
+    "range_failures": false,
+    "query_stage-p95": true,
+    "range_stage-p95": false,
+    "grafana_health": true,
+    "grafana_database": true,
+    "grafana_credentials_available": true,
+    "grafana_datasources": true,
+    "grafana_datasource_url": true,
+    "grafana_search": true,
+    "grafana_required_queries": false
+  },
+  "errors": [
+    {
+      "step": "complete_job_trace",
+      "type": "ValueError",
+      "message": "No complete successful five-stage job with the current unified log contract was found"
+    },
+    {
+      "step": "business_targets_up",
+      "type": "ValueError",
+      "message": "Expected exactly the four business scrape targets"
+    },
+    {
+      "step": "metrics_buildchecker",
+      "type": "ValueError",
+      "message": "Missing or unexpected business metric TYPE declarations"
+    },
+    {
+      "step": "metrics_echecker",
+      "type": "ValueError",
+      "message": "Missing or unexpected business metric TYPE declarations"
+    },
+    {
+      "step": "metrics_draft",
+      "type": "ValueError",
+      "message": "Missing or unexpected business metric TYPE declarations"
+    },
+    {
+      "step": "metrics_mdfixer",
+      "type": "ValueError",
+      "message": "Missing or unexpected business metric TYPE declarations"
+    },
+    {
+      "step": "range_up",
+      "type": "ValueError",
+      "message": "Range query lacks required business series"
+    },
+    {
+      "step": "range_task-results",
+      "type": "ValueError",
+      "message": "Range query lacks required business series"
+    },
+    {
+      "step": "range_failures",
+      "type": "ValueError",
+      "message": "Range query lacks required business series"
+    },
+    {
+      "step": "range_stage-p95",
+      "type": "ValueError",
+      "message": "Range query lacks required business series"
+    },
+    {
+      "step": "grafana_required_queries",
+      "type": "ValueError",
+      "message": "No exported dashboard has all three current B2 query categories; inspect exported JSON"
+    }
+  ],
+  "job_id": null,
+  "trace_id": null,
+  "acceptance_passed": false,
+  "pending": [
+    "actual Targets UI screenshot",
+    "B1 independent review",
+    "PR and remote CI",
+    "B1/B3 current integration and fault-window evidence when not already available"
+  ],
+  "job_candidates": 0,
+  "metric_window": {
+    "start": "2026-12-01T06:25:19.441048+00:00",
+    "end": "2026-12-01T06:55:19.441048+00:00",
+    "start_epoch": 1796106319.441048,
+    "end_epoch": 1796108119.441048,
+    "step_seconds": 30
+  },
+  "observed_metric_names": {
+    "buildchecker": [
+      "lab_job_duration_seconds",
+      "lab_jobs_total"
+    ],
+    "echecker": [
+      "lab_job_duration_seconds",
+      "lab_jobs_total"
+    ],
+    "draft": [
+      "lab_job_duration_seconds",
+      "lab_jobs_total"
+    ],
+    "mdfixer": [
+      "lab_job_duration_seconds",
+      "lab_jobs_total"
+    ]
+  },
+  "matching_dashboard_uids": [],
+  "automated_checks_passed": false,
+  "status": "COLLECTED_WITH_GAPS",
+  "finished_at": "2026-12-01T06:55:19.559627+00:00"
+}

@@ -1,0 +1,8 @@
+{
+  "argv": [
+    "docker",
+    "compose",
+    "version"
+  ],
+  "exit_code": 0
+}

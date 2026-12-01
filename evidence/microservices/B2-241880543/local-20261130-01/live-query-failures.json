@@ -1,0 +1,6 @@
+{
+  "url": "http://127.0.0.1:19090/api/v1/query?query=sum+by+%28service%2C+result%29+%28devops_task_failures_total%29",
+  "status": null,
+  "error_type": "URLError",
+  "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+}

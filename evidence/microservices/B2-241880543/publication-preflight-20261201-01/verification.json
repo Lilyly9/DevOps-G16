@@ -1,0 +1,32 @@
+{
+  "scope": "Current B2 publication sources/documents/text evidence; no network or Git writes",
+  "scanned_text_files": 652,
+  "hits": [],
+  "errors": [],
+  "missing_document_links": [],
+  "diff_check": {
+    "argv": [
+      "git",
+      "-c",
+      "core.whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol",
+      "diff",
+      "--check",
+      "--",
+      ".",
+      ":(exclude)Microservice_Lab/**",
+      ":(exclude)evidence/**",
+      ":(exclude)docs/students/241880543/e13-e14/evidence/**"
+    ],
+    "exit_code": 0
+  },
+  "publication_tests": {
+    "command": "python -m unittest labs.e13e14.test_b2_publication_241880543 -v",
+    "tests": 5,
+    "passed": 5,
+    "provenance": "Actual tool output observed in current session; synthetic GitHub responses, no external traffic"
+  },
+  "source_sha256": {
+    "scripts/publish_b2.py": "fbd10938b841c4c65d464e1ea53004c712824ae561677aa4142d619006c24a0e",
+    "labs/e13e14/test_b2_publication_241880543.py": "c297894558a8a6b50311cdd307a80567351467a5df01958c643681e3fe046bb7"
+  }
+}

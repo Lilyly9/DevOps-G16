@@ -1,0 +1,15 @@
+{
+  "implementation_hashes": 14,
+  "artifact_hashes": 63,
+  "archive_crc": true,
+  "archive_files": 14,
+  "document_links": "passed",
+  "workflow_yaml": "passed, not remotely run",
+  "tests_passed": 47,
+  "tests_linux_skipped": 1,
+  "diff_check_exit_code": 0,
+  "job_trace_sha256": "511b0cb5170ae04dbaa72ea3b93d41f3ebe641f1836e93aacefb4492d46a3de8",
+  "local_checks_passed": true,
+  "cloud_acceptance_passed": false,
+  "git_delivery": "uncommitted; no push or remote PR/CI update"
+}

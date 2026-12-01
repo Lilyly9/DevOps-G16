@@ -1,0 +1,476 @@
+{
+  "created_utc": "2026-11-30T08:05:38.894144+00:00",
+  "task": "FINAL_TASKS_B16.md section 2, B2 observability",
+  "source_commit": "719b4f55eba46509886f4179c47c77cbb7e5eaa8",
+  "source_state": "uncommitted; identified by raw file SHA256",
+  "implementation_sha256": {
+    "labs/e11e12/observability.py": "619f897bb967a786ee03f3d3eaa2915948f91ae79dd868d733a9c692a68e5836",
+    "labs/e13e14/service.py": "f6f63f77f101d678049f05c1f02aa2b0e4a39a6308961102363624312bce116f",
+    "labs/e13e14/orchestrate.py": "525fc785ece83ee5001f4ffae43c082f7dae9f1498a6872615023d5a2c2fe8a3",
+    "labs/e13e14/test_observability_241880543.py": "d886344b76212af50a156491fc4e1767a9a3f4cb85d6bf737df89d4670c66661",
+    "scripts/collect_observability.py": "4e41a6982ba60b493996d286af456abdbf955cebe3c2671112158e03105c46a8",
+    "scripts/verify_observability.py": "ee334356c9021540706816a9fa6e36d9e9990733a694b260f371ff40c924c53e",
+    ".github/workflows/b2-mdfixer.yml": "902e36f57793a23b0a8abacfe34730dc93001ea7c7a34c89ed3a81a8e2c30e52",
+    "monitoring/.env.example": "5f404717bd616504d1c45fa73bde9936849c41af2d5357b52c5bc84cfeb97210",
+    "monitoring/compose.observability.yaml": "2aada24922c59b94a0ded8e160271105501f7bc33bb964b38058202ec4da0532",
+    "monitoring/prometheus.yml": "360463a846835cde00b693e2d445f3f51b73d550b9fcf29ca3f442e35db3d0af",
+    "monitoring/README.md": "59641e13f6d14332f049952f361587e350ef60c8eb9311da566f63ac3a3c597d",
+    "monitoring/grafana/dashboards/b16-observability.json": "aee7f1927ddb74dfed4d35d035dcc83aaf1ca29cedadda2dd7731188fbf11ad7",
+    "monitoring/grafana/provisioning/dashboards/b16.yml": "f7e69bae1dfda4240d04f576ea5a559a4d741a5a8234cfca455505772857fc8a",
+    "monitoring/grafana/provisioning/datasources/prometheus.yml": "d9579f5402379595d463ef033ea2276115f453ac98cf2f48be7797a755159fb7"
+  },
+  "job_id": "job-20487ab947954ea3a43c1ec1c4858cf6",
+  "trace_id": "trace-858c421db0a9410eb2b0d5a2bff4954c",
+  "checks": {
+    "e12-admission": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "labs/e11e12",
+        "-p",
+        "test_contract.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    "e12-rollback": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "labs/e11e12",
+        "-p",
+        "test_student_241880543_e13e14.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    "e14-contracts": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "labs/e13e14",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    "local-handler-verification": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "scripts/verify_observability.py",
+        "--out",
+        "work/final-b2-observability-20261130-02"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    "trace-only": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "scripts/collect_observability.py",
+        "--trace-only",
+        "--logs-file",
+        "D:\\LearningResources\\大三上\\DevOps\\Project\\DevOps-G16\\work\\final-b2-observability-20261130-02\\services.log",
+        "--job",
+        "job-20487ab947954ea3a43c1ec1c4858cf6",
+        "--trace",
+        "trace-858c421db0a9410eb2b0d5a2bff4954c",
+        "--out",
+        "work/final-b2-job-trace-20261130-01"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    "live-attempt": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "scripts/collect_observability.py",
+        "--job",
+        "job-20487ab947954ea3a43c1ec1c4858cf6",
+        "--trace",
+        "trace-858c421db0a9410eb2b0d5a2bff4954c",
+        "--logs-file",
+        "D:\\LearningResources\\大三上\\DevOps\\Project\\DevOps-G16\\work\\final-b2-observability-20261130-02\\services.log",
+        "--out",
+        "work/final-b2-live-attempt-20261130-01"
+      ],
+      "exit_code": 1,
+      "expected_exit_code": 1,
+      "passed": true
+    },
+    "yaml_structure": {
+      "passed": true,
+      "scope": "static parse and reference checks; Docker Compose config not run"
+    },
+    "python_syntax": {
+      "passed": true
+    },
+    "runtime-scan": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "labs/e13e14/scan_runtime_logs.py",
+        "D:\\LearningResources\\大三上\\DevOps\\Project\\DevOps-G16\\evidence\\microservices\\B2-241880543\\local-20261130-01",
+        "D:\\LearningResources\\大三上\\DevOps\\Project\\DevOps-G16\\work\\final-b2-observability-20261130-02"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    },
+    "diff-check": {
+      "argv": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true
+    }
+  },
+  "local_checks_passed": true,
+  "cloud_acceptance_passed": false,
+  "not_executed": [
+    "cloud SSH",
+    "course Microservice_Lab scripts",
+    "real Compose config/up",
+    "business targets UP screenshot",
+    "live Grafana dashboard",
+    "actual project five-stage run",
+    "remote PR/CI"
+  ],
+  "artifacts": [
+    {
+      "path": "B2-observability-source.zip",
+      "sha256": "fb63a2e41df8454870eb5fafe530b94ff8b9c3f4d61709b1beb1662a8b83fa77",
+      "bytes": 26717
+    },
+    {
+      "path": "buildchecker-metrics.http",
+      "sha256": "484730540263253462f1d0386a457eab25a52a1eb78aa9a242089b259bc79b4e",
+      "bytes": 10362
+    },
+    {
+      "path": "buildchecker.prom",
+      "sha256": "41d2e81afcde7852a499ab2007b961a2946fff9fb9b2da3a5df3e01202208e49",
+      "bytes": 10190
+    },
+    {
+      "path": "dashboard.json",
+      "sha256": "aee7f1927ddb74dfed4d35d035dcc83aaf1ca29cedadda2dd7731188fbf11ad7",
+      "bytes": 2477
+    },
+    {
+      "path": "diff-check.json",
+      "sha256": "682332ca4f89ae5643875d077ac4a8e86ddfab5ca89792798bea054c2c175fed",
+      "bytes": 130
+    },
+    {
+      "path": "diff-check.stderr.log",
+      "sha256": "478e3191327fd46036e1eed9fb6970aeea60524271988536760fb52de8fd49ed",
+      "bytes": 784
+    },
+    {
+      "path": "diff-check.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "draft-metrics.http",
+      "sha256": "1c8c4d542c45e5906bc015f2a60f1104741a7f68db254414446f3e1d15c968f3",
+      "bytes": 5006
+    },
+    {
+      "path": "draft.prom",
+      "sha256": "da96792213ee542a4bd3089fc7ddd17f2ba2e624967727e4c78a45a79c6cd85e",
+      "bytes": 4835
+    },
+    {
+      "path": "e12-admission.json",
+      "sha256": "c9a862e84bd0a2d7671039f606e9ac25f7a01be254465e7c54b3b7d396e601fb",
+      "bytes": 260
+    },
+    {
+      "path": "e12-admission.stderr.log",
+      "sha256": "9618de116600f464e99ca7eb3791eea4f7aad1dbe209520d7d4c21023ea5c1c6",
+      "bytes": 766
+    },
+    {
+      "path": "e12-admission.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "e12-rollback.json",
+      "sha256": "45f5133585b500869efb46d0d839beca7ec3cea609d7b2a83ffc6bdc502b0e58",
+      "bytes": 276
+    },
+    {
+      "path": "e12-rollback.stderr.log",
+      "sha256": "aea346ded64f696c28fffa217fbb845620613854d64b676a5eb688804d5d3210",
+      "bytes": 1360
+    },
+    {
+      "path": "e12-rollback.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "e14-contracts.json",
+      "sha256": "564b8e5525eb198dbdf408aa9f903e246eef822e3b8b20b768673666ed5ea4a7",
+      "bytes": 253
+    },
+    {
+      "path": "e14-contracts.stderr.log",
+      "sha256": "73c6e210f4ca958e8176aefc5bae40aec8c9c21c40fec0776bf033d860ce277e",
+      "bytes": 3392
+    },
+    {
+      "path": "e14-contracts.stdout.log",
+      "sha256": "b5dc2c73afc2a2210c3e3921155810c14426663fff15d04225c31147ab314f45",
+      "bytes": 552
+    },
+    {
+      "path": "echecker-metrics.http",
+      "sha256": "ce479443ad3e25a4a6ad8f239195d0199db3925687d4de0f100d3faaa4bd754b",
+      "bytes": 5714
+    },
+    {
+      "path": "echecker.prom",
+      "sha256": "41df5d0e22736f6d814822b9d9825bf5b3730615a3924eeb3360c54c94b9c09d",
+      "bytes": 5543
+    },
+    {
+      "path": "live-attempt.json",
+      "sha256": "29e538cc12ed248cd98b3077fc50e3e945d4d8017c8b3d06a189bb1420ea27ef",
+      "bytes": 507
+    },
+    {
+      "path": "live-attempt.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "live-attempt.stdout.log",
+      "sha256": "8e93f650e32c7f577e30c1aa17014e7e9ac77918e41322dbec969a891b06a996",
+      "bytes": 172
+    },
+    {
+      "path": "live-compose-config.json",
+      "sha256": "6042ef48a6a105c5d96bf9158e26eac32f49bd6e97a5d57c289307728c872d6d",
+      "bytes": 343
+    },
+    {
+      "path": "live-compose-ps.json",
+      "sha256": "16e04709801b2e33789a1b528234fa3a8ec3e226d0bf48337404940bd75fec2e",
+      "bytes": 353
+    },
+    {
+      "path": "live-grafana-health.json",
+      "sha256": "b2264e07164b86c9ce42e47e30d5e20c55a5b06e34cef72f2e39001f5c3601b5",
+      "bytes": 227
+    },
+    {
+      "path": "live-job-trace.log",
+      "sha256": "511b0cb5170ae04dbaa72ea3b93d41f3ebe641f1836e93aacefb4492d46a3de8",
+      "bytes": 670
+    },
+    {
+      "path": "live-metrics-buildchecker.json",
+      "sha256": "c6187cefaf7c8a5d01a230410b47b009d0fa99caf2d41f6cc5e9b241a0a6f6f4",
+      "bytes": 224
+    },
+    {
+      "path": "live-metrics-draft.json",
+      "sha256": "1a3f5af3d71fb8adee8e4ad726076d6400cc585ef1f8e1b3ca3ad0e9378e5e31",
+      "bytes": 224
+    },
+    {
+      "path": "live-metrics-echecker.json",
+      "sha256": "396dc0a9b3383604dfaec04937e7fc5002c901d15fa06e53fc111217ed797dcb",
+      "bytes": 224
+    },
+    {
+      "path": "live-metrics-mdfixer.json",
+      "sha256": "fbe7ba75545811ef160158cf6dc90bb0144c3eec16ead983e58b963cc2fd3beb",
+      "bytes": 224
+    },
+    {
+      "path": "live-prometheus-targets.json",
+      "sha256": "1c4835abda1c254d61b91210605ca4664e2e9f628ec1c16429fdb146a407e4e3",
+      "bytes": 231
+    },
+    {
+      "path": "live-query-failures.json",
+      "sha256": "23a73198a612dc85db8336af6807b12b08a28502d5c5edc1f0d0fc9ac30d7e6a",
+      "bytes": 299
+    },
+    {
+      "path": "live-query-stage-p95.json",
+      "sha256": "6a1e607380531efd6a69fbb0148941e2e59eca24e9f3f4131c127ed86a266687",
+      "bytes": 364
+    },
+    {
+      "path": "live-query-task-results.json",
+      "sha256": "fec4da160ab6b061469430cc833a86a1be87139e27e1ea64f4403c9afb2b0ee1",
+      "bytes": 291
+    },
+    {
+      "path": "live-query-up.json",
+      "sha256": "45e52d4ba1cb8b73762ee9b59ee1034b4d3daf54253cdefe460e7ca109af9b5f",
+      "bytes": 271
+    },
+    {
+      "path": "live-services.log",
+      "sha256": "511b0cb5170ae04dbaa72ea3b93d41f3ebe641f1836e93aacefb4492d46a3de8",
+      "bytes": 670
+    },
+    {
+      "path": "live-source-commit.json",
+      "sha256": "f0f0bc983182b8be57ac7348f6eb5e5abdb1bc9f2a05e5160e5b26de2f128731",
+      "bytes": 85
+    },
+    {
+      "path": "live-source-commit.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "live-source-commit.stdout.log",
+      "sha256": "1c6dc846b69b3d860939761063b21c84615caa849e898abce300e07d8c251efc",
+      "bytes": 41
+    },
+    {
+      "path": "live-summary.json",
+      "sha256": "154f8e44d1352641878452c4cd51da026702798b1ba2f88c31213941e9946852",
+      "bytes": 6240
+    },
+    {
+      "path": "local-handler-verification.json",
+      "sha256": "2dffc53baa0ce5c9645c293398dbc19f23daeccc06ed5baf82149d5399a99b78",
+      "bytes": 239
+    },
+    {
+      "path": "local-handler-verification.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "local-handler-verification.stdout.log",
+      "sha256": "678f16bd6ad5c5c5da6ed61cc8b08bd2850e2a3dad4e675c9eaf1849cd26d194",
+      "bytes": 280
+    },
+    {
+      "path": "mdfixer-metrics.http",
+      "sha256": "5303b6bc019e4432adfc6f540a83b161c34bac1fafd43fd6e190a3d2179a2bf2",
+      "bytes": 5149
+    },
+    {
+      "path": "mdfixer.prom",
+      "sha256": "8b5e5996656cd0be0a56a450fb7f087bbcc6d2cf290cbdfccc65d0d49e4ceada",
+      "bytes": 4978
+    },
+    {
+      "path": "rejection.http",
+      "sha256": "5a0adeacb66ed85d5793ddcbb67b6d0ae37b6d6772f00bb864539ca5cbabdb29",
+      "bytes": 284
+    },
+    {
+      "path": "request.json",
+      "sha256": "a84eb561cf670cfda8227399058266802876dc53ba8651a66be9314821983d58",
+      "bytes": 706
+    },
+    {
+      "path": "runtime-scan.json",
+      "sha256": "5d7f7ef12d55a450661b5b0b9a649d62dac3e65a46a8893cfb0f1501af8cd568",
+      "bytes": 418
+    },
+    {
+      "path": "runtime-scan.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runtime-scan.stdout.log",
+      "sha256": "b3b7b7ba9345f1b41b9d38af3bdc81e1bd5a5a8f86bef0401620cdc81170a954",
+      "bytes": 49
+    },
+    {
+      "path": "services.log",
+      "sha256": "511b0cb5170ae04dbaa72ea3b93d41f3ebe641f1836e93aacefb4492d46a3de8",
+      "bytes": 670
+    },
+    {
+      "path": "stale-report.json",
+      "sha256": "86f08e776d66e199f1bf7814d9266ddabe949f03bc8a8a0ae4489d4ca1518479",
+      "bytes": 317
+    },
+    {
+      "path": "summary.json",
+      "sha256": "37657fc7f4fe0101a163a599b99faec20d1e8623ad0f49882aa6847b17aa1d88",
+      "bytes": 1978
+    },
+    {
+      "path": "trace-job-trace.log",
+      "sha256": "511b0cb5170ae04dbaa72ea3b93d41f3ebe641f1836e93aacefb4492d46a3de8",
+      "bytes": 670
+    },
+    {
+      "path": "trace-only.json",
+      "sha256": "b8bccb7f78ed0ae2f67823e0662f2049815a5d1077ffa766b940da8960495159",
+      "bytes": 525
+    },
+    {
+      "path": "trace-only.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "trace-only.stdout.log",
+      "sha256": "6cfb1cacae027b563d16b38e93120ea9d8615dd5a09e83dbabbbbe7469e57c2e",
+      "bytes": 172
+    },
+    {
+      "path": "trace-services.log",
+      "sha256": "511b0cb5170ae04dbaa72ea3b93d41f3ebe641f1836e93aacefb4492d46a3de8",
+      "bytes": 670
+    },
+    {
+      "path": "trace-source-commit.json",
+      "sha256": "f0f0bc983182b8be57ac7348f6eb5e5abdb1bc9f2a05e5160e5b26de2f128731",
+      "bytes": 85
+    },
+    {
+      "path": "trace-source-commit.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "trace-source-commit.stdout.log",
+      "sha256": "1c6dc846b69b3d860939761063b21c84615caa849e898abce300e07d8c251efc",
+      "bytes": 41
+    },
+    {
+      "path": "trace-summary.json",
+      "sha256": "8b3a1897658a2542caff12a8794c942a3d59c2e201e1cb469cceeff4eeb0ec9e",
+      "bytes": 1368
+    }
+  ]
+}

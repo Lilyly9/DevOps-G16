@@ -1,0 +1,24 @@
+{
+  "recorded_at_utc": "2026-12-01T07:03:34.643989+00:00",
+  "scope": "Offline review of the actual SSH-collected Prometheus response; not a new server call",
+  "source": "evidence/microservices/B2-241880543/ssh-live-20261201T065453241235Z/prometheus-targets.raw",
+  "source_sha256": "41f317dbbf594560d6caf11675aa8ff5487d91035a2e0dbfa8b0aba72f7dc74b",
+  "resolved_identity": {
+    "target_jobs": {
+      "buildchecker": "e14-buildchecker",
+      "draft": "e14-draft",
+      "echecker": "e14-echecker",
+      "mdfixer": "e14-mdfixer"
+    },
+    "health": {
+      "buildchecker": "up",
+      "draft": "up",
+      "echecker": "up",
+      "mdfixer": "up"
+    },
+    "targets_all_up": true,
+    "note": "Job labels are preserved exactly; service identity is checked against the Compose endpoint."
+  },
+  "earlier_checker_gap": "The initial checker required devops-business; existing B1 uses exact e14-service jobs. All four actual targets were UP.",
+  "cloud_acceptance_passed": false
+}

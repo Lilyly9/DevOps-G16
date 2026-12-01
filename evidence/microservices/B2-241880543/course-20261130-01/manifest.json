@@ -1,0 +1,261 @@
+{
+  "created_utc": "2026-11-30T08:35:40.819775+00:00",
+  "task": "FINAL_TASKS_B16 B2 plus teacher Microservice_Lab docs/01-03",
+  "source_commit": "719b4f55eba46509886f4179c47c77cbb7e5eaa8",
+  "source_state": "uncommitted; exact source bytes recorded below",
+  "teacher_archive_sha256": "8daf3fcc9031d62d881efcf46a8e75e350c46e1eccfe3bdd0ac7afd557b03bd6",
+  "teacher_source_files_verified": 15,
+  "teacher_demo_work_imported": false,
+  "checks": {
+    "e12-admission": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "labs/e11e12",
+        "-p",
+        "test_contract.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "tests_run": 10,
+      "skipped": 0,
+      "passed": true
+    },
+    "e12-rollback": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "labs/e11e12",
+        "-p",
+        "test_student_241880543_e13e14.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "tests_run": 10,
+      "skipped": 0,
+      "passed": true
+    },
+    "e14-contracts": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "labs/e13e14",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "tests_run": 40,
+      "skipped": 1,
+      "passed": true
+    },
+    "runtime-scan": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "labs/e13e14/scan_runtime_logs.py",
+        "D:\\LearningResources\\大三上\\DevOps\\Project\\DevOps-G16\\evidence\\microservices\\B2-241880543\\course-20261130-01",
+        "Microservice_Lab/docs",
+        "Microservice_Lab/templates"
+      ],
+      "exit_code": 0,
+      "tests_run": null,
+      "skipped": 0,
+      "passed": true
+    },
+    "diff-check": {
+      "argv": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "tests_run": null,
+      "skipped": 0,
+      "passed": true
+    }
+  },
+  "tests_passed": 59,
+  "tests_skipped": 1,
+  "native_e12_review": {
+    "status": "VERIFIED_ARTIFACTS",
+    "source_run_date": "2026-11-23",
+    "job_id": "job-a551c109139047baaa9a9d5d459e92d5",
+    "draft_image_id": "sha256:79a4dde9f2e304fdcbb9001291d0fbbcc5be314756f838a19b347b702e6368bd",
+    "verified_execution_records": 21,
+    "scope": "new offline verification of historical student raw evidence; not a new cloud run"
+  },
+  "source_files_sha256": {
+    ".github/workflows/b2-mdfixer.yml": "342cd452c2e8aa9e82e40a7829f4d94f1b9115af71da5bb1bf53256ff99d69d6",
+    "docs/students/241880543/final/ADR.md": "480f6c75e380237f359179cd9a9a521079712975163fdd52ec7baad6951e3a78",
+    "docs/students/241880543/final/index.md": "faac69cdf3821a7758e47470dbde176035c970905a3aacdb9dd0446e9bf9936f",
+    "docs/students/241880543/final/PR_BODY.md": "c32ddb142832ee249a5b65db54c96e7d6d3c1162c063d7dfee42f3a5efc5cffb",
+    "docs/students/241880543/final/REPORT_SECTION_B2.md": "02cb42d95b096e7b564c7166946d229ca6bd934394355922287e45ecceb19e44",
+    "docs/students/241880543/final/SCOPE_AND_CHECKLIST.md": "a3171b4080dbaa0eae17aaac7039cccd2af367bd3d32726a2513e9f0421e4fbb",
+    "labs/e11e12/observability.py": "619f897bb967a786ee03f3d3eaa2915948f91ae79dd868d733a9c692a68e5836",
+    "labs/e13e14/orchestrate.py": "525fc785ece83ee5001f4ffae43c082f7dae9f1498a6872615023d5a2c2fe8a3",
+    "labs/e13e14/service.py": "f6f63f77f101d678049f05c1f02aa2b0e4a39a6308961102363624312bce116f",
+    "labs/e13e14/test_course_b2_241880543.py": "0716706ac885506e9c90bf52f489e210df13ca29e4c971e7d8dfaa11fd9d7098",
+    "labs/e13e14/test_mdfixer_241880543.py": "d16653825fd8785d5e10ca23107371d745b556c77b63c511d636e2a4651b344a",
+    "labs/e13e14/test_observability_241880543.py": "d886344b76212af50a156491fc4e1767a9a3f4cb85d6bf737df89d4670c66661",
+    "labs/e13e14/test_profile_241880543.py": "324ad005f3ca46a7c2183465ffa41705bc90d840f16cf2d1ff654b0903c46782",
+    "Microservice_Lab/.gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+    "Microservice_Lab/.gitignore": "b3a62e7fe487624e92e5907f8a3d50dfc828eefa327f9d3c6579ab3f57b97a1c",
+    "Microservice_Lab/app/dependencies.json": "f589a0d5b05c8d8db5391c60cb31f8ef825e8da1ad0b6a03fd3ed78c76de5819",
+    "Microservice_Lab/app/service.py": "8c144ea4da5dcd2913ae3fb582df1d54459883ff382256e8ad72b052ec5bb337",
+    "Microservice_Lab/compose.yaml": "dc5930e651bedb015d66bc49ffe1cc3bb86b29404a4a3b578c7d00907cf39f29",
+    "Microservice_Lab/docs/01_样例操作.md": "fd8c7087ff8a63a7819c0c6906d7133280ea44a2984476bab4f7fc97514aff9b",
+    "Microservice_Lab/docs/02_本组项目接入.md": "77faaf1c6136669fa24aa333257e7458a074738dcbfbccf4a079d425e07d22a3",
+    "Microservice_Lab/docs/03_验收与排错.md": "a9432c5d17996afc3c152b6cf2a0fe32452ca84b864d56b52b822c405beaa5af",
+    "Microservice_Lab/docs/04_B16_B2接入.md": "5ff4e66900d46891ba7ba56a6fa973720560fba6c0f479e1ffdd0bfa9110963f",
+    "Microservice_Lab/monitoring/grafana/dashboards/lab.json": "d191054d207eb1412a5f9bf44948c570e717d2fb38f979d640f2e303043b1cd6",
+    "Microservice_Lab/monitoring/grafana/provisioning/dashboards/lab.yml": "79c8cfb7260da2c50e8ebd5b4a35b37c19f972906384b0a5bbf96755afd7f813",
+    "Microservice_Lab/monitoring/grafana/provisioning/datasources/prometheus.yml": "c551277bf1e95a232039f6d806852151bb5c01e528c46cbfa44384118b0c90ea",
+    "Microservice_Lab/monitoring/prometheus.yml": "3109db43b2bd17beebce230899afe04198884bb341075647f945e549523b95be",
+    "Microservice_Lab/README.md": "7490c35fdf22053ffde826434c2c1a6bd4c013fd2a738470d074157bb855faf3",
+    "Microservice_Lab/scripts/lab.py": "95fcb7d56211572796020138829e973b68a3a559d30711d350728788264e8a6e",
+    "Microservice_Lab/scripts/project.py": "bb64f91c18ee679bb9b832cab5ab91fe4b25a05e0a359c31033ef99638848c5a",
+    "Microservice_Lab/SOURCE.json": "3a0f5b959ca774120389fec693ff541b869bd38127590d5a39b273297fedd34d",
+    "Microservice_Lab/templates/实验记录.md": "171c47a674d5a6048d8745f12b65017e3b99f146d1ab11feb681ffefce93e504",
+    "Microservice_Lab/templates/实验记录_B2_241880543.md": "e661ccae8cc9e7cf91db99cefe5503944c690a0789594c007c0f20c318c4de5e",
+    "monitoring/.env.example": "5f404717bd616504d1c45fa73bde9936849c41af2d5357b52c5bc84cfeb97210",
+    "monitoring/compose.observability.yaml": "2aada24922c59b94a0ded8e160271105501f7bc33bb964b38058202ec4da0532",
+    "monitoring/grafana/dashboards/b16-observability.json": "aee7f1927ddb74dfed4d35d035dcc83aaf1ca29cedadda2dd7731188fbf11ad7",
+    "monitoring/grafana/provisioning/dashboards/b16.yml": "f7e69bae1dfda4240d04f576ea5a559a4d741a5a8234cfca455505772857fc8a",
+    "monitoring/grafana/provisioning/datasources/prometheus.yml": "d9579f5402379595d463ef033ea2276115f453ac98cf2f48be7797a755159fb7",
+    "monitoring/prometheus.yml": "360463a846835cde00b693e2d445f3f51b73d550b9fcf29ca3f442e35db3d0af",
+    "monitoring/README.md": "4cbb2386bd001dbb06eb6efd857ff93cfcf3ef7fa9c449a8049cb50e7b7c69a8",
+    "scripts/collect_observability.py": "4e41a6982ba60b493996d286af456abdbf955cebe3c2671112158e03105c46a8",
+    "scripts/import_course_lab.py": "0b186c8f81e20e169603fdb841ec313db3da86c6edc5138db2c5f62adf4489d9",
+    "scripts/verify_b2_project.py": "c33581f9fa7218156ef3caada24a2e884164244e47778669017ea7aa2da173a6",
+    "scripts/verify_observability.py": "ee334356c9021540706816a9fa6e36d9e9990733a694b260f371ff40c924c53e"
+  },
+  "source_bundle": {
+    "path": "B2-observability-source.zip",
+    "sha256": "0c2d5dcc3cea8e5f628aa38ddaa0d9167e866ac4542277351b83aad62bb6cb99",
+    "bytes": 78132,
+    "crc_passed": true
+  },
+  "document_links": "passed",
+  "workflow_yaml": "passed, not remotely run",
+  "local_checks_passed": true,
+  "cloud_acceptance_passed": false,
+  "pending": [
+    "cloud SSH entry and Linux/Docker execution",
+    "sample warmup",
+    "Targets/Grafana actual screenshots",
+    "B1 entry-contract coordination and current real-project logs",
+    "B1 independent review",
+    "actual PR/CI"
+  ],
+  "artifacts": [
+    {
+      "path": "B2-observability-source.zip",
+      "sha256": "0c2d5dcc3cea8e5f628aa38ddaa0d9167e866ac4542277351b83aad62bb6cb99",
+      "bytes": 78132
+    },
+    {
+      "path": "diff-check.json",
+      "sha256": "862a94276784120560171c4d555e37132d5d2a6d1a1bbcf281fd0381a17161fc",
+      "bytes": 141
+    },
+    {
+      "path": "diff-check.stderr.log",
+      "sha256": "478e3191327fd46036e1eed9fb6970aeea60524271988536760fb52de8fd49ed",
+      "bytes": 784
+    },
+    {
+      "path": "diff-check.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "e12-admission.json",
+      "sha256": "c1d8c798a75042794816ce89d17dec73ae113b0b6c97ab1fb21de6be79fb769a",
+      "bytes": 269
+    },
+    {
+      "path": "e12-admission.stderr.log",
+      "sha256": "60d4c2f9463f9236397b42a3560f95931dff0407a88c7ac8c2e51ad67ad27cb2",
+      "bytes": 766
+    },
+    {
+      "path": "e12-admission.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "e12-rollback.json",
+      "sha256": "5c15762bb1d15f5705d387eedac497ecabd790891cb999a986534dc68ebc5a9a",
+      "bytes": 285
+    },
+    {
+      "path": "e12-rollback.stderr.log",
+      "sha256": "69767a59273a92d55983b4c6498c9790911a5db7fb69737512494b523443b50d",
+      "bytes": 1360
+    },
+    {
+      "path": "e12-rollback.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "e14-contracts.json",
+      "sha256": "07762f20b44e6ca201c230a62ec2d30efa59821529e80f1b1972519a94bbeeeb",
+      "bytes": 262
+    },
+    {
+      "path": "e14-contracts.stderr.log",
+      "sha256": "3b526c4cc15e5928e1092930371a5a17814a78fd712cd47a3db9458a59a479a2",
+      "bytes": 4771
+    },
+    {
+      "path": "e14-contracts.stdout.log",
+      "sha256": "7984d938d2c662b3f16254345b4c58bd0a572ce8d837f0ef5e3be8a1282610a8",
+      "bytes": 787
+    },
+    {
+      "path": "native-e12-review/b2-review.json",
+      "sha256": "68d15519ff8f67465bf54c182c75eed0a7afa8acdcef09116ff68c18fcafd44e",
+      "bytes": 7571
+    },
+    {
+      "path": "native-review.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "native-review.stdout.log",
+      "sha256": "fcbe9a33e8a93eb192e8ca087a9de1ae7024ac0593f5ec7de48d635174cce607",
+      "bytes": 216
+    },
+    {
+      "path": "review-provenance.json",
+      "sha256": "c60a8b1ff8f91035c9c80d46c0a25f666d79f9c010e543acaf8daf90f3c65db8",
+      "bytes": 906
+    },
+    {
+      "path": "runtime-scan.json",
+      "sha256": "fa5dc251f528dd1d52496d2b1b92adac051b77cae12b9e34850538dead9fd631",
+      "bytes": 383
+    },
+    {
+      "path": "runtime-scan.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runtime-scan.stdout.log",
+      "sha256": "fd06c7246b17b53e7281b6f51780e7062b762eabd55f10b2e1836bc1fc2270f0",
+      "bytes": 49
+    }
+  ]
+}
