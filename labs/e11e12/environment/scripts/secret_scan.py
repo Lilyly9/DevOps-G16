@@ -23,7 +23,6 @@ PATTERNS = [
     ("密钥赋值", re.compile(r"(?i)\b[\w.-]*(?:api[_-]?key|secret|token|passw(?:or)?d)\b\s*[:=]\s*[\"']?([^\s\"'#,;]{12,})")),
 ]
 PLACEHOLDER = re.compile(r"(?i)replace|your[_-]|example|changeme|xxxx|<[^>]*>|\$\{|\$\(|\*\*\*")
-EXPRESSION = re.compile(r"[(\[{]|^[&*]")
 SKIP_DIRS = {".git", "work", "__pycache__", ".venv", "node_modules"}
 
 
@@ -81,7 +80,6 @@ def scan_text(text, where):
             for m in pat.finditer(line):
                 value = m.group(m.lastindex or 0)
                 if name == "密钥赋值" and (PLACEHOLDER.search(value) or
-                        EXPRESSION.search(value) or
                         credential_lookup(line[m.start(1):])):
                     continue
                 hits.append(f"{where}:{n}  {name}  {mask(value)}")
