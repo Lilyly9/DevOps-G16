@@ -1,0 +1,305 @@
+﻿echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:29:23] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:29:23] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:29:23] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:29:23] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:29:28] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:29:28] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:29:33] "GET /health HTTP/1.1" 200 -
+draft-1         | 172.19.0.1 - - [21/Nov/2026 05:30:03] "POST /v1/run HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:29:33] "GET /health HTTP/1.1" 200 -
+draft-1         | {"role": "draft", "job_id": "job-c32b9bb57d6441daaca95ba63e63caac", "trace_id": "trace-2d71ff2b03d64c42bc132e4e9d87a896", "status": "SUCCEEDED", "elapsed_ms": 25327}
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:29:38] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:29:28] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:29:44] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:30:03] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:29:49] "GET /health HTTP/1.1" 200 -
+draft-1         | ----------------------------------------
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:29:33] "GET /health HTTP/1.1" 200 -
+draft-1         | Exception occurred during processing of request from ('127.0.0.1', 49608)
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:29:54] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:29:38] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:29:59] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:29:44] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:30:04] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:29:49] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | Traceback (most recent call last):
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:29:28] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:29:33] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:29:38] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:29:44] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:29:49] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:29:54] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:29:59] "GET /health HTTP/1.1" 200 -
+mdfixer-1       |   File "/course/labs/e13e14/service.py", line 132, in do_POST
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:29:54] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:29:59] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 172.19.0.1 - - [21/Nov/2026 05:30:06] "POST /v1/run HTTP/1.1" 200 -
+buildchecker-1  | {"role": "buildchecker", "job_id": "job-c32b9bb57d6441daaca95ba63e63caac", "trace_id": "trace-2d71ff2b03d64c42bc132e4e9d87a896", "status": "SUCCEEDED", "elapsed_ms": 2583}
+draft-1         | Traceback (most recent call last):
+mdfixer-1       |     result = run(data)
+mdfixer-1       |   File "/course/labs/e13e14/service.py", line 100, in run
+draft-1         |   File "/usr/local/lib/python3.13/socketserver.py", line 318, in _handle_request_noblock
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:30:06] "GET /health HTTP/1.1" 200 -
+mdfixer-1       |     raise ValueError('Patch rejected: ' + str(verdict))
+buildchecker-1  | 172.19.0.1 - - [21/Nov/2026 05:30:08] "POST /v1/run HTTP/1.1" 200 -
+buildchecker-1  | {"role": "buildchecker", "job_id": "job-c32b9bb57d6441daaca95ba63e63caac", "trace_id": "trace-2d71ff2b03d64c42bc132e4e9d87a896", "status": "SUCCEEDED", "elapsed_ms": 2082}
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:30:04] "GET /health HTTP/1.1" 200 -
+draft-1         |     self.process_request(request, client_address)
+draft-1         |     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+draft-1         |   File "/usr/local/lib/python3.13/socketserver.py", line 349, in process_request
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:30:11] "GET /health HTTP/1.1" 200 -
+draft-1         |     self.finish_request(request, client_address)
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:30:17] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:30:22] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | ValueError: Patch rejected: {'accepted': False, 'checks': {}, 'error': "COMMAND_FAILED ['git', 'apply', '--check', '/course/work/e14-a2-fixed-local-20261121/repair-work/candidate.patch']\nerror: patch failed: Makefile:1\nerror: Makefile: patch does not apply\n", 'source_unchanged': True, 'rollback': True}
+draft-1         |     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:30:27] "GET /health HTTP/1.1" 200 -
+draft-1         |   File "/usr/local/lib/python3.13/socketserver.py", line 362, in finish_request
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:30:32] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 172.19.0.1 - - [21/Nov/2026 05:30:11] "POST /v1/run HTTP/1.1" 422 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:30:37] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:30:43] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:30:48] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:30:53] "GET /health HTTP/1.1" 200 -
+echecker-1      | 172.19.0.1 - - [21/Nov/2026 05:30:09] "POST /v1/run HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:30:58] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:31:03] "GET /health HTTP/1.1" 200 -
+echecker-1      | {"role": "echecker", "job_id": "job-c32b9bb57d6441daaca95ba63e63caac", "trace_id": "trace-2d71ff2b03d64c42bc132e4e9d87a896", "status": "SUCCEEDED", "elapsed_ms": 276}
+draft-1         |     self.RequestHandlerClass(request, client_address, self)
+mdfixer-1       | {"role": "mdfixer", "job_id": "job-c32b9bb57d6441daaca95ba63e63caac", "trace_id": "trace-2d71ff2b03d64c42bc132e4e9d87a896", "status": "FAILED", "error_code": "VALUEERROR", "elapsed_ms": 1997}
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:30:11] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:30:16] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:30:21] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:30:10] "GET /health HTTP/1.1" 200 -
+draft-1         |     ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:30:15] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:30:26] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:30:31] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:30:20] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:30:37] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:30:25] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:30:30] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:30:36] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:30:41] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:31:09] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:31:14] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:30:46] "GET /health HTTP/1.1" 200 -
+draft-1         |   File "/usr/local/lib/python3.13/socketserver.py", line 766, in __init__
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:30:51] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:30:42] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:31:19] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 172.19.0.1 - - [21/Nov/2026 05:31:26] "POST /v1/run HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:30:47] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:30:57] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:31:02] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | {"role": "buildchecker", "job_id": "job-207b9359db854f218e24d5043f4e0f9b", "trace_id": "trace-08a07b593b98405fb1b7f8801fca0433", "status": "SUCCEEDED", "elapsed_ms": 2678}
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:30:52] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:31:26] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:30:57] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 172.19.0.1 - - [21/Nov/2026 05:31:28] "POST /v1/run HTTP/1.1" 200 -
+draft-1         |     self.handle()
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:31:07] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:31:12] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | {"role": "buildchecker", "job_id": "job-207b9359db854f218e24d5043f4e0f9b", "trace_id": "trace-08a07b593b98405fb1b7f8801fca0433", "status": "SUCCEEDED", "elapsed_ms": 2230}
+draft-1         |     ~~~~~~~~~~~^^
+draft-1         |   File "/usr/local/lib/python3.13/http/server.py", line 447, in handle
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:31:17] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:31:31] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 172.19.0.1 - - [21/Nov/2026 05:31:33] "POST /v1/run HTTP/1.1" 200 -
+draft-1         |     self.handle_one_request()
+draft-1         |     ~~~~~~~~~~~~~~~~~~~~~~~^^
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:31:23] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | {"role": "buildchecker", "job_id": "job-207b9359db854f218e24d5043f4e0f9b", "trace_id": "trace-08a07b593b98405fb1b7f8801fca0433", "status": "SUCCEEDED", "elapsed_ms": 1785}
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:31:28] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:31:37] "GET /health HTTP/1.1" 200 -
+echecker-1      | 172.19.0.1 - - [21/Nov/2026 05:31:29] "POST /v1/run HTTP/1.1" 200 -
+draft-1         |   File "/usr/local/lib/python3.13/http/server.py", line 435, in handle_one_request
+draft-1         |     method()
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:31:42] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:31:47] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:31:52] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:31:57] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:31:03] "GET /health HTTP/1.1" 200 -
+draft-1         |     ~~~~~~^^
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:32:03] "GET /health HTTP/1.1" 200 -
+draft-1         |   File "/course/labs/e13e14/service.py", line 117, in do_GET
+echecker-1      | {"role": "echecker", "job_id": "job-207b9359db854f218e24d5043f4e0f9b", "trace_id": "trace-08a07b593b98405fb1b7f8801fca0433", "status": "SUCCEEDED", "elapsed_ms": 223}
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:31:33] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:32:08] "GET /health HTTP/1.1" 200 -
+draft-1         |     self.reply(200, {'status': 'ok', 'role': ROLE})
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:31:38] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:31:43] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:31:49] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:32:13] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:31:08] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 172.19.0.1 - - [21/Nov/2026 05:32:13] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:32:18] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:31:13] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:31:54] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:31:18] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:31:59] "GET /health HTTP/1.1" 200 -
+draft-1         |     ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:32:23] "GET /health HTTP/1.1" 200 -
+draft-1         |   File "/course/labs/e13e14/service.py", line 113, in reply
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:32:04] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:31:23] "GET /health HTTP/1.1" 200 -
+draft-1         |     self.wfile.write(body)
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:31:29] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:32:09] "GET /health HTTP/1.1" 200 -
+echecker-1      | 172.19.0.1 - - [21/Nov/2026 05:32:13] "GET /health HTTP/1.1" 200 -
+buildchecker-1  | 127.0.0.1 - - [21/Nov/2026 05:32:29] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 172.19.0.1 - - [21/Nov/2026 05:31:31] "POST /v1/run HTTP/1.1" 200 -
+mdfixer-1       | {"role": "mdfixer", "job_id": "job-207b9359db854f218e24d5043f4e0f9b", "trace_id": "trace-08a07b593b98405fb1b7f8801fca0433", "status": "SUCCEEDED", "elapsed_ms": 2752}
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:31:34] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:32:15] "GET /health HTTP/1.1" 200 -
+draft-1         |     ~~~~~~~~~~~~~~~~^^^^^^
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:32:20] "GET /health HTTP/1.1" 200 -
+draft-1         |   File "/usr/local/lib/python3.13/socketserver.py", line 845, in write
+draft-1         |     self._sock.sendall(b)
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:32:25] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:31:39] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:31:44] "GET /health HTTP/1.1" 200 -
+echecker-1      | 127.0.0.1 - - [21/Nov/2026 05:32:30] "GET /health HTTP/1.1" 200 -
+draft-1         |     ~~~~~~~~~~~~~~~~~~^^^
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:31:49] "GET /health HTTP/1.1" 200 -
+draft-1         | BrokenPipeError: [Errno 32] Broken pipe
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:31:55] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:32:00] "GET /health HTTP/1.1" 200 -
+draft-1         | ----------------------------------------
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:32:05] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:30:04] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:32:10] "GET /health HTTP/1.1" 200 -
+draft-1         | ----------------------------------------
+mdfixer-1       | 172.19.0.1 - - [21/Nov/2026 05:32:13] "GET /health HTTP/1.1" 200 -
+draft-1         | Exception occurred during processing of request from ('127.0.0.1', 60188)
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:32:15] "GET /health HTTP/1.1" 200 -
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:32:21] "GET /health HTTP/1.1" 200 -
+draft-1         | Traceback (most recent call last):
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:32:26] "GET /health HTTP/1.1" 200 -
+draft-1         |   File "/usr/local/lib/python3.13/socketserver.py", line 318, in _handle_request_noblock
+draft-1         |     self.process_request(request, client_address)
+mdfixer-1       | 127.0.0.1 - - [21/Nov/2026 05:32:31] "GET /health HTTP/1.1" 200 -
+draft-1         |     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+draft-1         |   File "/usr/local/lib/python3.13/socketserver.py", line 349, in process_request
+draft-1         |     self.finish_request(request, client_address)
+draft-1         |     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+draft-1         |   File "/usr/local/lib/python3.13/socketserver.py", line 362, in finish_request
+draft-1         |     self.RequestHandlerClass(request, client_address, self)
+draft-1         |     ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+draft-1         |   File "/usr/local/lib/python3.13/socketserver.py", line 766, in __init__
+draft-1         |     self.handle()
+draft-1         |     ~~~~~~~~~~~^^
+draft-1         |   File "/usr/local/lib/python3.13/http/server.py", line 447, in handle
+draft-1         |     self.handle_one_request()
+draft-1         |     ~~~~~~~~~~~~~~~~~~~~~~~^^
+draft-1         |   File "/usr/local/lib/python3.13/http/server.py", line 435, in handle_one_request
+draft-1         |     method()
+draft-1         |     ~~~~~~^^
+draft-1         |   File "/course/labs/e13e14/service.py", line 117, in do_GET
+draft-1         |     self.reply(200, {'status': 'ok', 'role': ROLE})
+draft-1         |     ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+draft-1         |   File "/course/labs/e13e14/service.py", line 113, in reply
+draft-1         |     self.wfile.write(body)
+draft-1         |     ~~~~~~~~~~~~~~~~^^^^^^
+draft-1         |   File "/usr/local/lib/python3.13/socketserver.py", line 845, in write
+draft-1         |     self._sock.sendall(b)
+draft-1         |     ~~~~~~~~~~~~~~~~~~^^^
+draft-1         | BrokenPipeError: [Errno 32] Broken pipe
+draft-1         | ----------------------------------------
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:30:04] "GET /health HTTP/1.1" 200 -
+draft-1         | ----------------------------------------
+draft-1         | Exception occurred during processing of request from ('127.0.0.1', 33690)
+draft-1         | Traceback (most recent call last):
+draft-1         |   File "/usr/local/lib/python3.13/socketserver.py", line 318, in _handle_request_noblock
+draft-1         |     self.process_request(request, client_address)
+draft-1         |     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+draft-1         |   File "/usr/local/lib/python3.13/socketserver.py", line 349, in process_request
+draft-1         |     self.finish_request(request, client_address)
+draft-1         |     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+draft-1         |   File "/usr/local/lib/python3.13/socketserver.py", line 362, in finish_request
+draft-1         |     self.RequestHandlerClass(request, client_address, self)
+draft-1         |     ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+draft-1         |   File "/usr/local/lib/python3.13/socketserver.py", line 766, in __init__
+draft-1         |     self.handle()
+draft-1         |     ~~~~~~~~~~~^^
+draft-1         |   File "/usr/local/lib/python3.13/http/server.py", line 447, in handle
+draft-1         |     self.handle_one_request()
+draft-1         |     ~~~~~~~~~~~~~~~~~~~~~~~^^
+draft-1         |   File "/usr/local/lib/python3.13/http/server.py", line 435, in handle_one_request
+draft-1         |     method()
+draft-1         |     ~~~~~~^^
+draft-1         |   File "/course/labs/e13e14/service.py", line 117, in do_GET
+draft-1         |     self.reply(200, {'status': 'ok', 'role': ROLE})
+draft-1         |     ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+draft-1         |   File "/course/labs/e13e14/service.py", line 113, in reply
+draft-1         |     self.wfile.write(body)
+draft-1         |     ~~~~~~~~~~~~~~~~^^^^^^
+draft-1         |   File "/usr/local/lib/python3.13/socketserver.py", line 845, in write
+draft-1         |     self._sock.sendall(b)
+draft-1         |     ~~~~~~~~~~~~~~~~~~^^^
+draft-1         | BrokenPipeError: [Errno 32] Broken pipe
+draft-1         | ----------------------------------------
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:30:04] "GET /health HTTP/1.1" 200 -
+draft-1         | ----------------------------------------
+draft-1         | Exception occurred during processing of request from ('127.0.0.1', 35054)
+draft-1         | Traceback (most recent call last):
+draft-1         |   File "/usr/local/lib/python3.13/socketserver.py", line 318, in _handle_request_noblock
+draft-1         |     self.process_request(request, client_address)
+draft-1         |     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+draft-1         |   File "/usr/local/lib/python3.13/socketserver.py", line 349, in process_request
+draft-1         |     self.finish_request(request, client_address)
+draft-1         |     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+draft-1         |   File "/usr/local/lib/python3.13/socketserver.py", line 362, in finish_request
+draft-1         |     self.RequestHandlerClass(request, client_address, self)
+draft-1         |     ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+draft-1         |   File "/usr/local/lib/python3.13/socketserver.py", line 766, in __init__
+draft-1         |     self.handle()
+draft-1         |     ~~~~~~~~~~~^^
+draft-1         |   File "/usr/local/lib/python3.13/http/server.py", line 447, in handle
+draft-1         |     self.handle_one_request()
+draft-1         |     ~~~~~~~~~~~~~~~~~~~~~~~^^
+draft-1         |   File "/usr/local/lib/python3.13/http/server.py", line 435, in handle_one_request
+draft-1         |     method()
+draft-1         |     ~~~~~~^^
+draft-1         |   File "/course/labs/e13e14/service.py", line 117, in do_GET
+draft-1         |     self.reply(200, {'status': 'ok', 'role': ROLE})
+draft-1         |     ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+draft-1         |   File "/course/labs/e13e14/service.py", line 113, in reply
+draft-1         |     self.wfile.write(body)
+draft-1         |     ~~~~~~~~~~~~~~~~^^^^^^
+draft-1         |   File "/usr/local/lib/python3.13/socketserver.py", line 845, in write
+draft-1         |     self._sock.sendall(b)
+draft-1         |     ~~~~~~~~~~~~~~~~~~^^^
+draft-1         | BrokenPipeError: [Errno 32] Broken pipe
+draft-1         | ----------------------------------------
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:30:07] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:30:13] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:30:18] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:30:23] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:30:28] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:30:33] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:30:39] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:30:44] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:30:49] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:30:54] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:30:59] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:31:05] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:31:10] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:31:15] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:31:20] "GET /health HTTP/1.1" 200 -
+draft-1         | {"role": "draft", "job_id": "job-207b9359db854f218e24d5043f4e0f9b", "trace_id": "trace-08a07b593b98405fb1b7f8801fca0433", "status": "SUCCEEDED", "elapsed_ms": 2674}
+draft-1         | 172.19.0.1 - - [21/Nov/2026 05:31:23] "POST /v1/run HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:31:26] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:31:31] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:31:36] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:31:41] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:31:46] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:31:52] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:31:57] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:32:02] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:32:07] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:32:12] "GET /health HTTP/1.1" 200 -
+draft-1         | 172.19.0.1 - - [21/Nov/2026 05:32:13] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:32:18] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:32:23] "GET /health HTTP/1.1" 200 -
+draft-1         | 127.0.0.1 - - [21/Nov/2026 05:32:28] "GET /health HTTP/1.1" 200 -

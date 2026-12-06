@@ -1,0 +1,3 @@
+COMMIT_MATCH 462461dc0bc5f25face8918888184986a4333832
+MD [{'type': 'MISSING', 'target': 'main.o', 'dependency': 'config.h'}]
+STEP_EXIT_CODE=0

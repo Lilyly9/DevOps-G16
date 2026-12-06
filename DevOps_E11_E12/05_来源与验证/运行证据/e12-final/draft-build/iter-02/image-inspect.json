@@ -1,0 +1,50 @@
+[
+    {
+        "Id": "sha256:717ec4f3274183850240bb3630aa58e55aff061f8f2f69172799bfadc11dbb3b",
+        "RepoTags": [
+            "e6-draft-replay:278fae0c24bc46b3b6d499464f89d7ee-2"
+        ],
+        "RepoDigests": [
+            "e6-draft-replay@sha256:717ec4f3274183850240bb3630aa58e55aff061f8f2f69172799bfadc11dbb3b"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-11-08T18:41:50.745347559+08:00",
+        "Config": {
+            "Env": [
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.13.16",
+                "PYTHON_SHA256=f4b1bfb3c79b5bb11b8d228a12504163b4c0dab4d679828d8f5f26b6cb6ab35d"
+            ],
+            "Cmd": [
+                "./app"
+            ],
+            "WorkingDir": "/work",
+            "ArgsEscaped": true
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 149201710,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:15f1c8eb1ab18eae260c7fb6296434cbe1ff0e1e30fd814ae92a80dd54005e62",
+                "sha256:285510654d1d6a26507ed6576cae8fa995ba16469050787032499e9a34cbe9f5",
+                "sha256:acbf34fa608c522642659b109edfd70959b7c26593ea51141f3d339cc1875cfd",
+                "sha256:d175833b7147479e4e08f4f5d9dd2055b5ee746dc2f73520462468538d168bf6",
+                "sha256:1097bb52a83213429f1bfb179658eeca8e62e98f7bc722af858d6cfff7622e41",
+                "sha256:ef862a6a40e0db01bb2919544a0d6836691c63009020a441b191407fc253fb24",
+                "sha256:de52431400a67fc16d71f4670609b487f3ac7babdcedda42e0995d4b540c0f9a",
+                "sha256:971c372685c8431e4bc95ddc6a7649429cf48e65b852aeb398602b9d378b4b6a"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-11-08T10:43:27.451472936Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:717ec4f3274183850240bb3630aa58e55aff061f8f2f69172799bfadc11dbb3b",
+            "size": 856
+        }
+    }
+]

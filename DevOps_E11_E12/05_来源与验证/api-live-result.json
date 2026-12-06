@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "job_id": "job-ad9e350ee51b49cda267f9b162789c4d",
+  "state": {
+    "schema_version": "e11e12-1",
+    "job_id": "job-ad9e350ee51b49cda267f9b162789c4d",
+    "status": "SUCCEEDED",
+    "idempotency_key": "live-1794134509038470675",
+    "request_hash": "d01ea33eda1bc91770e0d4958004368654a35994c3842834e9ac0141e2593497",
+    "trace_id": "trace-db6073f535ec495aa1ca9846df593096"
+  },
+  "checks": [
+    "health",
+    "async submission",
+    "repeat key same job",
+    "different request same key 409",
+    "poll succeeded",
+    "list artifacts",
+    "download artifact hash"
+  ],
+  "scope": "Real loopback HTTP and real BuildChecker/EChecker on controlled Git fixture"
+}

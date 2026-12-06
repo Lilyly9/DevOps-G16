@@ -1,0 +1,62 @@
+[
+    {
+        "Architecture": "amd64",
+        "Author": "",
+        "Comment": "buildkit.dockerfile.v0",
+        "Config": {
+            "ArgsEscaped": true,
+            "Cmd": [
+                "./app"
+            ],
+            "Entrypoint": null,
+            "Env": [
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.13.16",
+                "PYTHON_SHA256=f4b1bfb3c79b5bb11b8d228a12504163b4c0dab4d679828d8f5f26b6cb6ab35d"
+            ],
+            "Labels": null,
+            "OnBuild": null,
+            "User": "",
+            "Volumes": null,
+            "WorkingDir": "/work"
+        },
+        "Created": "2026-11-21T05:36:48.152802101Z",
+        "Descriptor": {
+            "digest": "sha256:6c95078b458bb9403abfe7947cb7006380c8ebd516d44688240586f56c6be13f",
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "size": 856
+        },
+        "DockerVersion": "",
+        "GraphDriver": {
+            "Data": null,
+            "Name": "overlayfs"
+        },
+        "Id": "sha256:6c95078b458bb9403abfe7947cb7006380c8ebd516d44688240586f56c6be13f",
+        "Metadata": {
+            "LastTagTime": "2026-11-21T05:36:55.257783773Z"
+        },
+        "Os": "linux",
+        "Parent": "",
+        "RepoDigests": [
+            "e6-draft-replay@sha256:6c95078b458bb9403abfe7947cb7006380c8ebd516d44688240586f56c6be13f"
+        ],
+        "RepoTags": [
+            "e6-draft-replay:fce8c48583ad4a3c8b484bda9ecf01f6-2"
+        ],
+        "RootFS": {
+            "Layers": [
+                "sha256:15f1c8eb1ab18eae260c7fb6296434cbe1ff0e1e30fd814ae92a80dd54005e62",
+                "sha256:285510654d1d6a26507ed6576cae8fa995ba16469050787032499e9a34cbe9f5",
+                "sha256:acbf34fa608c522642659b109edfd70959b7c26593ea51141f3d339cc1875cfd",
+                "sha256:d175833b7147479e4e08f4f5d9dd2055b5ee746dc2f73520462468538d168bf6",
+                "sha256:19c3c571c1d1204a83fd4bdd4f4e9b2b7d2c74d16c16dd54ce86afa826a3316d",
+                "sha256:ab43f639ecbfc63609767965adb5beab1ccdf7a8b89616170ca388a0ed2f219a",
+                "sha256:d045df739baa2aaded4fdf0a249585dc8cadaa9e592c2e38d479617af7614e10",
+                "sha256:a203e78d7d61349421f73be6fb0e644ab91bb9cc2cb4794c590492a73f503e05"
+            ],
+            "Type": "layers"
+        },
+        "Size": 150023699
+    }
+]

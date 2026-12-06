@@ -1,0 +1,29 @@
+{
+  "name": "incremental-check",
+  "commit": "473af31eb4a483d50d11d447bfa33184dd9d3ac1",
+  "job_id": "job-207b9359db854f218e24d5043f4e0f9b",
+  "trace_id": "trace-08a07b593b98405fb1b7f8801fca0433",
+  "status": "SUCCEEDED",
+  "data": {
+    "status": "SUCCEEDED",
+    "report": "/course/work/e14-a2-fixed-local-lf-20261121/incremental/incremental-check.json",
+    "sha256": "85ef73f7acdceae87a41dedc622850ee5c2fba24bf7dbbc649a61133a5acd459",
+    "findings": [
+      {
+        "type": "MISSING",
+        "target": "main.o",
+        "dependency": "config.h"
+      },
+      {
+        "type": "MISSING",
+        "target": "main.o",
+        "dependency": "extra.h"
+      },
+      {
+        "type": "REDUNDANT",
+        "target": "main.o",
+        "dependency": "unused.h"
+      }
+    ]
+  }
+}

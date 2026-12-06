@@ -1,0 +1,12 @@
+{
+  "status": "SUCCEEDED",
+  "report": "/course/work/e14-a2-H1-jsmn-local-20261121/incremental/incremental-check.json",
+  "sha256": "b64a6f02a8e284f43c4b3fe1b802a74ae3c257174c4eb09bd2b6bde48795aa55",
+  "findings": [
+    {
+      "type": "MISSING",
+      "target": "helper.o",
+      "dependency": "extra.h"
+    }
+  ]
+}

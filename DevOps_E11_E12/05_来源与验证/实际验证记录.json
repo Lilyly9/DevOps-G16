@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-08",
+  "environment": "Ubuntu 24.04 WSL2 host gcc/make/strace/git; actual Docker Engine for candidate build/runtime",
+  "runs": [
+    {
+      "mode": "e11-a-first",
+      "job_id": "job-fb961135783c45e6b82e5ad40a866e55",
+      "trace_id": "trace-d7d9016634cf430abd5121a9181605bd",
+      "status": "SUCCEEDED",
+      "stages": [
+        "full-check",
+        "incremental-check"
+      ]
+    },
+    {
+      "mode": "e11-b-final",
+      "job_id": "job-0de1a1a7aa214ac0888e1204d8b8c784",
+      "trace_id": "trace-765e89cea0c644abbfc5445c7342cfc5",
+      "status": "SUCCEEDED",
+      "stages": [
+        "draft",
+        "fixed-md",
+        "repair",
+        "recheck"
+      ]
+    },
+    {
+      "mode": "e12-final",
+      "job_id": "job-40cd18108b07478ca84640f6e992b585",
+      "trace_id": "trace-bd410cd0716344f489efa3098a4715ac",
+      "status": "SUCCEEDED",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ]
+    }
+  ],
+  "contract_tests": 10,
+  "api_checks": [
+    "health",
+    "async submission",
+    "repeat key same job",
+    "different request same key 409",
+    "poll succeeded",
+    "list artifacts",
+    "download artifact hash"
+  ],
+  "not_executed": [
+    "new combined environment Dockerfile build",
+    "run_e11e12.py container wrapper on fresh cloud server",
+    "new GitHub Actions remote run",
+    "student group real repository integration"
+  ],
+  "implementation": "four adapters in one orchestration service; local REST with SSH forwarding; fixed two-source-file C/Make profile"
+}

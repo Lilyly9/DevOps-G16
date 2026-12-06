@@ -1,0 +1,82 @@
+[
+  {
+    "pid": 221,
+    "parent": null,
+    "executables": [
+      "/usr/bin/make"
+    ],
+    "job_pid": null
+  },
+  {
+    "pid": 222,
+    "parent": 221,
+    "executables": [
+      "/usr/bin/gcc"
+    ],
+    "job_pid": 222
+  },
+  {
+    "pid": 223,
+    "parent": 222,
+    "executables": [
+      "/usr/libexec/gcc/x86_64-linux-gnu/14/cc1"
+    ],
+    "job_pid": 222
+  },
+  {
+    "pid": 224,
+    "parent": 222,
+    "executables": [
+      "/usr/bin/as"
+    ],
+    "job_pid": 222
+  },
+  {
+    "pid": 225,
+    "parent": 221,
+    "executables": [
+      "/usr/bin/gcc"
+    ],
+    "job_pid": 225
+  },
+  {
+    "pid": 226,
+    "parent": 225,
+    "executables": [
+      "/usr/libexec/gcc/x86_64-linux-gnu/14/cc1"
+    ],
+    "job_pid": 225
+  },
+  {
+    "pid": 227,
+    "parent": 225,
+    "executables": [
+      "/usr/bin/as"
+    ],
+    "job_pid": 225
+  },
+  {
+    "pid": 228,
+    "parent": 221,
+    "executables": [
+      "/usr/bin/gcc"
+    ],
+    "job_pid": 228
+  },
+  {
+    "pid": 229,
+    "parent": 228,
+    "executables": [
+      "/usr/libexec/gcc/x86_64-linux-gnu/14/collect2"
+    ],
+    "job_pid": 228
+  },
+  {
+    "pid": 230,
+    "parent": 229,
+    "executables": [
+      "/usr/bin/ld"
+    ],
+    "job_pid": 228
+  }
+]

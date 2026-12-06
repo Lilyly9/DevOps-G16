@@ -1,0 +1,170 @@
+仓库=/Users/iwei/.cache/devops-manualverify.za4qsvys
+学号=2026000101
+镜像=course-e8e10:2026000101
+本次证据目录=work/e9-B-manual.LzAi3P
+INPUT MAKEFILE
+CFLAGS = -O0
+app: main.o helper.o
+	gcc main.o helper.o -o app
+main.o: main.c unused.h
+	gcc $(CFLAGS) -c main.c -o main.o
+helper.o: helper.c
+	gcc $(CFLAGS) -c helper.c -o helper.o
+.PHONY: clean
+clean:
+	rm -f main.o helper.o app
+
+PATCH
+--- a/Makefile
++++ b/Makefile
+@@ -1,7 +1,7 @@
+ CFLAGS = -O0
+ app: main.o helper.o
+ 	gcc main.o helper.o -o app
+-main.o: main.c unused.h
++main.o: main.c unused.h config.h
+ 	gcc $(CFLAGS) -c main.c -o main.o
+ helper.o: helper.c
+ 	gcc $(CFLAGS) -c helper.c -o helper.o
+
+PLAN [{'target': 'main.o', 'dependency': 'config.h', 'style': 'direct'}]
+
+STYLE_PASS direct
+STEP_EXIT_CODE=0
+INPUT MAKEFILE
+DEPS = main.c unused.h
+CFLAGS = -O0
+app: main.o helper.o
+	gcc main.o helper.o -o app
+main.o: $(DEPS)
+	gcc $(CFLAGS) -c main.c -o main.o
+helper.o: helper.c
+	gcc $(CFLAGS) -c helper.c -o helper.o
+.PHONY: clean
+clean:
+	rm -f main.o helper.o app
+
+PATCH
+--- a/Makefile
++++ b/Makefile
+@@ -1,4 +1,4 @@
+-DEPS = main.c unused.h
++DEPS = main.c unused.h config.h
+ CFLAGS = -O0
+ app: main.o helper.o
+ 	gcc main.o helper.o -o app
+
+PLAN [{'target': 'main.o', 'dependency': 'config.h', 'style': 'macro'}]
+
+STYLE_PASS macro
+STEP_EXIT_CODE=0
+INPUT MAKEFILE
+HEADERS = unused.h
+CFLAGS = -O0
+app: main.o helper.o
+	gcc main.o helper.o -o app
+main.o: main.c $(HEADERS)
+	gcc $(CFLAGS) -c main.c -o main.o
+helper.o: helper.c
+	gcc $(CFLAGS) -c helper.c -o helper.o
+.PHONY: clean
+clean:
+	rm -f main.o helper.o app
+
+PATCH
+--- a/Makefile
++++ b/Makefile
+@@ -2,7 +2,7 @@
+ CFLAGS = -O0
+ app: main.o helper.o
+ 	gcc main.o helper.o -o app
+-main.o: main.c $(HEADERS)
++main.o: main.c $(HEADERS) config.h
+ 	gcc $(CFLAGS) -c main.c -o main.o
+ helper.o: helper.c
+ 	gcc $(CFLAGS) -c helper.c -o helper.o
+
+PLAN [{'target': 'main.o', 'dependency': 'config.h', 'style': 'mixed'}]
+
+STYLE_PASS mixed
+STEP_EXIT_CODE=0
+
+风格=direct
+--- a/Makefile
++++ b/Makefile
+@@ -1,7 +1,7 @@
+ CFLAGS = -O0
+ app: main.o helper.o
+ 	gcc main.o helper.o -o app
+-main.o: main.c unused.h
++main.o: main.c unused.h config.h
+ 	gcc $(CFLAGS) -c main.c -o main.o
+ helper.o: helper.c
+ 	gcc $(CFLAGS) -c helper.c -o helper.o
+[
+  {
+    "target": "main.o",
+    "dependency": "config.h",
+    "style": "direct"
+  }
+]
+
+风格=macro
+--- a/Makefile
++++ b/Makefile
+@@ -1,4 +1,4 @@
+-DEPS = main.c unused.h
++DEPS = main.c unused.h config.h
+ CFLAGS = -O0
+ app: main.o helper.o
+ 	gcc main.o helper.o -o app
+[
+  {
+    "target": "main.o",
+    "dependency": "config.h",
+    "style": "macro"
+  }
+]
+
+风格=mixed
+--- a/Makefile
++++ b/Makefile
+@@ -2,7 +2,7 @@
+ CFLAGS = -O0
+ app: main.o helper.o
+ 	gcc main.o helper.o -o app
+-main.o: main.c $(HEADERS)
++main.o: main.c $(HEADERS) config.h
+ 	gcc $(CFLAGS) -c main.c -o main.o
+ helper.o: helper.c
+ 	gcc $(CFLAGS) -c helper.c -o helper.o
+[
+  {
+    "target": "main.o",
+    "dependency": "config.h",
+    "style": "mixed"
+  }
+]
+DEPS = main.c unused.h config.h
+CFLAGS = -O0
+app: main.o helper.o
+	gcc main.o helper.o -o app
+main.o: $(DEPS)
+	gcc $(CFLAGS) -c main.c -o main.o
+helper.o: helper.c
+	gcc $(CFLAGS) -c helper.c -o helper.o
+.PHONY: clean
+clean:
+	rm -f main.o helper.o app
+
+APPLY_TO_COPY_PASS
+STEP_EXIT_CODE=0
+76:def patch(p,report):
+40:        if not m: raise ValueError('UNSUPPORTED_RULE '+target)
+44:        if '$' in dep or '%' in dep or '|' in dep: raise ValueError('UNSUPPORTED_DECLARATION')
+50:    if flags not in ['-O0','-O1','-O0 -DMODE=1']: raise ValueError('UNSUPPORTED_FLAGS')
+77:    if report['commit']!=run(['git','rev-parse','HEAD'],p).strip(): raise ValueError('STALE_REPORT')
+82:        if not re.fullmatch(r'[\w./-]+',d) or '..' in Path(d).parts or Path(d).is_absolute(): raise ValueError('UNSAFE_PATH')
+85:        if not m: raise ValueError('UNSUPPORTED_TARGET')
+89:            if not vm: raise ValueError('UNSUPPORTED_MACRO')
+direct修改目标行；macro修改DEPS定义；mixed保留宏引用并修改目标行。共享变量的跨目标影响需要扩展分析。
