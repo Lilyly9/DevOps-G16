@@ -8,6 +8,7 @@
 发现疑似密钥时退出码为 1。输出只显示前 4 位，避免检查本身再泄露一次。
 """
 import argparse
+import ast
 import os
 import re
 import subprocess
@@ -28,26 +29,43 @@ def mask(s):
     return s[:4] + "***" if len(s) > 4 else "***"
 
 
+def credential_lookup(expression):
+    """A one-key mapping lookup contains no literal credential or fallback."""
+    try:
+        node = ast.parse(expression.strip(), mode="eval").body
+    except (SyntaxError, ValueError):
+        return False
+    return (isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute)
+            and isinstance(node.func.value, ast.Name) and node.func.attr == "get"
+            and len(node.args) == 1 and not node.keywords
+            and isinstance(node.args[0], ast.Constant)
+            and node.args[0].value in ("password", "token", "api_key", "secret"))
+
+
 def scan_text(text, where):
     hits = []
     for n, line in enumerate(text.splitlines(), 1):
         for name, pat in PATTERNS:
             for m in pat.finditer(line):
                 value = m.group(m.lastindex or 0)
-                if name == "密钥赋值" and PLACEHOLDER.search(value):
+                if name == "密钥赋值" and (PLACEHOLDER.search(value) or
+                        credential_lookup(line[m.start(1):])):
                     continue
                 hits.append(f"{where}:{n}  {name}  {mask(value)}")
     return hits
 
 
 def git(root, *args):
-    return subprocess.run(["git", "-C", str(root), *args], capture_output=True, text=True)
+    # History from older stages contains GBK paths and binary-ish diffs; decode
+    # with replacement so one undecodable byte cannot abort the whole scan.
+    return subprocess.run(["git", "-C", str(root), *args], capture_output=True,
+                          text=True, errors="replace")
 
 
 def files(root):
-    p = git(root, "ls-files")
+    p = git(root, "ls-files", "-z")
     if p.returncode == 0:
-        return [root / f for f in p.stdout.splitlines()], True
+        return [root / f for f in p.stdout.split("\0") if f], True
     out = []
     for dirpath, dirnames, filenames in os.walk(root):
         dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS]
@@ -82,9 +100,12 @@ def main():
     if env.exists() and os.name == "posix" and env.stat().st_mode & 0o077:
         hits.append(".env 权限过宽：执行 chmod 600 .env")
 
-    if args.history and in_git:
-        log = git(root, "log", "--all", "-p", "--no-color").stdout
-        hits += scan_text(log, "git-history")
+    if args.history:
+        history = git(root, "log", "--all", "-p", "--no-color")
+        if history.returncode != 0:
+            print("无法读取 Git 历史", file=sys.stderr)
+            return 2
+        hits += scan_text(history.stdout, "git-history")
     if args.image:
         for cmd, where in ((["docker", "history", "--no-trunc", "--format", "{{.CreatedBy}}", args.image], "image-history"),
                            (["docker", "image", "inspect", "--format", "{{range .Config.Env}}{{println .}}{{end}}", args.image], "image-env")):
@@ -98,8 +119,8 @@ def main():
         print("FOUND  " + h)
     print(f"密钥检查：{'未发现问题' if not hits else f'发现 {len(hits)} 处疑似泄露'}"
           f"（文件 {len(paths)} 个{'，含 Git 历史' if args.history else ''}{'，含镜像 ' + args.image if args.image else ''}）")
-    sys.exit(1 if hits else 0)
+    return 1 if hits else 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
