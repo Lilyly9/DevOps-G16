@@ -1,0 +1,18 @@
+{
+  "schema_version": "e12-project-1",
+  "targets": {
+    "main.o": "main.c",
+    "helper.o": "helper.c"
+  },
+  "clean_target": "clean",
+  "build_target": "imgpipe",
+  "test_target": "test",
+  "program": ["./imgpipe"],
+  "expected_output": "value=1 edges=3242",
+  "header_change": {
+    "file": "extra.h",
+    "before": "#define EDGE_DIVISOR 1",
+    "after": "#define EDGE_DIVISOR 2",
+    "expected_output": "value=1 edges=332"
+  }
+}

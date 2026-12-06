@@ -3,6 +3,7 @@
 
 #include <stdlib.h>
 
+#include "extra.h"
 #include "filter.h"
 #include "sample_image.h"
 
@@ -31,7 +32,7 @@ int helper(void) {
                      + luma(c - w * 3 + 3) + 2 * luma(c + 3) + luma(c + w * 3 + 3);
             int mag = (gx < 0 ? -gx : gx) + (gy < 0 ? -gy : gy);
 
-            if (mag >= EDGE_THRESHOLD) {
+            if (mag / EDGE_DIVISOR >= EDGE_THRESHOLD) {
                 edges++;
             }
         }
