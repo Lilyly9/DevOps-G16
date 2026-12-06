@@ -1,5 +1,6 @@
 #include <stddef.h>
 
+#include "query.h"
 #include "sqlite3.h"
 
 static const char *SCHEMA =
@@ -19,7 +20,7 @@ int helper(void) {
         sqlite3_close(db);
         return -1;
     }
-    if (sqlite3_prepare_v2(db, "SELECT x FROM t", -1, &stmt, NULL) != SQLITE_OK) {
+    if (sqlite3_prepare_v2(db, QUERY_SQL, -1, &stmt, NULL) != SQLITE_OK) {
         sqlite3_close(db);
         return -1;
     }
