@@ -25,7 +25,7 @@ def save(path, data):
 
 
 def run(argv, cwd):
-    result = subprocess.run(argv, cwd=cwd, text=True, capture_output=True, timeout=120)
+    result = subprocess.run(argv, cwd=cwd, text=True, capture_output=True, timeout=600)
     if result.returncode:
         raise ValueError('COMMAND_FAILED ' + repr(argv) + '\n' + result.stdout + result.stderr)
     return result.stdout

@@ -54,7 +54,7 @@ def load_artifact(path, expected_sha256):
 
 def command(argv, cwd, log):
     log.parent.mkdir(parents=True, exist_ok=True)
-    p = subprocess.run(argv, cwd=cwd, capture_output=True, text=True, timeout=120)
+    p = subprocess.run(argv, cwd=cwd, capture_output=True, text=True, timeout=600)
     log.write_text(p.stdout+p.stderr, encoding='utf-8')
     if p.returncode:
         raise Failure('COMMAND_FAILED', f'{argv[0]} failed; see {log.name}')
