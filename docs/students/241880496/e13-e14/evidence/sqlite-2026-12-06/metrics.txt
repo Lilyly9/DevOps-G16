@@ -1,0 +1,68 @@
+sqlite harness project: build time, artifact size and pipeline self-test (2026-12-06)
+
+Repository : Lilyly9/DevOps-G16, branch student/241880496/e13-e14
+Project    : projects/sqlite
+base       : 17d666128f830267a6777dbb6c20314cbe2166d4
+target     : c4840012bee253e52823d7fae47e4d223f20b977
+Upstream   : SQLite 3.46.1 amalgamation (sqlite-amalgamation-3460100.zip),
+             https://www.sqlite.org/download.html, public domain
+             sqlite3.c 9,089,564 B / 257,679 lines (unmodified)
+Environment: Windows 11 host; Docker Desktop 29.5.2; container
+             python:3.13-slim (Debian trixie) with gcc 14.2.0, GNU make, strace.
+
+Source size (vendored + harness)
+  sqlite3.c      257,679 lines   9,089,564 B
+  sqlite3.h       13,425 lines     644,069 B
+  sqlite3ext.h       719 lines      38,149 B
+  shell.c         31,099 lines     958,266 B
+  main.c              10 lines         144 B
+  helper.c            33 lines         753 B
+  config.h             6 lines          89 B
+  query.h              6 lines         119 B
+  total          302,977 lines  10,731,153 B
+
+Build (harness flags: CFLAGS = -O3 -g3)
+  make clean && make app            26.3 s
+  make all (app + shell + static shell + .a + .so)   55.7 s
+  full_check straced build (clean + strace make app)  31.3 s, trace 94 files / 1.2 MB
+
+Build outputs with -O3 -g3 (bytes)
+  app                 7,036,600
+  sqlite3             8,176,936
+  sqlite3-static      9,235,272
+  libsqlite3.a       12,717,350
+  libsqlite3.so       6,892,912
+  sqlite3.o          12,710,464
+  shell.o             2,424,464
+  main.o                 60,024
+  helper.o               65,664
+  total              59,319,686  (59.3 MB, meets the 50 MB target)
+
+Candidate image (docker build --no-cache; release build uses CFLAGS='-O3 -g3 -flto')
+  build wall clock   142.8 s  (meets the 120-600 s target)
+  image content size 186,594,934 B (178 MiB); base python:3.13-slim 43,087,944 B
+
+Harness results
+  EChecker scan (labs/e8e10/lab.py, targets main.o/helper.o/sqlite3.o)
+    findings: MISSING(helper.o, query.h) only
+    patch(): direct edit, appends query.h to the helper.o rule
+  BuildChecker full_check (traced, timeout now 600)
+    status SUCCEEDED, elapsed_ms 31,266, 1 finding: MISSING(helper.o, query.h)
+    observed_targets [app, helper.o, main.o, sqlite3.o]
+  lab.validate (patch + header change, inside Debian container)
+    accepted true, 28.5 s, checks patch_applies/build/project_make_test/test/header_change/no_missing all true
+    outputs: expected value=1 rows=4 actual value=1 rows=4;
+             expected_after_header_change value=1 rows=2 actual value=1 rows=2
+
+Harness capability changes required for a project of this size (commit 20dc8dd)
+  labs/e8e10/lab.py            per-command timeout 30 -> 600 s; allow -O3 -g3 and -O3 -g3 -flto;
+                               read project sources as UTF-8
+  labs/e11e12/ecache.py        per-command timeout 120 -> 600 s
+  labs/e11e12/pipeline.py      per-command timeout 120 -> 600 s
+  buildchecker/fullcheck.py    default build timeout 120 -> 600 s
+  LTO is kept out of the project Makefile on purpose: with -flto the link step reopens
+  sqlite3.c and BuildChecker reports a spurious MISSING(app, sqlite3.c), which would make
+  the pipeline raise RECHECK_FAILED. The release image still builds with LTO.
+
+Not executed here: full run_e11e12.py E12 run (needs the Linux API host and /course mount),
+remote CI, and the C1 exchange with the B group.

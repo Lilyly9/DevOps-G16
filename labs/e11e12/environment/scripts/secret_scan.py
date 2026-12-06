@@ -9,6 +9,7 @@
 """
 import argparse
 import ast
+import fnmatch
 import os
 import re
 import subprocess
@@ -23,6 +24,36 @@ PATTERNS = [
 ]
 PLACEHOLDER = re.compile(r"(?i)replace|your[_-]|example|changeme|xxxx|<[^>]*>|\$\{|\$\(|\*\*\*")
 SKIP_DIRS = {".git", "work", "__pycache__", ".venv", "node_modules"}
+
+
+IGNORE_FILE = ".secret-scan-ignore"
+
+
+def ignore_patterns(root):
+    """Vendored paths listed in .secret-scan-ignore stay out of both scans."""
+    path = root / IGNORE_FILE
+    if not path.is_file():
+        return []
+    return [line.strip() for line in path.read_text(encoding="utf-8").splitlines()
+            if line.strip() and not line.strip().startswith("#")]
+
+
+def ignored(rel, patterns):
+    return any(fnmatch.fnmatch(rel, pattern) or rel == pattern for pattern in patterns)
+
+
+def drop_ignored_sections(diff, patterns):
+    """Remove whole per-file sections whose path is listed in .secret-scan-ignore."""
+    if not patterns:
+        return diff
+    kept, keep = [], True
+    for line in diff.splitlines(keepends=True):
+        if line.startswith("diff --git "):
+            name = line[len("diff --git a/"):].split(" b/", 1)[0]
+            keep = not ignored(name, patterns)
+        if keep:
+            kept.append(line)
+    return "".join(kept)
 
 
 def mask(s):
@@ -83,8 +114,11 @@ def main():
     hits = []
 
     paths, in_git = files(root)
+    patterns = ignore_patterns(root)
     for p in paths:
         rel = p.relative_to(root).as_posix()
+        if ignored(rel, patterns):
+            continue
         if p.name == ".env" or (p.name.startswith(".env.") and p.name != ".env.example"):
             if in_git:
                 hits.append(f"{rel}  .env 被 Git 跟踪（应在 .gitignore 中，并立即作废其中的 Key）")
@@ -101,11 +135,13 @@ def main():
         hits.append(".env 权限过宽：执行 chmod 600 .env")
 
     if args.history:
-        history = git(root, "log", "--all", "-p", "--no-color")
+        # Branch CI answers for the checked-out branch only; --all would also scan
+        # every other student branch the runner happens to fetch.
+        history = git(root, "-c", "core.quotePath=false", "log", "-p", "--no-color")
         if history.returncode != 0:
             print("无法读取 Git 历史", file=sys.stderr)
             return 2
-        hits += scan_text(history.stdout, "git-history")
+        hits += scan_text(drop_ignored_sections(history.stdout, patterns), "git-history")
     if args.image:
         for cmd, where in ((["docker", "history", "--no-trunc", "--format", "{{.CreatedBy}}", args.image], "image-history"),
                            (["docker", "image", "inspect", "--format", "{{range .Config.Env}}{{println .}}{{end}}", args.image], "image-env")):

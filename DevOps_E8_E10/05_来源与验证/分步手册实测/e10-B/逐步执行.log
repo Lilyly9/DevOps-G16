@@ -1,0 +1,172 @@
+仓库=/Users/iwei/.cache/devops-manualverify.za4qsvys
+学号=2026000101
+镜像=course-e8e10:2026000101
+本次证据目录=work/e10-B-manual.zSwUIL
+CREATED work/e10-B-manual.zSwUIL/project
+STEP_EXIT_CODE=0
+/Users/iwei/.cache/devops-manualverify.za4qsvys
+932afe5177e8b58f04bbe5f0d00c9e41bf7bfca9
+CFLAGS = -O0
+app: main.o helper.o
+	gcc main.o helper.o -o app
+main.o: main.c unused.h
+	gcc $(CFLAGS) -c main.c -o main.o
+helper.o: helper.c
+	gcc $(CFLAGS) -c helper.c -o helper.o
+.PHONY: clean
+clean:
+	rm -f main.o helper.o app
+#include <stdio.h>
+#include "config.h"
+int helper(void);
+int main(void){printf("%d\n",VALUE+helper());return 0;}
+#define VALUE 1
+int helper(void){return 0;}
+db35e1c C0 baseline
+REPORT_COMMIT db35e1cbef143e643ad36df8f506d28082f9834f
+[{'type': 'MISSING', 'target': 'main.o', 'dependency': 'config.h'}, {'type': 'REDUNDANT', 'target': 'main.o', 'dependency': 'unused.h'}]
+STEP_EXIT_CODE=0
+--- a/Makefile
++++ b/Makefile
+@@ -1,7 +1,7 @@
+ CFLAGS = -O0
+ app: main.o helper.o
+ 	gcc main.o helper.o -o app
+-main.o: main.c unused.h
++main.o: main.c unused.h config.h
+ 	gcc $(CFLAGS) -c main.c -o main.o
+ helper.o: helper.c
+ 	gcc $(CFLAGS) -c helper.c -o helper.o
+
+[{'target': 'main.o', 'dependency': 'config.h', 'style': 'direct'}]
+PATCH_GENERATED_SOURCE_UNCHANGED
+STEP_EXIT_CODE=0
+EXPECTED_TEST_REJECTION {'accepted': False, 'checks': {'patch_applies': True, 'build': True, 'test': False, 'header_change': True, 'no_missing': True}, 'error': None, 'source_unchanged': True, 'rollback': True}
+STEP_EXIT_CODE=0
+{
+  "accepted": false,
+  "checks": {
+    "patch_applies": true,
+    "build": true,
+    "test": false,
+    "header_change": true,
+    "no_missing": true
+  },
+  "error": null,
+  "source_unchanged": true,
+  "rollback": true
+}
+rm -f main.o helper.o app
+gcc -O0 -c main.c -o main.o
+gcc -O0 -c helper.c -o helper.o
+gcc main.o helper.o -o app
+gcc -O0 -c main.c -o main.o
+gcc main.o helper.o -o app
+SOURCE_CMP_EXIT=0
+ACCEPTED_ALL_CHECKS_PASS {'accepted': True, 'checks': {'patch_applies': True, 'build': True, 'test': True, 'header_change': True, 'no_missing': True}, 'error': None, 'source_unchanged': False, 'rollback': False}
+STEP_EXIT_CODE=0
+rm -f main.o helper.o app
+gcc -O0 -c main.c -o main.o
+gcc -O0 -c helper.c -o helper.o
+gcc main.o helper.o -o app
+gcc -O0 -c main.c -o main.o
+gcc main.o helper.o -o app
+{
+  "schema_version": "e8e10-1",
+  "profile": "GCC_LOCAL_HEADERS_EXPLICIT_MAKE",
+  "commit": "ae31c753e0af0a2bd64c8a1b6bea5c4fa99ba6d1",
+  "key": {
+    "directives": {
+      "config.h": [
+        "#define VALUE 2"
+      ],
+      "extra.h": [
+        "#define EXTRA 0"
+      ],
+      "helper.c": [],
+      "main.c": [
+        "#include <stdio.h>",
+        "#include \"config.h\""
+      ],
+      "unused.h": []
+    },
+    "recipes": [
+      "\tgcc main.o helper.o -o app",
+      "\tgcc $(CFLAGS) -c main.c -o main.o",
+      "\tgcc $(CFLAGS) -c helper.c -o helper.o",
+      "\trm -f main.o helper.o app"
+    ],
+    "flags": "-O0",
+    "compiler": "gcc (Debian 14.2.0-19) 14.2.0"
+  },
+  "actual": {
+    "main.o": [
+      "config.h",
+      "main.c"
+    ],
+    "helper.o": [
+      "helper.c"
+    ]
+  },
+  "declared": {
+    "main.o": [
+      "config.h",
+      "main.c",
+      "unused.h"
+    ],
+    "helper.o": [
+      "helper.c"
+    ]
+  },
+  "findings": [
+    {
+      "type": "REDUNDANT",
+      "target": "main.o",
+      "dependency": "unused.h"
+    }
+  ],
+  "added": [
+    [
+      "REDUNDANT",
+      "main.o",
+      "unused.h"
+    ]
+  ],
+  "resolved": [],
+  "refreshed": [
+    "main.o",
+    "helper.o"
+  ],
+  "reused": [],
+  "elapsed_s": 0.01683603902347386
+}
+diff --git a/Makefile b/Makefile
+index 5ac5eee..4d15356 100644
+--- a/Makefile
++++ b/Makefile
+@@ -1,7 +1,7 @@
+ CFLAGS = -O0
+ app: main.o helper.o
+ 	gcc main.o helper.o -o app
+-main.o: main.c unused.h
++main.o: main.c unused.h config.h
+ 	gcc $(CFLAGS) -c main.c -o main.o
+ helper.o: helper.c
+ 	gcc $(CFLAGS) -c helper.c -o helper.o
+#define VALUE 1
+#define VALUE 2
+EXPECTED_BAD_PATCH_REJECTION {'accepted': False, 'checks': {}, 'error': 'COMMAND_FAILED [\'git\', \'apply\', \'--check\', \'/course/work/e10-B-manual.zSwUIL/broken.patch\']\nerror: No valid patches in input (allow with "--allow-empty")\n', 'source_unchanged': True, 'rollback': True}
+STEP_EXIT_CODE=0
+B_GATE_PASS [{'case': 'test-rejection', 'passed': True}, {'case': 'accepted', 'passed': True}, {'case': 'patch-rejection', 'passed': True}]
+STEP_EXIT_CODE=0
+case,passed
+test-rejection,True
+accepted,True
+patch-rejection,True
+{
+  "track": "B",
+  "passed": true,
+  "rows": 3
+}
+ M Makefile
+AFTER_REJECTION_CMP_EXIT=0

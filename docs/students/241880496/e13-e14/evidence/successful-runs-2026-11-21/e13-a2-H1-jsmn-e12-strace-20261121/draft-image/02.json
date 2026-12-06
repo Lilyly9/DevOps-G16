@@ -1,0 +1,40 @@
+{
+  "image_id": "sha256:b34e18e15363ef86412b81a3d8800c7bc922714cfd1146be857ef0e1ecec10da",
+  "command": [
+    "docker",
+    "run",
+    "--rm",
+    "--network",
+    "none",
+    "--cap-add",
+    "SYS_PTRACE",
+    "--user",
+    "0:0",
+    "-e",
+    "HOME=/tmp",
+    "-e",
+    "PYTHONDONTWRITEBYTECODE=1",
+    "-e",
+    "GIT_CONFIG_COUNT=1",
+    "-e",
+    "GIT_CONFIG_KEY_0=safe.directory",
+    "-e",
+    "GIT_CONFIG_VALUE_0=*",
+    "-e",
+    "PYTHONPATH=/root/devops-students/241880496/DevOps-G16/labs/e11e12/environment/services/buildchecker",
+    "-v",
+    "/root/devops-students/241880496/DevOps-G16:/root/devops-students/241880496/DevOps-G16",
+    "-w",
+    "/root/devops-students/241880496/DevOps-G16/work/e13-a2-H1-jsmn-e12-strace-20261121/target-project",
+    "sha256:b34e18e15363ef86412b81a3d8800c7bc922714cfd1146be857ef0e1ecec10da",
+    "make",
+    "--version"
+  ],
+  "argv": [
+    "make",
+    "--version"
+  ],
+  "cwd": "/course/work/e13-a2-H1-jsmn-e12-strace-20261121/target-project",
+  "exit_code": 0,
+  "stdout": "GNU Make 4.4.1\nBuilt for x86_64-pc-linux-gnu\nCopyright (C) 1988-2023 Free Software Foundation, Inc.\nLicense GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>\nThis is free software: you are free to change and redistribute it.\nThere is NO WARRANTY, to the extent permitted by law.\n"
+}

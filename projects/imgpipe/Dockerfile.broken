@@ -1,0 +1,6 @@
+FROM m.daocloud.io/docker.io/library/python:3.13-slim
+WORKDIR /work
+COPY Makefile config.h extra.h filter.h helper.c main.c sample_image.h stb_image.h unused.h ./
+COPY tests/smoke.sh tests/smoke.sh
+RUN make imgpipe
+CMD ["./imgpipe"]

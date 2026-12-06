@@ -1,0 +1,64 @@
+仓库=/Users/iwei/.cache/devops-manualverify.za4qsvys
+学号=2026000101
+镜像=course-e8e10:2026000101
+本次证据目录=work/e9-A-manual.q32GDx
+CREATED work/e9-A-manual.q32GDx/project
+STEP_EXIT_CODE=0
+/Users/iwei/.cache/devops-manualverify.za4qsvys
+932afe5177e8b58f04bbe5f0d00c9e41bf7bfca9
+CFLAGS = -O0
+app: main.o helper.o
+	gcc main.o helper.o -o app
+main.o: main.c unused.h
+	gcc $(CFLAGS) -c main.c -o main.o
+helper.o: helper.c
+	gcc $(CFLAGS) -c helper.c -o helper.o
+.PHONY: clean
+clean:
+	rm -f main.o helper.o app
+#include <stdio.h>
+#include "config.h"
+int helper(void);
+int main(void){printf("%d\n",VALUE+helper());return 0;}
+#define VALUE 1
+int helper(void){return 0;}
+7b348c4 C0 baseline
+C0_BUILD_AND_BASELINE_PASS
+STEP_EXIT_CODE=0
+C1 0fb14cef9460c1d47a8d31bf7b3d5a826d72f7eb
+gcc -O0 -c main.c -o main.o
+gcc main.o helper.o -o app
+
+STEP_EXIT_CODE=0
+C1_REUSE_PASS ['main.o', 'helper.o']
+STEP_EXIT_CODE=0
+C2 7e4e815c885557076852a3d4f34041803eabcff2
+gcc -O0 -c main.c -o main.o
+gcc main.o helper.o -o app
+
+STEP_EXIT_CODE=0
+C2_REFRESH_PASS [['MISSING', 'main.o', 'extra.h']]
+STEP_EXIT_CODE=0
+C3 e025fb899c5626ffbe4fd3cddc3daf591ffdff60
+CFLAGS = -O0
+app: main.o helper.o
+	gcc main.o helper.o -o app
+main.o: main.c unused.h config.h extra.h
+	gcc $(CFLAGS) -c main.c -o main.o
+helper.o: helper.c
+	gcc $(CFLAGS) -c helper.c -o helper.o
+.PHONY: clean
+clean:
+	rm -f main.o helper.o app
+
+STEP_EXIT_CODE=0
+C3_RESOLVED_PASS [['MISSING', 'main.o', 'config.h'], ['MISSING', 'main.o', 'extra.h']]
+STEP_EXIT_CODE=0
+7b348c4 C0 baseline
+0fb14ce C1 body change
+7e4e815 C2 include change
+e025fb8 C3 repair declarations
+baseline 7b348c41a83b5398e1f7907b61768c309b00d69b [] ['main.o', 'helper.o'] [['MISSING', 'main.o', 'config.h'], ['REDUNDANT', 'main.o', 'unused.h']] []
+C1 0fb14cef9460c1d47a8d31bf7b3d5a826d72f7eb ['main.o', 'helper.o'] [] [] []
+C2 7e4e815c885557076852a3d4f34041803eabcff2 [] ['main.o', 'helper.o'] [['MISSING', 'main.o', 'extra.h']] []
+C3 e025fb899c5626ffbe4fd3cddc3daf591ffdff60 ['main.o', 'helper.o'] [] [] [['MISSING', 'main.o', 'config.h'], ['MISSING', 'main.o', 'extra.h']]

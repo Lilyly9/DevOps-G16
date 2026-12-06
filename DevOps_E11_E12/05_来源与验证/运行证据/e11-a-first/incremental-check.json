@@ -1,0 +1,100 @@
+{
+  "schema_version": "e11e12-1",
+  "job_id": "job-fb961135783c45e6b82e5ad40a866e55",
+  "trace_id": "trace-d7d9016634cf430abd5121a9181605bd",
+  "kind": "incremental-check",
+  "commit": "dbc6e56aad6b8615edac94c9f2f7fd6a84aa2890",
+  "status": "SUCCEEDED",
+  "data": {
+    "schema_version": "e8e10-1",
+    "profile": "GCC_LOCAL_HEADERS_EXPLICIT_MAKE",
+    "commit": "dbc6e56aad6b8615edac94c9f2f7fd6a84aa2890",
+    "key": {
+      "directives": {
+        "config.h": [
+          "#define VALUE 1"
+        ],
+        "extra.h": [
+          "#define EXTRA 0"
+        ],
+        "helper.c": [],
+        "main.c": [
+          "#include \"extra.h\"",
+          "#include <stdio.h>",
+          "#include \"config.h\""
+        ],
+        "unused.h": []
+      },
+      "recipes": [
+        "\tgcc main.o helper.o -o app",
+        "\tgcc $(CFLAGS) -c main.c -o main.o",
+        "\tgcc $(CFLAGS) -c helper.c -o helper.o",
+        "\trm -f main.o helper.o app"
+      ],
+      "flags": "-O0",
+      "compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0"
+    },
+    "actual": {
+      "main.o": [
+        "config.h",
+        "extra.h",
+        "main.c"
+      ],
+      "helper.o": [
+        "helper.c"
+      ]
+    },
+    "declared": {
+      "main.o": [
+        "main.c",
+        "unused.h"
+      ],
+      "helper.o": [
+        "helper.c"
+      ]
+    },
+    "findings": [
+      {
+        "type": "MISSING",
+        "target": "main.o",
+        "dependency": "config.h"
+      },
+      {
+        "type": "MISSING",
+        "target": "main.o",
+        "dependency": "extra.h"
+      },
+      {
+        "type": "REDUNDANT",
+        "target": "main.o",
+        "dependency": "unused.h"
+      }
+    ],
+    "added": [
+      [
+        "MISSING",
+        "main.o",
+        "extra.h"
+      ]
+    ],
+    "resolved": [],
+    "refreshed": [
+      "main.o",
+      "helper.o"
+    ],
+    "reused": [],
+    "elapsed_s": 0.23747868200000255
+  },
+  "artifacts": [
+    {
+      "uri": "artifact://job-fb961135783c45e6b82e5ad40a866e55/incremental-report.json",
+      "sha256": "1261ada67de1849f89bd5464120d42f3063233f824102145fa6c9a18c2a50cb5",
+      "bytes": 1485
+    },
+    {
+      "uri": "artifact://job-fb961135783c45e6b82e5ad40a866e55/target-full/findings.json",
+      "sha256": "bfbce8f0ff9baef46dcd889407227357ad7959fdc9be4c6076d4f98748605009",
+      "bytes": 3135
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 345B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.13-slim@sha256:70729b46c69b4f1e97c4822c1af3df53a1476cf5ddc6c087c0c10bc3a5678c2f
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B 0.0s done
+#3 DONE 0.0s
+
+#4 [1/5] FROM docker.io/library/python:3.13-slim@sha256:70729b46c69b4f1e97c4822c1af3df53a1476cf5ddc6c087c0c10bc3a5678c2f
+#4 resolve docker.io/library/python:3.13-slim@sha256:70729b46c69b4f1e97c4822c1af3df53a1476cf5ddc6c087c0c10bc3a5678c2f 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 163B 0.1s done
+#5 DONE 0.1s
+
+#6 [2/5] WORKDIR /work
+#6 CACHED
+
+#7 [3/5] COPY main.c helper.c config.h extra.h unused.h Makefile ./
+#7 CACHED
+
+#8 [4/5] RUN apt-get update && apt-get install -y --no-install-recommends build-essential && rm -rf /var/lib/apt/lists/*
+#8 CACHED
+
+#9 [5/5] RUN make app
+#9 CACHED
+
+#10 exporting to image
+#10 exporting layers done
+#10 exporting manifest sha256:d7eb88ebe93af855c2dd3268c2ba7a6ce595f71ab28b21b76d374fda62032e8d done
+#10 exporting config sha256:0f7041c4c666a995f06bcffcda595d5337674b740c5c894d195e837c9b0ecf2d done
+#10 exporting attestation manifest sha256:2355ab0a2449af26044e790052bd441054e88d315db13d387e8285a18645d0d5 0.1s done
+#10 exporting manifest list sha256:4ffa80f4783aaba59e67ce6629f16d8fc9e85e44759b62cb43bc2c76f069289e
+#10 exporting manifest list sha256:4ffa80f4783aaba59e67ce6629f16d8fc9e85e44759b62cb43bc2c76f069289e 0.0s done
+#10 naming to docker.io/library/e6-draft-replay:c712714c64ab45a4991d7f69b02edd20-2 done
+#10 unpacking to docker.io/library/e6-draft-replay:c712714c64ab45a4991d7f69b02edd20-2 0.0s done
+#10 DONE 0.2s

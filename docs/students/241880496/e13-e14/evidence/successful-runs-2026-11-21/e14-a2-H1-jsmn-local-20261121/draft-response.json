@@ -1,0 +1,81 @@
+{
+  "status": "SUCCEEDED",
+  "result": {
+    "status": "SUCCEEDED",
+    "detector": "DRAFT_TEACHING_REPLAY",
+    "trace_id": "e6-b-fce8c48583ad4a3c8b484bda9ecf01f6",
+    "candidate_source": "Manual model response replay; no model/API call in this command",
+    "candidate_sha256": "0de7541af05dd5c13839abaa06e46e9be69dfcaaadf22f5fa0819eaa0b30e1c0",
+    "attempts": [
+      {
+        "iteration": 1,
+        "tag": "e6-draft-replay:fce8c48583ad4a3c8b484bda9ecf01f6-1",
+        "command": [
+          "docker",
+          "build",
+          "--progress=plain",
+          "-f",
+          "/course/work/e14-a2-H1-jsmn-local-20261121/draft-build/iter-01/Dockerfile",
+          "-t",
+          "e6-draft-replay:fce8c48583ad4a3c8b484bda9ecf01f6-1",
+          "/course/work/e14-a2-H1-jsmn-local-20261121/draft-build/project"
+        ],
+        "build_exit_code": 1,
+        "failure_class": "MISSING_MAKE"
+      },
+      {
+        "iteration": 2,
+        "tag": "e6-draft-replay:fce8c48583ad4a3c8b484bda9ecf01f6-2",
+        "command": [
+          "docker",
+          "build",
+          "--progress=plain",
+          "-f",
+          "/course/work/e14-a2-H1-jsmn-local-20261121/draft-build/iter-02/Dockerfile",
+          "-t",
+          "e6-draft-replay:fce8c48583ad4a3c8b484bda9ecf01f6-2",
+          "/course/work/e14-a2-H1-jsmn-local-20261121/draft-build/project"
+        ],
+        "build_exit_code": 0,
+        "image_id": "sha256:6c95078b458bb9403abfe7947cb7006380c8ebd516d44688240586f56c6be13f"
+      }
+    ],
+    "input_sha256": {
+      ".gitignore": "d7bfd39146ded6c9700eb81300e82345464db46cda1e775b8a114a811311bafe",
+      "Dockerfile.broken": "671d99aa36739f90e971acb45f36f86a0e1f42c02bd1def74fbbd1a764b22154",
+      "LICENSE.upstream": "4675b94a50d2afe811c52785463c854f1156056632cce17cc7133939eac8ed55",
+      "Makefile": "a1454316799ab120853f00410eb2f2bfeb60cc62456783225ca13cf97ecaae93",
+      "UPSTREAM.md": "8a6f420be5af0e8e26322a722f1dbb73f03d7c12e2e9e4b5bc981ee4ee58da4e",
+      "config.h": "ac32a92f4af359517c993d6e8583ea2d9b053c2ad171b4c602bc242894bd9696",
+      "extra.h": "9b7f2ff66b880085fd47117f4d643f71795b991e6d5e8f73acf0b59d21cfb7d4",
+      "helper.c": "3e7670c1c9e330db5634c198fe9029796b8023da92943849f55c0b4778ab9ec5",
+      "jsmn.h": "c04533e9181e1e33baceb0f55ac449b05145bb936e8c68cc77dfe0d8277514fb",
+      "main.c": "4f8535dc013d26d7d3f90c2b340c9adcf7c179e3afcaf4b64d51a90d96f780c8",
+      "unused.h": "e2780d03dc96f11919fe5856b9e3026bd1e1e76ec1a9612f789c4dd204b09b06"
+    },
+    "verification": {
+      "command": [
+        "docker",
+        "run",
+        "--rm",
+        "--network",
+        "none",
+        "--cpus",
+        "1",
+        "--memory",
+        "128m",
+        "--pids-limit",
+        "64",
+        "--cidfile",
+        "/course/work/e14-a2-H1-jsmn-local-20261121/draft-build/verify-container-id.txt",
+        "sha256:6c95078b458bb9403abfe7947cb7006380c8ebd516d44688240586f56c6be13f"
+      ],
+      "exit_code": 0,
+      "expected_output": "1",
+      "actual_output": "1\n",
+      "output_matches": true
+    },
+    "elapsed_ms": 24084
+  },
+  "artifact": "/course/work/e14-a2-H1-jsmn-local-20261121/draft-build/result.json"
+}

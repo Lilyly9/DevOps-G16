@@ -340,7 +340,7 @@ def execute(argv, cwd, stdout_path, stderr_path, timeout):
             raise TimeoutError(f"Command exceeded {timeout}s; process group was killed")
 
 
-def full_check(fixture, output, clean_command="make clean", build_command="make app", timeout=120, *, executor=execute):
+def full_check(fixture, output, clean_command="make clean", build_command="make app", timeout=600, *, executor=execute):
     if os.name != "posix":
         raise ValueError("Full collection requires Linux; offline analyze is portable")
     fixture, output = Path(fixture).resolve(), Path(output).resolve()

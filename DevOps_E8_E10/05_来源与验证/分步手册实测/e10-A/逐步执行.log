@@ -1,0 +1,173 @@
+仓库=/Users/iwei/.cache/devops-manualverify.5p8h8vsf
+学号=2026000101
+镜像=course-e8e10:2026000101
+本次证据目录=work/e10-A-manual.Y1G3G2
+MATRIX_BASELINE_READY work/e10-A-manual.Y1G3G2/matrix
+CFLAGS = -O0
+app: main.o helper.o
+	gcc main.o helper.o -o app
+main.o: main.c unused.h
+	gcc $(CFLAGS) -c main.c -o main.o
+helper.o: helper.c
+	gcc $(CFLAGS) -c helper.c -o helper.o
+.PHONY: clean
+clean:
+	rm -f main.o helper.o app
+
+STEP_EXIT_CODE=0
+NO_SOURCE_CHANGE
+{'case': 'unchanged', 'repeat': 1, 'equal': True, 'incremental_s': 0.00529816496418789, 'full_s': 0.01645477704005316, 'reused': 2, 'refreshed': 0}
+{'case': 'unchanged', 'repeat': 2, 'equal': True, 'incremental_s': 0.0035539050004445016, 'full_s': 0.015691739041358232, 'reused': 2, 'refreshed': 0}
+{'case': 'unchanged', 'repeat': 3, 'equal': True, 'incremental_s': 0.003864687983877957, 'full_s': 0.016314267995767295, 'reused': 2, 'refreshed': 0}
+{'case': 'unchanged', 'repeat': 4, 'equal': True, 'incremental_s': 0.006413040973711759, 'full_s': 0.01932147896150127, 'reused': 2, 'refreshed': 0}
+{'case': 'unchanged', 'repeat': 5, 'equal': True, 'incremental_s': 0.004134754010010511, 'full_s': 0.013127040991093963, 'reused': 2, 'refreshed': 0}
+UNCHANGED_FIVE_REPEATS_PASS
+STEP_EXIT_CODE=0
+COMMIT 8176b4b2f6cc6023a497ffd1daef54f842c54659
+{'case': 'body', 'repeat': 1, 'equal': True, 'incremental_s': 0.005406861018855125, 'full_s': 0.02382316195871681, 'reused': 2, 'refreshed': 0}
+{'case': 'body', 'repeat': 2, 'equal': True, 'incremental_s': 0.004443782032467425, 'full_s': 0.0136176300002262, 'reused': 2, 'refreshed': 0}
+{'case': 'body', 'repeat': 3, 'equal': True, 'incremental_s': 0.005090139980893582, 'full_s': 0.014256672991905361, 'reused': 2, 'refreshed': 0}
+{'case': 'body', 'repeat': 4, 'equal': True, 'incremental_s': 0.003895500034559518, 'full_s': 0.014463821018580347, 'reused': 2, 'refreshed': 0}
+{'case': 'body', 'repeat': 5, 'equal': True, 'incremental_s': 0.005742852983530611, 'full_s': 0.015836177044548094, 'reused': 2, 'refreshed': 0}
+BODY_FIVE_REPEATS_PASS
+STEP_EXIT_CODE=0
+COMMIT 1830f6d1399fdc95831ae0ec5b4e71beec54df9f
+{'case': 'include', 'repeat': 1, 'equal': True, 'incremental_s': 0.01928719802526757, 'full_s': 0.013479422021191567, 'reused': 0, 'refreshed': 2}
+{'case': 'include', 'repeat': 2, 'equal': True, 'incremental_s': 0.01341525005409494, 'full_s': 0.017584623012226075, 'reused': 0, 'refreshed': 2}
+{'case': 'include', 'repeat': 3, 'equal': True, 'incremental_s': 0.013717502995859832, 'full_s': 0.013447407982312143, 'reused': 0, 'refreshed': 2}
+{'case': 'include', 'repeat': 4, 'equal': True, 'incremental_s': 0.013243008987046778, 'full_s': 0.013279825972858816, 'reused': 0, 'refreshed': 2}
+{'case': 'include', 'repeat': 5, 'equal': True, 'incremental_s': 0.013205605966504663, 'full_s': 0.012892925995402038, 'reused': 0, 'refreshed': 2}
+INCLUDE_FIVE_REPEATS_PASS
+STEP_EXIT_CODE=0
+COMMIT 15780af0190e623584eb04ff2958852490f63baf
+{'case': 'declaration', 'repeat': 1, 'equal': True, 'incremental_s': 0.003745012974832207, 'full_s': 0.017912645998876542, 'reused': 2, 'refreshed': 0}
+{'case': 'declaration', 'repeat': 2, 'equal': True, 'incremental_s': 0.0032955509959720075, 'full_s': 0.013029666035436094, 'reused': 2, 'refreshed': 0}
+{'case': 'declaration', 'repeat': 3, 'equal': True, 'incremental_s': 0.003454064019024372, 'full_s': 0.012963218032382429, 'reused': 2, 'refreshed': 0}
+{'case': 'declaration', 'repeat': 4, 'equal': True, 'incremental_s': 0.003409138007555157, 'full_s': 0.012774700007867068, 'reused': 2, 'refreshed': 0}
+{'case': 'declaration', 'repeat': 5, 'equal': True, 'incremental_s': 0.0036068930057808757, 'full_s': 0.013337875017896295, 'reused': 2, 'refreshed': 0}
+DECLARATION_FIVE_REPEATS_PASS
+STEP_EXIT_CODE=0
+COMMIT c16f510c3ea99c97706ff9b2a8869174c8ab374f
+{'case': 'flags', 'repeat': 1, 'equal': True, 'incremental_s': 0.016019975009839982, 'full_s': 0.013638434989843518, 'reused': 0, 'refreshed': 2}
+{'case': 'flags', 'repeat': 2, 'equal': True, 'incremental_s': 0.012663325993344188, 'full_s': 0.014014553977176547, 'reused': 0, 'refreshed': 2}
+{'case': 'flags', 'repeat': 3, 'equal': True, 'incremental_s': 0.012789744010660797, 'full_s': 0.01312486600363627, 'reused': 0, 'refreshed': 2}
+{'case': 'flags', 'repeat': 4, 'equal': True, 'incremental_s': 0.012825893005356193, 'full_s': 0.013312340015545487, 'reused': 0, 'refreshed': 2}
+{'case': 'flags', 'repeat': 5, 'equal': True, 'incremental_s': 0.013074966962449253, 'full_s': 0.014063866983633488, 'reused': 0, 'refreshed': 2}
+FLAGS_FIVE_REPEATS_PASS
+STEP_EXIT_CODE=0
+COMMIT 6346c0e58fa26858dbede5a9d84b0e21fe24d676
+{'case': 'header', 'repeat': 1, 'equal': True, 'incremental_s': 0.016134379024151713, 'full_s': 0.013172441977076232, 'reused': 0, 'refreshed': 2}
+{'case': 'header', 'repeat': 2, 'equal': True, 'incremental_s': 0.013160410977434367, 'full_s': 0.01290134503506124, 'reused': 0, 'refreshed': 2}
+{'case': 'header', 'repeat': 3, 'equal': True, 'incremental_s': 0.015173755993600935, 'full_s': 0.012359760992694646, 'reused': 0, 'refreshed': 2}
+{'case': 'header', 'repeat': 4, 'equal': True, 'incremental_s': 0.011886314954608679, 'full_s': 0.01285938499495387, 'reused': 0, 'refreshed': 2}
+{'case': 'header', 'repeat': 5, 'equal': True, 'incremental_s': 0.0122288609854877, 'full_s': 0.01322506699943915, 'reused': 0, 'refreshed': 2}
+HEADER_FIVE_REPEATS_PASS
+STEP_EXIT_CODE=0
+DYNAMIC_CROSSCHECK_AND_MATRIX_PASS
+STEP_EXIT_CODE=0
+{
+  "track": "A",
+  "passed": true,
+  "rows": 30
+}
+MATRIX_PASS {'unchanged': 5, 'body': 5, 'include': 5, 'declaration': 5, 'flags': 5, 'header': 5}
+unchanged reuse= ['main.o', 'helper.o'] refresh= [] findings= [{'type': 'MISSING', 'target': 'main.o', 'dependency': 'config.h'}, {'type': 'REDUNDANT', 'target': 'main.o', 'dependency': 'unused.h'}]
+body reuse= ['main.o', 'helper.o'] refresh= [] findings= [{'type': 'MISSING', 'target': 'main.o', 'dependency': 'config.h'}, {'type': 'REDUNDANT', 'target': 'main.o', 'dependency': 'unused.h'}]
+include reuse= [] refresh= ['main.o', 'helper.o'] findings= [{'type': 'MISSING', 'target': 'main.o', 'dependency': 'config.h'}, {'type': 'MISSING', 'target': 'main.o', 'dependency': 'extra.h'}, {'type': 'REDUNDANT', 'target': 'main.o', 'dependency': 'unused.h'}]
+declaration reuse= ['main.o', 'helper.o'] refresh= [] findings= [{'type': 'REDUNDANT', 'target': 'main.o', 'dependency': 'unused.h'}]
+flags reuse= [] refresh= ['main.o', 'helper.o'] findings= [{'type': 'REDUNDANT', 'target': 'main.o', 'dependency': 'unused.h'}]
+header reuse= [] refresh= ['main.o', 'helper.o'] findings= [{'type': 'REDUNDANT', 'target': 'main.o', 'dependency': 'unused.h'}]
+['unchanged', 5, 0.004134754010010511, 0.016314267995767295, 0.0035539050004445016, 0.006413040973711759, 3.945644155920614]
+['body', 5, 0.005090139980893582, 0.014463821018580347, 0.003895500034559518, 0.005742852983530611, 2.841536985794485]
+['include', 5, 0.01341525005409494, 0.013447407982312143, 0.013205605966504663, 0.01928719802526757, 1.0023971173170483]
+['declaration', 5, 0.003454064019024372, 0.013029666035436094, 0.0032955509959720075, 0.003745012974832207, 3.772271146009745]
+['flags', 5, 0.012825893005356193, 0.013638434989843518, 0.012663325993344188, 0.016019975009839982, 1.0633516889738595]
+['header', 5, 0.013160410977434367, 0.01290134503506124, 0.011886314954608679, 0.016134379024151713, 0.9803147528738019]
+SAVED work/e10-A-manual.Y1G3G2/matrix/performance-summary.csv
+{
+  "status": "SUCCEEDED",
+  "detector": "BUILDCHECKER_TEACHING",
+  "detector_version": "0.2.0-teaching",
+  "trace_id": "e6-d34651c55872410cbd54490cc838351c",
+  "findings": [
+    {
+      "type": "REDUNDANT",
+      "target": "main.o",
+      "dependency": "unused.h",
+      "evidence": [
+        {
+          "source": "make_database",
+          "artifact": "make-db.txt",
+          "line": 1052,
+          "declaration": "main.o: main.c unused.h config.h extra.h"
+        }
+      ],
+      "scope": "Not observed in this recipe job under this build configuration"
+    }
+  ],
+  "scope": "Single Make process; one final output per recipe job; successful read-open observations",
+  "build_command": [
+    "make",
+    "app"
+  ],
+  "clean_command": [
+    "make",
+    "clean"
+  ],
+  "input_sha256": {
+    ".gitignore": "d7bfd39146ded6c9700eb81300e82345464db46cda1e775b8a114a811311bafe",
+    "Makefile": "966ca36a90df555a2e878c4f95f2560cc5179b51baca46f03750c2d524c224e6",
+    "config.h": "6024b92a8cb6cfd1881a66916f4b368c0cb49acfdd8def2fedb7a430892e28fa",
+    "extra.h": "5e20ae92639ee989af5638bd0308a6a86e71bdb4345f60b962ba9db7265e4f7c",
+    "helper.c": "5db584e6ea1db9fe026954a575b744c2a456ec3163606a16da1f0b909e4dbe6d",
+    "main.c": "1e2e75d84a5a28f44438792dbb33ce888a09fad6597094d998ebaf34fa784312",
+    "unused.h": "3f7fec0991b34d614462e29b450c76638f07171936a12df337c578c2d1481b37"
+  },
+  "clean_exit_code": 0,
+  "trace_command": [
+    "strace",
+    "-ff",
+    "-s",
+    "4096",
+    "-o",
+    "/course/work/e10-A-manual.Y1G3G2/matrix/final-buildchecker/trace/t",
+    "-e",
+    "trace=%file,%process",
+    "make",
+    "-p",
+    "app"
+  ],
+  "build_exit_code": 0,
+  "observed_targets": [
+    "app",
+    "helper.o",
+    "main.o"
+  ],
+  "artifacts": {
+    "actual_graph": "actual-graph.json",
+    "declared_graph": "declared-graph.json",
+    "processes": "processes.json",
+    "make_database": "make-db.txt",
+    "trace_directory": "trace"
+  },
+  "elapsed_ms": 712
+}
+1052:main.o: main.c unused.h config.h extra.h
+t.12
+t.13
+t.14
+t.15
+t.16
+t.17
+t.18
+t.19
+181:            for repeat in range(5):
+183:                passed=all(inc[k]==full[k] for k in ['actual','declared','findings'])
+185:                assert passed,case
+case,n,inc_median_s,full_median_s,inc_min_s,inc_max_s,full_over_inc
+unchanged,5,0.004134754010010511,0.016314267995767295,0.0035539050004445016,0.006413040973711759,3.945644155920614
+body,5,0.005090139980893582,0.014463821018580347,0.003895500034559518,0.005742852983530611,2.841536985794485
+include,5,0.01341525005409494,0.013447407982312143,0.013205605966504663,0.01928719802526757,1.0023971173170483
+declaration,5,0.003454064019024372,0.013029666035436094,0.0032955509959720075,0.003745012974832207,3.772271146009745
+flags,5,0.012825893005356193,0.013638434989843518,0.012663325993344188,0.016019975009839982,1.0633516889738595
+header,5,0.013160410977434367,0.01290134503506124,0.011886314954608679,0.016134379024151713,0.9803147528738019

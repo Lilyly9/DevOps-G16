@@ -1,0 +1,6 @@
+#ifndef IMGPIPE_FILTER_H
+#define IMGPIPE_FILTER_H
+
+#define EDGE_THRESHOLD 20
+
+#endif

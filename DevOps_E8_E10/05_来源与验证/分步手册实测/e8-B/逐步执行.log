@@ -1,0 +1,73 @@
+仓库=/Users/iwei/.cache/devops-manualverify.za4qsvys
+学号=2026000101
+镜像=course-e8e10:2026000101
+本次证据目录=work/e8-B-manual.DsfVsV
+CREATED work/e8-B-manual.DsfVsV/project
+STEP_EXIT_CODE=0
+/Users/iwei/.cache/devops-manualverify.za4qsvys
+932afe5177e8b58f04bbe5f0d00c9e41bf7bfca9
+CFLAGS = -O0
+app: main.o helper.o
+	gcc main.o helper.o -o app
+main.o: main.c unused.h
+	gcc $(CFLAGS) -c main.c -o main.o
+helper.o: helper.c
+	gcc $(CFLAGS) -c helper.c -o helper.o
+.PHONY: clean
+clean:
+	rm -f main.o helper.o app
+#include <stdio.h>
+#include "config.h"
+int helper(void);
+int main(void){printf("%d\n",VALUE+helper());return 0;}
+#define VALUE 1
+int helper(void){return 0;}
+462461d C0 baseline
+REPORT_COMMIT 462461dc0bc5f25face8918888184986a4333832
+[{'type': 'MISSING', 'target': 'main.o', 'dependency': 'config.h'}, {'type': 'REDUNDANT', 'target': 'main.o', 'dependency': 'unused.h'}]
+STEP_EXIT_CODE=0
+COMMIT_MATCH 462461dc0bc5f25face8918888184986a4333832
+MD [{'type': 'MISSING', 'target': 'main.o', 'dependency': 'config.h'}]
+STEP_EXIT_CODE=0
+--- a/Makefile
++++ b/Makefile
+@@ -1,7 +1,7 @@
+ CFLAGS = -O0
+ app: main.o helper.o
+ 	gcc main.o helper.o -o app
+-main.o: main.c unused.h
++main.o: main.c unused.h config.h
+ 	gcc $(CFLAGS) -c main.c -o main.o
+ helper.o: helper.c
+ 	gcc $(CFLAGS) -c helper.c -o helper.o
+
+[{'target': 'main.o', 'dependency': 'config.h', 'style': 'direct'}]
+PATCH_GENERATED_SOURCE_UNCHANGED
+STEP_EXIT_CODE=0
+
+APPLY_CHECK_PASS_SOURCE_CLEAN
+STEP_EXIT_CODE=0
+EXPECTED_REJECTION STALE_REPORT
+SOURCE_BYTES_UNCHANGED
+STEP_EXIT_CODE=0
+--- a/Makefile
++++ b/Makefile
+@@ -1,7 +1,7 @@
+ CFLAGS = -O0
+ app: main.o helper.o
+ 	gcc main.o helper.o -o app
+-main.o: main.c unused.h
++main.o: main.c unused.h config.h
+ 	gcc $(CFLAGS) -c main.c -o main.o
+ helper.o: helper.c
+ 	gcc $(CFLAGS) -c helper.c -o helper.o
+[
+  {
+    "target": "main.o",
+    "dependency": "config.h",
+    "style": "direct"
+  }
+]
+{
+  "error": "STALE_REPORT"
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": "e11e12-project-1",
+  "targets": {
+    "main.o": "main.c",
+    "helper.o": "helper.c"
+  },
+  "clean_target": "clean",
+  "build_target": "app",
+  "test_target": null,
+  "program": [
+    "./app"
+  ],
+  "expected_output": "1",
+  "header_change": {
+    "file": "config.h",
+    "before": "#define VALUE 1",
+    "after": "#define VALUE 2",
+    "expected_output": "2"
+  },
+  "include_dirs": []
+}

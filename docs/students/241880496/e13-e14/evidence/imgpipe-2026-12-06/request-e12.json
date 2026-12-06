@@ -1,0 +1,11 @@
+{
+  "mode": "e12",
+  "repo": "/course",
+  "project_path": "projects/imgpipe",
+  "profile": true,
+  "base": "aa072f033226b5fdf44ac2f36c4d135666378815",
+  "target": "647ecf22951238ebbfc28f311a367732541b609f",
+  "candidate": "/course/projects/imgpipe/candidate.Dockerfile",
+  "expected_output": "value=1 edges=3242",
+  "build_timeout": 600
+}

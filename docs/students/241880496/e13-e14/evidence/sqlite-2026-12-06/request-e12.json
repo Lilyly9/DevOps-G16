@@ -1,0 +1,11 @@
+{
+  "mode": "e12",
+  "repo": "/course",
+  "project_path": "projects/sqlite",
+  "profile": true,
+  "base": "17d666128f830267a6777dbb6c20314cbe2166d4",
+  "target": "c4840012bee253e52823d7fae47e4d223f20b977",
+  "candidate": "/course/projects/sqlite/candidate.Dockerfile",
+  "expected_output": "value=1 rows=4",
+  "build_timeout": 600
+}
