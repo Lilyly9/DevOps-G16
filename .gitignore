@@ -34,3 +34,14 @@ work/
 data/*
 !data/e13-b-project/
 data/e13-b-project/repo/
+
+# E13-E14 local evidence sandboxes (nested git checkouts, not part of the repository)
+/docs/students/241880496/e13-e14/evidence/successful-runs-2026-11-21/e13-a2-H1-jsmn-e12-strace-20261121/base-project/
+/docs/students/241880496/e13-e14/evidence/successful-runs-2026-11-21/e13-a2-H1-jsmn-e12-strace-20261121/target-project/
+/docs/students/241880496/e13-e14/evidence/successful-runs-2026-11-21/e13-a2-H1-jsmn-e12-strace-20261121/validation/sandbox/
+/docs/students/241880496/e13-e14/evidence/successful-runs-2026-11-21/e14-a2-H1-jsmn-local-20261121/base-project/
+/docs/students/241880496/e13-e14/evidence/successful-runs-2026-11-21/e14-a2-H1-jsmn-local-20261121/repair-work/validation/sandbox/
+/docs/students/241880496/e13-e14/evidence/successful-runs-2026-11-21/e14-a2-H1-jsmn-local-20261121/target-project/
+/docs/students/241880496/e13-e14/evidence/successful-runs-2026-11-21/e14-a2-fixed-local-lf-20261121/base-project/
+/docs/students/241880496/e13-e14/evidence/successful-runs-2026-11-21/e14-a2-fixed-local-lf-20261121/repair-work/validation/sandbox/
+/docs/students/241880496/e13-e14/evidence/successful-runs-2026-11-21/e14-a2-fixed-local-lf-20261121/target-project/
