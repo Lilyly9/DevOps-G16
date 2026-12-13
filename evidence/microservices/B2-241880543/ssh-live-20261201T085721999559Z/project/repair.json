@@ -1,0 +1,35 @@
+{
+  "name": "repair",
+  "commit": "1b1b0c4712e67e38c703ef6e310776e0c4ce4cb9",
+  "job_id": "job-b3caf2fc2bba444e8430b12400114f90",
+  "trace_id": "trace-b8470e90ea8f4ba4994d5372fa2d455a",
+  "status": "SUCCEEDED",
+  "data": {
+    "status": "SUCCEEDED",
+    "patch": "/course/work/b2-observability-job-20261201T085726825470Z/repair-work/candidate.patch",
+    "sha256": "02c5087bea9a505a77f83a2fd7955419db8c0a9aa193337a9f26aaa79a8795f0",
+    "validation": {
+      "accepted": true,
+      "checks": {
+        "patch_applies": true,
+        "build": true,
+        "project_make_test": true,
+        "test": true,
+        "header_change": true,
+        "no_missing": true
+      },
+      "error": null,
+      "source_unchanged": false,
+      "rollback": false,
+      "source_sha256_before": "84338a60d7e24c69a997faa64b12c86567318e4a38a4d32b8077a076e082cf29",
+      "source_sha256_after": "1d59da25d908c93b3b1afd85bd8aeeeb8f3d00cdb65895f6807f7fabf64b3869",
+      "patch_sha256": "02c5087bea9a505a77f83a2fd7955419db8c0a9aa193337a9f26aaa79a8795f0",
+      "outputs": {
+        "expected": "eta_seconds=13",
+        "actual": "eta_seconds=13",
+        "expected_after_header_change": "eta_seconds=20",
+        "actual_after_header_change": "eta_seconds=20"
+      }
+    }
+  }
+}

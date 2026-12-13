@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "docker",
+    "compose",
+    "--project-name",
+    "e13e14",
+    "-f",
+    "/root/241880555/DevOps-G16/labs/e13e14/compose.yaml",
+    "-f",
+    "/root/241880555/DevOps-G16/labs/e13e14/compose.b2-observability.yaml",
+    "up",
+    "-d",
+    "--no-deps",
+    "--no-build",
+    "draft",
+    "buildchecker",
+    "echecker",
+    "mdfixer"
+  ],
+  "exit_code": 0
+}

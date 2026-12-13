@@ -1,0 +1,2 @@
+{"timestamp": "2026-11-30T08:05:27.425+00:00", "service": "mdfixer", "level": "INFO", "job_id": "job-b2", "trace_id": "trace-b2", "stage": "repair", "event": "stage_started", "duration_ms": 0, "retry_count": 0, "role": "mdfixer", "elapsed_ms": 0}
+{"timestamp": "2026-11-30T08:05:27.433+00:00", "service": "mdfixer", "level": "ERROR", "job_id": "job-b2", "trace_id": "trace-b2", "stage": "repair", "event": "stage_failed", "duration_ms": 16.0, "retry_count": 0, "role": "mdfixer", "elapsed_ms": 16.0, "error_code": "STALE_REPORT", "status": "FAILED"}

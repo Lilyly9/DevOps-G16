@@ -1,0 +1,37 @@
+{
+  "status": "SUCCEEDED",
+  "scope": "local in-memory production handlers and real Git stale-report rejection",
+  "input_source": "MANUAL_TEACHING_FIXTURE",
+  "acceptance_passed": false,
+  "not_executed": [
+    "real network HTTP",
+    "cloud SSH",
+    "Docker Compose",
+    "live Prometheus/Grafana",
+    "five-stage real project"
+  ],
+  "source_commit": "719b4f55eba46509886f4179c47c77cbb7e5eaa8",
+  "implementation_sha256": {
+    "labs/e11e12/observability.py": "619f897bb967a786ee03f3d3eaa2915948f91ae79dd868d733a9c692a68e5836",
+    "labs/e13e14/service.py": "f6f63f77f101d678049f05c1f02aa2b0e4a39a6308961102363624312bce116f",
+    "labs/e13e14/orchestrate.py": "525fc785ece83ee5001f4ffae43c082f7dae9f1498a6872615023d5a2c2fe8a3",
+    "scripts/collect_observability.py": "4e41a6982ba60b493996d286af456abdbf955cebe3c2671112158e03105c46a8",
+    "scripts/verify_observability.py": "ee334356c9021540706816a9fa6e36d9e9990733a694b260f371ff40c924c53e",
+    "monitoring/prometheus.yml": "360463a846835cde00b693e2d445f3f51b73d550b9fcf29ca3f442e35db3d0af",
+    "monitoring/compose.observability.yaml": "2aada24922c59b94a0ded8e160271105501f7bc33bb964b38058202ec4da0532",
+    "monitoring/grafana/dashboards/b16-observability.json": "aee7f1927ddb74dfed4d35d035dcc83aaf1ca29cedadda2dd7731188fbf11ad7",
+    "labs/e13e14/test_observability_241880543.py": "d886344b76212af50a156491fc4e1767a9a3f4cb85d6bf737df89d4670c66661"
+  },
+  "job_id": "job-20487ab947954ea3a43c1ec1c4858cf6",
+  "trace_id": "trace-858c421db0a9410eb2b0d5a2bff4954c",
+  "target_commit_before": "320c77937362ceef0c1088aafcd0bb4624cf62a6",
+  "target_commit_after": "320c77937362ceef0c1088aafcd0bb4624cf62a6",
+  "makefile_sha256_before": "0d52e5cba413195deac93215751def0cac8c63998ed60eecce6fbdedf671787a",
+  "makefile_sha256_after": "0d52e5cba413195deac93215751def0cac8c63998ed60eecce6fbdedf671787a",
+  "metric_roles": [
+    "buildchecker",
+    "draft",
+    "echecker",
+    "mdfixer"
+  ]
+}

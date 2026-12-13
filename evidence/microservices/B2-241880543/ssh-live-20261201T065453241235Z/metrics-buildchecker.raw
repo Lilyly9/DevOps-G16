@@ -1,0 +1,5 @@
+# TYPE lab_jobs_total counter
+lab_jobs_total{role="buildchecker",result="SUCCEEDED"} 3
+# TYPE lab_job_duration_seconds summary
+lab_job_duration_seconds_count{role="buildchecker"} 3
+lab_job_duration_seconds_sum{role="buildchecker"} 0.452766

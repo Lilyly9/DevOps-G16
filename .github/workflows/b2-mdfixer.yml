@@ -1,0 +1,44 @@
+name: B2 MDFixer and observability contracts
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  mdfixer-contracts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      PYTHONUTF8: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONPATH: labs/e11e12:labs/e8e10
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - name: E14 report admission and rollback contracts
+        run: |
+          set -euo pipefail
+          mkdir -p work/b2-contracts
+          python3 -m unittest discover -s labs/e13e14 -p 'test_*.py' -v 2>&1 | tee work/b2-contracts/e14.log
+          python3 -m unittest discover -s labs/e11e12 -p 'test_student_241880543_e13e14.py' -v 2>&1 | tee work/b2-contracts/e12-rollback.log
+      - name: Independent B2 rejection replay and malformed patch
+        run: |
+          set -euo pipefail
+          python3 docs/students/241880543/e13-e14/run_review.py --out work/b2-report-replay
+          python3 docs/students/241880543/e13-e14/run_evidence.py --out work/b2-malformed-patch
+          python3 labs/e13e14/scan_runtime_logs.py work/b2-contracts work/b2-report-replay work/b2-malformed-patch
+      - name: Final project observability handler evidence
+        run: |
+          set -euo pipefail
+          python3 scripts/verify_observability.py --out work/b2-observability-local
+          job=$(python3 -c "import json; print(json.load(open('work/b2-observability-local/summary.json'))['job_id'])")
+          python3 scripts/collect_observability.py --trace-only --logs-file work/b2-observability-local/services.log --job "$job" --out work/b2-observability-trace
+          python3 labs/e13e14/scan_runtime_logs.py work/b2-observability-local work/b2-observability-trace
+      - name: Course submission and B2 review entry points
+        run: |
+          set -euo pipefail
+          python3 Microservice_Lab/scripts/project.py --help
+          python3 scripts/verify_b2_project.py --help
+      - uses: actions/upload-artifact@v7.0.2
+        if: always()
+        with:
+          name: b2-mdfixer-${{ github.run_id }}
+          path: work/
+          retention-days: 14

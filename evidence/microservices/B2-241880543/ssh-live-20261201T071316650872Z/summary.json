@@ -1,0 +1,30 @@
+{
+  "started_at": "2026-12-01T07:13:29.572763+00:00",
+  "scope": "SSH collection of existing server services; no new business task or deployment",
+  "repository": "/root/241880555/DevOps-G16",
+  "compose_project": "e13e14",
+  "checks": {
+    "hostname": true,
+    "docker_version": true,
+    "compose_version": true,
+    "source_commit": true,
+    "source_status": true,
+    "container_list": true,
+    "container_inspect": true,
+    "business_containers_healthy": true,
+    "tracked_runtime_files": true
+  },
+  "errors": [],
+  "job_id": null,
+  "trace_id": null,
+  "acceptance_passed": false,
+  "pending": [
+    "actual Targets UI screenshot",
+    "B1 independent review",
+    "PR and remote CI",
+    "B1/B3 current integration and fault-window evidence when not already available"
+  ],
+  "status": "SOURCE_SNAPSHOT_COLLECTED",
+  "automated_checks_passed": false,
+  "note": "Existing source and filenames only; no deployment, task or monitoring acceptance executed."
+}

@@ -1,0 +1,301 @@
+{
+  "started_at": "2026-12-01T08:18:01.606073+00:00",
+  "status": "FAILED",
+  "original_b1_files_changed": false,
+  "acceptance_passed": false,
+  "source_successful_run": "/root/241880555/DevOps-G16/work/e14-real-pair-b1-01",
+  "request": {
+    "repo": "/course/data/e13-pair-b1/repo",
+    "candidate": "/course/data/e13-pair-b1/candidate.Dockerfile",
+    "base": "adf19dc421c99eb44f9be2d2fcc8f2addbd89318",
+    "target": "1b1b0c4712e67e38c703ef6e310776e0c4ce4cb9",
+    "expected_output": "eta_seconds=13",
+    "build_timeout": 600
+  },
+  "installed_sha256": {
+    "labs/e11e12/observability.py": "619f897bb967a786ee03f3d3eaa2915948f91ae79dd868d733a9c692a68e5836",
+    "labs/e13e14/b2_service.py": "fc8813ce1ce9aef88e5437198160deaba747c4b888ef3662485125c985fff29c",
+    "labs/e13e14/compose.b2-observability.yaml": "158ed4832528f23986c295b3cda0e8871db202221cfb0165be4bc3eb0d2df2e3"
+  },
+  "original_image_id": "sha256:f22141ff5d9ca00fbb691e4df240090f1f1673200b54c8bb12d0227ca392205e",
+  "verification_runner_image": "sha256:f22141ff5d9ca00fbb691e4df240090f1f1673200b54c8bb12d0227ca392205e",
+  "deployment_directory": "/root/241880555/DevOps-G16/work/b2-observability-deploy-20261201T081802352757Z",
+  "verification_directory": "/root/241880555/DevOps-G16/work/b2-observability-job-20261201T081802352757Z",
+  "container_switch": {
+    "draft": {
+      "before_id": "3212dbaee0dbf1b8f465726e9c61459e60c782a8e63e11dccf6bdb4bc692a77e",
+      "after_id": "9e8e03b47218234f9aa7808f416556bf78154cc62d2953696dc414546b7c4ebe",
+      "image_id": "sha256:f22141ff5d9ca00fbb691e4df240090f1f1673200b54c8bb12d0227ca392205e",
+      "command": [
+        "python3",
+        "-B",
+        "labs/e13e14/b2_service.py"
+      ]
+    },
+    "buildchecker": {
+      "before_id": "07078389d20176678f54f22cce9acc11d970825b07f1358487bd2abfd247a11c",
+      "after_id": "b01e3e66804a19f04923c38412ec2c13c9c1c9370281fe2bb297b98e5ee662b7",
+      "image_id": "sha256:f22141ff5d9ca00fbb691e4df240090f1f1673200b54c8bb12d0227ca392205e",
+      "command": [
+        "python3",
+        "-B",
+        "labs/e13e14/b2_service.py"
+      ]
+    },
+    "echecker": {
+      "before_id": "9a2e09a848076ccf0158746cbd8b8c0de41eb659dc3a29a82818a152a8a75e31",
+      "after_id": "3365ed6b87f5b5644c42a3c1da224484847553b83033fea7455ef7049f72d73e",
+      "image_id": "sha256:f22141ff5d9ca00fbb691e4df240090f1f1673200b54c8bb12d0227ca392205e",
+      "command": [
+        "python3",
+        "-B",
+        "labs/e13e14/b2_service.py"
+      ]
+    },
+    "mdfixer": {
+      "before_id": "2c12feec30817c748f6da480f73d03653946e7927b6a880fd59195e2ab46f4a9",
+      "after_id": "be2d51cb5f4a88b2ceed3e83a358d6ed584aa6544ed3fe9f536ffb83d0cbba17",
+      "image_id": "sha256:f22141ff5d9ca00fbb691e4df240090f1f1673200b54c8bb12d0227ca392205e",
+      "command": [
+        "python3",
+        "-B",
+        "labs/e13e14/b2_service.py"
+      ]
+    }
+  },
+  "dashboard": {
+    "status": "CREATED",
+    "uid": "b16-b2-241880543",
+    "api": "/apis/dashboard.grafana.app/v1/namespaces/default/dashboards",
+    "response": {
+      "kind": "Dashboard",
+      "apiVersion": "dashboard.grafana.app/v1",
+      "metadata": {
+        "name": "b16-b2-241880543",
+        "namespace": "default",
+        "uid": "868a2130-8bfc-4413-8584-2299240fbbeb",
+        "resourceVersion": "1796113143070015",
+        "generation": 1,
+        "creationTimestamp": "2026-12-01T08:19:03Z",
+        "labels": {
+          "grafana.app/deprecatedInternalID": "1979826641817600"
+        },
+        "annotations": {
+          "grafana.app/createdBy": "user:fg5u0dtkudj40b",
+          "grafana.app/updatedBy": "user:fg5u0dtkudj40b"
+        },
+        "managedFields": [
+          {
+            "manager": "Python-urllib",
+            "operation": "Update",
+            "apiVersion": "dashboard.grafana.app/v1",
+            "time": "2026-12-01T08:19:03Z",
+            "fieldsType": "FieldsV1",
+            "fieldsV1": {
+              "f:spec": {
+                "f:annotations": {
+                  ".": {},
+                  "f:list": {}
+                },
+                "f:description": {},
+                "f:editable": {},
+                "f:panels": {},
+                "f:refresh": {},
+                "f:schemaVersion": {},
+                "f:tags": {},
+                "f:templating": {
+                  ".": {},
+                  "f:list": {}
+                },
+                "f:time": {
+                  ".": {},
+                  "f:from": {},
+                  "f:to": {}
+                },
+                "f:timezone": {},
+                "f:title": {}
+              }
+            }
+          }
+        ]
+      },
+      "spec": {
+        "annotations": {
+          "list": [
+            {
+              "builtIn": 1,
+              "datasource": {
+                "type": "grafana",
+                "uid": "-- Grafana --"
+              },
+              "enable": true,
+              "hide": true,
+              "iconColor": "rgba(0, 211, 255, 1)",
+              "name": "Annotations & Alerts",
+              "type": "dashboard"
+            }
+          ]
+        },
+        "description": "采集状态、服务任务结果与阶段耗时。计数自进程启动累计；job_id/trace_id 在结构化日志中检索。",
+        "editable": true,
+        "fiscalYearStartMonth": 0,
+        "graphTooltip": 0,
+        "links": [],
+        "panels": [
+          {
+            "datasource": {
+              "type": "prometheus",
+              "uid": "PBFA97CFB590B2093"
+            },
+            "fieldConfig": {
+              "defaults": {
+                "max": 1,
+                "min": 0,
+                "thresholds": {
+                  "mode": "absolute",
+                  "steps": [
+                    {
+                      "color": "red"
+                    },
+                    {
+                      "color": "green",
+                      "value": 1
+                    }
+                  ]
+                }
+              },
+              "overrides": []
+            },
+            "gridPos": {
+              "h": 5,
+              "w": 24,
+              "x": 0,
+              "y": 0
+            },
+            "id": 1,
+            "options": {
+              "colorMode": "background",
+              "reduceOptions": {
+                "calcs": [
+                  "lastNotNull"
+                ],
+                "fields": "",
+                "values": false
+              },
+              "textMode": "value_and_name"
+            },
+            "targets": [
+              {
+                "expr": "up{job=~\"e14-buildchecker|e14-draft|e14-echecker|e14-mdfixer\"}",
+                "instant": true,
+                "legendFormat": "{{job}}",
+                "refId": "A"
+              }
+            ],
+            "title": "业务目标采集状态（1 = UP）",
+            "type": "stat"
+          },
+          {
+            "datasource": {
+              "type": "prometheus",
+              "uid": "PBFA97CFB590B2093"
+            },
+            "fieldConfig": {
+              "defaults": {
+                "min": 0,
+                "unit": "short"
+              },
+              "overrides": []
+            },
+            "gridPos": {
+              "h": 10,
+              "w": 12,
+              "x": 0,
+              "y": 5
+            },
+            "id": 2,
+            "options": {
+              "legend": {
+                "displayMode": "table",
+                "placement": "bottom"
+              },
+              "tooltip": {
+                "mode": "multi"
+              }
+            },
+            "targets": [
+              {
+                "expr": "sum by (service, result) (devops_tasks_total{job=~\"e14-buildchecker|e14-draft|e14-echecker|e14-mdfixer\"})",
+                "legendFormat": "{{service}} / {{result}}",
+                "refId": "A"
+              }
+            ],
+            "title": "任务结果累计（按服务 / 结果）",
+            "type": "timeseries"
+          },
+          {
+            "datasource": {
+              "type": "prometheus",
+              "uid": "PBFA97CFB590B2093"
+            },
+            "description": "无任务的窗口可以无数据；必须覆盖故障前、中、后采样，不填造零值。",
+            "fieldConfig": {
+              "defaults": {
+                "min": 0,
+                "unit": "s"
+              },
+              "overrides": []
+            },
+            "gridPos": {
+              "h": 10,
+              "w": 12,
+              "x": 12,
+              "y": 5
+            },
+            "id": 3,
+            "options": {
+              "legend": {
+                "displayMode": "table",
+                "placement": "bottom"
+              },
+              "tooltip": {
+                "mode": "multi"
+              }
+            },
+            "targets": [
+              {
+                "expr": "histogram_quantile(0.95, sum by (le, service, stage) (rate(devops_stage_duration_seconds_bucket{job=~\"e14-buildchecker|e14-draft|e14-echecker|e14-mdfixer\"}[$__rate_interval])))",
+                "legendFormat": "{{service}} / {{stage}}",
+                "refId": "A"
+              }
+            ],
+            "title": "阶段耗时 p95（秒）",
+            "type": "timeseries"
+          }
+        ],
+        "refresh": "5s",
+        "schemaVersion": 42,
+        "tags": [
+          "B16",
+          "DevOps",
+          "241880543"
+        ],
+        "templating": {
+          "list": []
+        },
+        "time": {
+          "from": "now-30m",
+          "to": "now"
+        },
+        "timepicker": {},
+        "timezone": "utc",
+        "title": "B16 B2 四服务与阶段观测",
+        "weekStart": ""
+      },
+      "status": {}
+    }
+  },
+  "error_type": "ValueError",
+  "error": "verification-run exited 1",
+  "finished_at": "2026-12-01T08:19:09.757193+00:00"
+}

@@ -1,0 +1,170 @@
+{
+  "status": "VERIFIED_ARTIFACTS",
+  "scope": "read-only B2 review of an existing E12 job; not a new run",
+  "job_id": "job-a551c109139047baaa9a9d5d459e92d5",
+  "trace_id": "trace-73c87219c4064d88be182b1deb9f3b57",
+  "base_commit": "5ef9d829e2f893af23f60399dcb67095800d121e",
+  "target_commit": "e7414083c4f1760cb234f96a9d75f2d0255e3f57",
+  "missing_before": [
+    [
+      "eta_cli.o",
+      "defaults.h"
+    ]
+  ],
+  "missing_after": [],
+  "patch_sha256": "02c5087bea9a505a77f83a2fd7955419db8c0a9aa193337a9f26aaa79a8795f0",
+  "validation_checks": {
+    "patch_applies": true,
+    "build": true,
+    "project_make_test": true,
+    "test": true,
+    "header_change": true,
+    "no_missing": true
+  },
+  "draft_image_id": "sha256:79a4dde9f2e304fdcbb9001291d0fbbcc5be314756f838a19b347b702e6368bd",
+  "image_handoff_verified": true,
+  "image_execution_records": {
+    "full-check": [
+      "baseline-full/clean-execution.json",
+      "baseline-full/build-execution.json",
+      "baseline-scan/01-gcc.json",
+      "baseline-scan/02-gcc.json",
+      "baseline-scan/03-gcc.json"
+    ],
+    "incremental-check": [
+      "target-full/clean-execution.json",
+      "target-full/build-execution.json",
+      "target-scan/01-gcc.json",
+      "target-scan/02-gcc.json",
+      "target-scan/03-gcc.json"
+    ],
+    "recheck": [
+      "final-full/clean-execution.json",
+      "final-full/build-execution.json",
+      "validation/execution/01-make.json",
+      "validation/execution/02-make.json",
+      "validation/execution/03-make.json",
+      "validation/execution/04-transfer-eta.json",
+      "validation/execution/05-make.json",
+      "validation/execution/06-transfer-eta.json",
+      "validation/execution/07-gcc.json",
+      "validation/execution/08-gcc.json",
+      "validation/execution/09-gcc.json"
+    ]
+  },
+  "missing_execution_records": [],
+  "checked_artifacts": {
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/draft.json": {
+      "sha256": "2f1b4aed21bbb4f7f78d9e5ee68cd41d9aa9ae089eeb0b322ad72d8ea6cfa514",
+      "bytes": 3747
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/full-check.json": {
+      "sha256": "2da9bddd3d28f4332663b2fbc7e9b89ca1ef40f5ad37ff37b841bdaf271e6aea",
+      "bytes": 4276
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/incremental-check.json": {
+      "sha256": "61a627ed06e9053cc65fae403acd3e6aac5f7c0e342d1f17c75263c833b27427",
+      "bytes": 4010
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/repair.json": {
+      "sha256": "d554881b83f484763024f06d7a72196b22aef80b9c908ecb13cdfd9e738331b9",
+      "bytes": 1155
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/recheck.json": {
+      "sha256": "fc26113529ff11fd08f7ed449b062d330965738743e0fb88b259474dfee2f5b3",
+      "bytes": 4144
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/candidate.patch": {
+      "sha256": "02c5087bea9a505a77f83a2fd7955419db8c0a9aa193337a9f26aaa79a8795f0",
+      "bytes": 293
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/baseline-full/clean-execution.json": {
+      "sha256": "14d3c0fe1e5eb89b7578a153decea7bcf8af62ceb9980e9b22a31f9bac238662",
+      "bytes": 1383
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/baseline-full/build-execution.json": {
+      "sha256": "102ab5324a6114cc71fde3474f1e9335bf728a2ceabab24ed49830a6b81c3705",
+      "bytes": 1808
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/baseline-scan/01-gcc.json": {
+      "sha256": "ded5df7a8055d2a416819779beff6e0b6682f8df8ad3b79c73f5bc4da0ea899d",
+      "bytes": 1434
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/baseline-scan/02-gcc.json": {
+      "sha256": "d60021431821c132d353217610b10767d67e34daf9055813fe7716e54d2d358a",
+      "bytes": 1484
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/baseline-scan/03-gcc.json": {
+      "sha256": "f9bd540e287ed55bbe2fbe5e9f8ddf6548253dfb339b4bc8ebc4127e73554793",
+      "bytes": 1486
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/target-full/clean-execution.json": {
+      "sha256": "d30f4414ea93196070e393f93a79a35db3dedec01a670e98b63766eb0a6e7033",
+      "bytes": 1377
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/target-full/build-execution.json": {
+      "sha256": "fd72a5a6ac7cadbc913eaad1353bcc2643e41d76338be26bec5352d5bf8b9cb0",
+      "bytes": 1796
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/target-scan/01-gcc.json": {
+      "sha256": "f5ac61f105bddff8f07c624b83a7baee1df914c0548df874fff7f3d58f1f12f5",
+      "bytes": 1440
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/target-scan/02-gcc.json": {
+      "sha256": "fb4a417b7ebee6220442ed09bbcf710a35a6685e1a5d1578695f6368935357e2",
+      "bytes": 1490
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/target-scan/03-gcc.json": {
+      "sha256": "c224b2f3163bd81c18a144117858e314c8a0345cce575fecc60648f560a1e389",
+      "bytes": 1492
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/final-full/clean-execution.json": {
+      "sha256": "ed85e51445d4a3948d7956ad8396b442ac6f81e15f6c0e58c979c412c0b834db",
+      "bytes": 1374
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/final-full/build-execution.json": {
+      "sha256": "c32184755a5f427920a19362f5bbedc033e3f43dcd36bc9c3154987050295aab",
+      "bytes": 1790
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/validation/execution/01-make.json": {
+      "sha256": "556a91f96c9ee6f646e32bcd370f0ba517346e6891a6562ab78192bb14ac35d6",
+      "bytes": 1385
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/validation/execution/02-make.json": {
+      "sha256": "23cfb975db0789b3491bfb41a2c248916310cd1cc79c1c14a77ad14c8753fdaf",
+      "bytes": 1392
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/validation/execution/03-make.json": {
+      "sha256": "1af09de6c4b0f1bed80fabbece5bc63d6e7f6d8cb088f80f24d1b31ae7b23352",
+      "bytes": 1384
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/validation/execution/04-transfer-eta.json": {
+      "sha256": "383e3a6230d57c6e82684e3642c74e9f4f0ef578ca4e95f3b80b14c2aa5a2eca",
+      "bytes": 1409
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/validation/execution/05-make.json": {
+      "sha256": "8346d8a5ba294bc0c8e3552f45d92d5650b29390b6ec8370ea5b2899cd4508de",
+      "bytes": 1392
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/validation/execution/06-transfer-eta.json": {
+      "sha256": "ca887220ed7c0b9cee5b9123e9effc72e0121c6a600b5b49ee2d13de3e7da755",
+      "bytes": 1409
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/validation/execution/07-gcc.json": {
+      "sha256": "83e1537c0bac6f1d045834f4e6f996be6a5aea2d7211b810974eef39b74fbb68",
+      "bytes": 1386
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/validation/execution/08-gcc.json": {
+      "sha256": "8fe6c0d6ea29663148db1f6351c07f9b5cf2eda9ba764fcb662fd222f53ddd0b",
+      "bytes": 1436
+    },
+    "artifact://job-a551c109139047baaa9a9d5d459e92d5/validation/execution/09-gcc.json": {
+      "sha256": "f1ef157b2bd26cb6767f42d8a96cc4d2593dce30aa81da0aa71fb873a8933586",
+      "bytes": 1438
+    }
+  },
+  "source_result_sha256": "7d4f73e3b3387d3bef3b311920400a18b46baa310ef6e5646326c5fa61cf420e",
+  "source_repository_preservation": "not established by this artifact-only review",
+  "cloud_monitoring_acceptance": false,
+  "exit_code": 0
+}

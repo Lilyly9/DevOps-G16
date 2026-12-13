@@ -1,0 +1,7 @@
+{
+  "url": "http://127.0.0.1:13000/api/search?type=dash-db",
+  "status": 200,
+  "content_type": "application/json",
+  "sha256": "129279e49d5bfda68b7dbc9f0b925d206393dba555693b745b0e357bd1a9fc42",
+  "bytes": 413
+}

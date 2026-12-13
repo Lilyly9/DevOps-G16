@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "D:\\Tools\\Software\\python\\python.exe",
+    "scripts/verify_observability.py",
+    "--out",
+    "work/final-b2-observability-20261130-02"
+  ],
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "passed": true
+}

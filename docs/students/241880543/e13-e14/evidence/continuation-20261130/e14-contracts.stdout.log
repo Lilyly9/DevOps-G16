@@ -1,0 +1,1 @@
+{"role": "mdfixer", "job_id": "job-b2", "trace_id": "trace-b2", "status": "FAILED", "error_code": "STALE_REPORT", "elapsed_ms": 15}

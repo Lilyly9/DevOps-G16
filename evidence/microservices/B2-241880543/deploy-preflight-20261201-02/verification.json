@@ -1,0 +1,42 @@
+{
+  "created_at": "2026-12-01T08:45:14.111225+00:00",
+  "scope": "Local regression and SSH program compilation; not cloud acceptance",
+  "commands": [
+    {
+      "name": "e14-tests",
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "labs/e13e14",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "ssh-deploy-check",
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "scripts/collect_b2_ssh.py",
+        "--deploy-b2",
+        "--check"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "source_sha256": {
+    "scripts/b2_deploy_worker.py": "18be30538f4b52b0298b86f0aa254839ac9ca6a7be1aee3cd36f62a20409c8d8",
+    "scripts/b2_ssh_worker.py": "218fca56e403bd7a0aa8f64fe6ba1c3df21f042a3a87d8160b0e88e2bde5045e",
+    "scripts/collect_b2_ssh.py": "7ad9a660a7f1b3b4b555e7dd787ccc4b3b7a8a5d78fc92cd0b189ee8b58872d4",
+    "scripts/observability_evidence.py": "d1483897c6ab7660e785c5fe09875101e7a3274f03b2031504ded7435fb89673",
+    "labs/e13e14/b2_service.py": "fc8813ce1ce9aef88e5437198160deaba747c4b888ef3662485125c985fff29c",
+    "labs/e13e14/b2_verify_project.py": "2260b2cc36fb1ad80f1b8a0157b7abe336a47b6a03fa1c9debf154048fc3d138",
+    "labs/e13e14/test_b2_deployment_241880543.py": "af598aea6c49d61fa7f67ad7713af48295063c05cc43d78a483c6f5139439e6d",
+    "labs/e13e14/test_observability_window_241880543.py": "285fc8a288d2cf4f71b5f4ee4cf7e7eebfdf7c4bb2f84631cff6488620a041a2"
+  },
+  "acceptance_passed": false
+}

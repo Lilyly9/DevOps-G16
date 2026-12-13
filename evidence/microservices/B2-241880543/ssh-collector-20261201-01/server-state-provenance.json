@@ -1,0 +1,14 @@
+{
+  "recorded_at_utc": "2026-12-01T06:51:02.562936+00:00",
+  "origin": "USER_PROVIDED_TERMINAL_OUTPUT",
+  "independent_agent_server_execution": false,
+  "exact_execution_timestamp_provided": false,
+  "note": "User-supplied container state transcribed from the message; abbreviated Docker COMMAND cells use ASCII ellipses. No password or authentication input is retained.",
+  "confirmed_host": "iZbp106a3t3mzz3nfabuarZ",
+  "confirmed_user": "root",
+  "repository": "/root/241880555/DevOps-G16",
+  "compose_project": "e13e14",
+  "agent_ssh_attempt_stderr": "ssh: connect to host 47.97.103.111 port 22: Permission denied",
+  "agent_authenticated": false,
+  "cloud_acceptance_passed": false
+}

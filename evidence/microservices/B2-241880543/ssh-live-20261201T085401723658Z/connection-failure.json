@@ -1,0 +1,7 @@
+{
+  "status": "SSH_FAILED",
+  "exit_code": 255,
+  "host": "root@47.97.103.111",
+  "remote_repository": "/root/241880555/DevOps-G16",
+  "acceptance_passed": false
+}

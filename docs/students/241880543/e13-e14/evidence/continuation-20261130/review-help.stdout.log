@@ -1,0 +1,11 @@
+usage: run_review.py [-h] --out OUT [--c7-request C7_REQUEST]
+
+B2 C2/C3 handler replay; optional real E12 failed/successful job isolation.
+Default checks use a labelled teaching fixture, actual Git and the production
+HTTP handler in memory. No Docker, network or remote-stage result is simulated
+as an acceptance run. --c7-request requires a Linux/Docker E12 environment.
+
+options:
+  -h, --help            show this help message and exit
+  --out OUT
+  --c7-request C7_REQUEST

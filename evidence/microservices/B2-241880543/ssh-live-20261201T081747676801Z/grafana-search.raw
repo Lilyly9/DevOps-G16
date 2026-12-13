@@ -1,0 +1,1 @@
+[{"id":1979826641817600,"uid":"b16-b2-241880543","orgId":1,"title":"B16 B2 四服务与阶段观测","uri":"db/49bafe3","url":"/d/b16-b2-241880543/49bafe3","slug":"","type":"dash-db","tags":["241880543","B16","DevOps"],"isStarred":false,"description":"采集状态、服务任务结果与阶段耗时。计数自进程启动累计；job_id/trace_id 在结构化日志中检索。","sortMeta":0,"isDeleted":false}]

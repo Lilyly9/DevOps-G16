@@ -1,0 +1,11 @@
+{
+  "project": "D:\\LearningResources\\大三上\\DevOps\\Project\\DevOps-G16\\work\\b2-handlers-20261201-01\\project",
+  "out": "D:\\LearningResources\\大三上\\DevOps\\Project\\DevOps-G16\\work\\b2-handlers-20261201-01\\rejected",
+  "report": "D:\\LearningResources\\大三上\\DevOps\\Project\\DevOps-G16\\work\\b2-handlers-20261201-01\\stale-report.json",
+  "report_sha256": "92f1f1e79a0d7c494d55f90fc011c58148adeeea45789a204ff377b504b6ac3e",
+  "target_commit": "85c3e02f5041a70e3cf965af64709d4cc624ec65",
+  "job_id": "job-2537dfb29a8048f395abdc3d7d2ac282",
+  "trace_id": "trace-9d4b8be27dc049c3b8ce1274bc66c36b",
+  "stage": "repair",
+  "retry_count": 0
+}

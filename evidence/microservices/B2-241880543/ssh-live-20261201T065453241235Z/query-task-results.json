@@ -1,0 +1,7 @@
+{
+  "url": "http://127.0.0.1:19090/api/v1/query?query=sum+by+%28service%2C+result%29+%28devops_tasks_total%7Bjob%3D%22devops-business%22%7D%29",
+  "status": 200,
+  "content_type": "application/json",
+  "sha256": "664b0f4a552599ac59d91a24f7e6ea8c7a4499ad237fb76aa25c33d8c25f6ec2",
+  "bytes": 63
+}

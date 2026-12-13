@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "D:\\Tools\\Software\\python\\python.exe",
+    "scripts/collect_observability.py",
+    "--job",
+    "job-20487ab947954ea3a43c1ec1c4858cf6",
+    "--trace",
+    "trace-858c421db0a9410eb2b0d5a2bff4954c",
+    "--logs-file",
+    "D:\\LearningResources\\大三上\\DevOps\\Project\\DevOps-G16\\work\\final-b2-observability-20261130-02\\services.log",
+    "--out",
+    "work/final-b2-live-attempt-20261130-01"
+  ],
+  "exit_code": 1,
+  "expected_exit_code": 1,
+  "passed": true
+}

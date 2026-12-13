@@ -1,0 +1,12 @@
+{
+  "selected": "/root/241880555/DevOps-G16/work/e14-real-pair-b1-01",
+  "context": {
+    "input_kind": "DECLARED_PROJECT_PROFILE",
+    "profile_source": "git:1b1b0c4712e67e38c703ef6e310776e0c4ce4cb9:e12-profile.json",
+    "profile_filename": "e12-profile.json",
+    "profile_sha256": "b7d37051c32c3ddb7d5fc6d4f740290bfc3782d4768cbb19856211db4330ec07",
+    "profile_flag_added": true
+  },
+  "original_request_sha256": "973140565b27f329adf44e0343631ae675ec39c89ef3e5a7901b432e09683675",
+  "rejected": []
+}

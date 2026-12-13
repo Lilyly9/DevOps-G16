@@ -1,0 +1,8 @@
+usage: orchestrate.py [-h] --request REQUEST --out OUT
+
+Run E14's four Compose services on one pinned teaching project.
+
+options:
+  -h, --help         show this help message and exit
+  --request REQUEST
+  --out OUT

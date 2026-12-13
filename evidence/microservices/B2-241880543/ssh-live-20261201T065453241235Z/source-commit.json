@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "git",
+    "-C",
+    "/root/241880555/DevOps-G16",
+    "rev-parse",
+    "HEAD"
+  ],
+  "exit_code": 0
+}

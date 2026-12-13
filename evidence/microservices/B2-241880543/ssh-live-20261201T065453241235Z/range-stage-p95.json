@@ -1,0 +1,7 @@
+{
+  "url": "http://127.0.0.1:19090/api/v1/query_range?query=histogram_quantile%280.95%2C+sum+by+%28le%2C+service%2C+stage%29+%28rate%28devops_stage_duration_seconds_bucket%7Bjob%3D%22devops-business%22%7D%5B1m%5D%29%29%29&start=1796106319.441048&end=1796108119.441048&step=30",
+  "status": 200,
+  "content_type": "application/json",
+  "sha256": "5270461ec81028d05a5dc2cd726f822921a8aacd21927e829d8895b3d662f0cc",
+  "bytes": 63
+}

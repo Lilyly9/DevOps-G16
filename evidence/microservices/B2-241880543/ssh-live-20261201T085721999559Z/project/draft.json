@@ -1,0 +1,89 @@
+{
+  "name": "draft",
+  "commit": "1b1b0c4712e67e38c703ef6e310776e0c4ce4cb9",
+  "job_id": "job-b3caf2fc2bba444e8430b12400114f90",
+  "trace_id": "trace-b8470e90ea8f4ba4994d5372fa2d455a",
+  "status": "SUCCEEDED",
+  "data": {
+    "status": "SUCCEEDED",
+    "result": {
+      "status": "SUCCEEDED",
+      "detector": "DRAFT_TEACHING_REPLAY",
+      "trace_id": "e6-b-13660640b76649059a32138b816776a6",
+      "candidate_source": "Manual model response replay; no model/API call in this command",
+      "candidate_sha256": "10d31438d296566851fda8fa45be9a6baf1ad0e5099bea3bd616316fe73b79db",
+      "attempts": [
+        {
+          "iteration": 1,
+          "tag": "e6-draft-replay:13660640b76649059a32138b816776a6-1",
+          "command": [
+            "docker",
+            "build",
+            "--progress=plain",
+            "-f",
+            "/course/work/b2-observability-job-20261201T085726825470Z/draft-build/iter-01/Dockerfile",
+            "-t",
+            "e6-draft-replay:13660640b76649059a32138b816776a6-1",
+            "/course/work/b2-observability-job-20261201T085726825470Z/draft-build/project"
+          ],
+          "build_exit_code": 1,
+          "failure_class": "MISSING_MAKE"
+        },
+        {
+          "iteration": 2,
+          "tag": "e6-draft-replay:13660640b76649059a32138b816776a6-2",
+          "command": [
+            "docker",
+            "build",
+            "--progress=plain",
+            "-f",
+            "/course/work/b2-observability-job-20261201T085726825470Z/draft-build/iter-02/Dockerfile",
+            "-t",
+            "e6-draft-replay:13660640b76649059a32138b816776a6-2",
+            "/course/work/b2-observability-job-20261201T085726825470Z/draft-build/project"
+          ],
+          "build_exit_code": 0,
+          "image_id": "sha256:5d7239cde04ebfd3c6f4f045f204670c5251557f9cbb76d5c52b0767134c398c"
+        }
+      ],
+      "input_sha256": {
+        ".dockerignore": "b62cb46a052729bfd832eecf492950a74b992029a2ad8637cd4868cda250388e",
+        ".gitignore": "58d1112c71ba229bbc8f48379e03a9182fa2cdb6ace7bb0de2cb9467c87cfa9d",
+        "Dockerfile.broken": "5ab0d192b26a35b1b726e2fc4869f69fbd574b33400a0a370b7dc7b80540f0e0",
+        "Makefile": "84338a60d7e24c69a997faa64b12c86567318e4a38a4d32b8077a076e082cf29",
+        "README.md": "8dc4534f0840c54d3fee8e80919cc4fc0fac775dd1c1a04acecf67873c97e907",
+        "candidate.Dockerfile": "10d31438d296566851fda8fa45be9a6baf1ad0e5099bea3bd616316fe73b79db",
+        "defaults.h": "e4ebc76d73526e7aa9d10b7d64031e2d1a72b847f0b63565fd23fd67f5db6a93",
+        "e12-profile.json": "b7d37051c32c3ddb7d5fc6d4f740290bfc3782d4768cbb19856211db4330ec07",
+        "estimate.c": "d4d7d905d36f981088920867e11cf56977993df6d409b9e91f6575d288c39bcb",
+        "estimate.h": "4da25ca715130882e710c767bb742b863ed97f0de93db64a89fe41fd6403f03f",
+        "eta_cli.c": "0be419319c82e26e991a48ec12f71593b3c66b43c6c32b6072170e9f0521d375",
+        "tests/smoke.sh": "709720012fc699c9fc981e3a12c36075f161427f45941c997840816611b5d28a"
+      },
+      "verification": {
+        "command": [
+          "docker",
+          "run",
+          "--rm",
+          "--network",
+          "none",
+          "--cpus",
+          "1",
+          "--memory",
+          "128m",
+          "--pids-limit",
+          "64",
+          "--cidfile",
+          "/course/work/b2-observability-job-20261201T085726825470Z/draft-build/verify-container-id.txt",
+          "sha256:5d7239cde04ebfd3c6f4f045f204670c5251557f9cbb76d5c52b0767134c398c"
+        ],
+        "exit_code": 0,
+        "expected_output": "eta_seconds=13",
+        "actual_output": "eta_seconds=13\n",
+        "output_matches": true
+      },
+      "elapsed_ms": 2196
+    },
+    "artifact": "/course/work/b2-observability-job-20261201T085726825470Z/draft-build/result.json"
+  }
+}

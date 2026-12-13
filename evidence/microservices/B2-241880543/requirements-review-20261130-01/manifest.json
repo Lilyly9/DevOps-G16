@@ -1,0 +1,78 @@
+{
+  "created_utc": "2026-11-30T08:18:54.666371+00:00",
+  "teacher_requirements": {
+    "library_file_id": "libfile_91387fc76a48819185646931141893cc",
+    "name": "DevOps课程期末项目报告与汇报要求_2026秋.pdf",
+    "pages": 4,
+    "text_read": "complete"
+  },
+  "b16_assignment": {
+    "library_file_id": "libfile_6830fdd4212c8191a5065c493b5e31ee",
+    "name": "FINAL_TASKS_B16.md",
+    "text_read": "complete"
+  },
+  "teacher_lab": {
+    "library_file_id": "libfile_f79c4bd8b2008191afc1fd7d738547c0",
+    "name": "Microservice_Lab.zip",
+    "size_bytes": 722886,
+    "local_materialization": "FAILED: download failed: network",
+    "archive_contents_read": false,
+    "native_read": "No readable content was found in this file for the requested mode."
+  },
+  "change_scope": "documentation, scope checklist and B2 report section only; no behavioral code changes",
+  "unchanged_implementation_files": [
+    "labs/e11e12/observability.py",
+    "labs/e13e14/service.py",
+    "labs/e13e14/orchestrate.py",
+    "labs/e13e14/test_observability_241880543.py",
+    "scripts/collect_observability.py",
+    "scripts/verify_observability.py",
+    ".github/workflows/b2-mdfixer.yml",
+    "monitoring/.env.example",
+    "monitoring/compose.observability.yaml",
+    "monitoring/prometheus.yml",
+    "monitoring/grafana/dashboards/b16-observability.json",
+    "monitoring/grafana/provisioning/dashboards/b16.yml",
+    "monitoring/grafana/provisioning/datasources/prometheus.yml"
+  ],
+  "previous_test_evidence": "evidence/microservices/B2-241880543/local-20261130-01/manifest.json",
+  "tests_rerun": false,
+  "previous_passed": 47,
+  "previous_linux_skipped": 1,
+  "document_links": "passed",
+  "diff_check_exit_code": 0,
+  "source_files_sha256": {
+    ".github/workflows/b2-mdfixer.yml": "902e36f57793a23b0a8abacfe34730dc93001ea7c7a34c89ed3a81a8e2c30e52",
+    "docs/students/241880543/final/ADR.md": "e32eda78407f1857a5149284ba6acd7e2fc7daa1b7b9e76ca7cf24cf5bcbbc85",
+    "docs/students/241880543/final/index.md": "748af5a3b0ed1f11e644934e85f42775ee045f14990179186e1c20c1c1bda0bf",
+    "docs/students/241880543/final/PR_BODY.md": "ce7105abdc21e6756e2d8f041f1b4f02a96da665167f2c3b327e91aecc44e021",
+    "docs/students/241880543/final/REPORT_SECTION_B2.md": "0d9239f00a5a99714219cdd4161433df183b79b01b28ae81818d9404cf3dc57f",
+    "docs/students/241880543/final/SCOPE_AND_CHECKLIST.md": "cabf5ffcc2e58e8359a98017b5fa787f331d0df4f96bcea760f82219edc0be23",
+    "labs/e11e12/observability.py": "619f897bb967a786ee03f3d3eaa2915948f91ae79dd868d733a9c692a68e5836",
+    "labs/e13e14/orchestrate.py": "525fc785ece83ee5001f4ffae43c082f7dae9f1498a6872615023d5a2c2fe8a3",
+    "labs/e13e14/service.py": "f6f63f77f101d678049f05c1f02aa2b0e4a39a6308961102363624312bce116f",
+    "labs/e13e14/test_observability_241880543.py": "d886344b76212af50a156491fc4e1767a9a3f4cb85d6bf737df89d4670c66661",
+    "monitoring/.env.example": "5f404717bd616504d1c45fa73bde9936849c41af2d5357b52c5bc84cfeb97210",
+    "monitoring/compose.observability.yaml": "2aada24922c59b94a0ded8e160271105501f7bc33bb964b38058202ec4da0532",
+    "monitoring/grafana/dashboards/b16-observability.json": "aee7f1927ddb74dfed4d35d035dcc83aaf1ca29cedadda2dd7731188fbf11ad7",
+    "monitoring/grafana/provisioning/dashboards/b16.yml": "f7e69bae1dfda4240d04f576ea5a559a4d741a5a8234cfca455505772857fc8a",
+    "monitoring/grafana/provisioning/datasources/prometheus.yml": "d9579f5402379595d463ef033ea2276115f453ac98cf2f48be7797a755159fb7",
+    "monitoring/prometheus.yml": "360463a846835cde00b693e2d445f3f51b73d550b9fcf29ca3f442e35db3d0af",
+    "monitoring/README.md": "672afe3b285bc3c073f83491a5297ab42c89f38a5adf2b6089cf3afe61ad4a63",
+    "scripts/collect_observability.py": "4e41a6982ba60b493996d286af456abdbf955cebe3c2671112158e03105c46a8",
+    "scripts/verify_observability.py": "ee334356c9021540706816a9fa6e36d9e9990733a694b260f371ff40c924c53e"
+  },
+  "bundle": {
+    "name": "B2-observability-source.zip",
+    "sha256": "75747f6b114b57c406240b235222d2b8ab25ae718e527edf6860664a39c26fdb",
+    "bytes": 39754,
+    "crc_passed": true
+  },
+  "pending": [
+    "local ZIP or extracted course package path",
+    "cloud SSH entry",
+    "course-script adaptation and live monitoring evidence",
+    "actual PR/CI"
+  ],
+  "cloud_acceptance_passed": false
+}

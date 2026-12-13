@@ -1,0 +1,32 @@
+{
+  "scope": "Pending B2 sources/documents/raw text evidence, excluding binary artifacts",
+  "scanned": 518,
+  "hits": [],
+  "errors": [],
+  "new_document_missing_links": [],
+  "diff_check": {
+    "argv": [
+      "git",
+      "-c",
+      "core.whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol",
+      "diff",
+      "--check",
+      "--",
+      ".",
+      ":(exclude)Microservice_Lab/**",
+      ":(exclude)evidence/**",
+      ":(exclude)docs/students/241880543/e13-e14/evidence/**"
+    ],
+    "exit_code": 0
+  },
+  "scanner_sha256": {
+    "A-buildchecker": "ea1530911f34b270d244e86362445883642a6b7c639c7bd117e6f220a9622126",
+    "B-draft": "2d1d8ac0fb06bbae6efa5653d35b44c79101e8fd5e6a699d1090df95753ed780"
+  },
+  "scanner_regression_observation": {
+    "command": "python -m unittest discover -s e5/A-buildchecker/tests/tooling -p test_secret*.py -v",
+    "exit_code": 0,
+    "tests": 5,
+    "provenance": "Observed tool result in this session; raw stdout was not redirected to this file"
+  }
+}

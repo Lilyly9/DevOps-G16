@@ -1,0 +1,40 @@
+{
+  "recorded_at_utc": "2026-12-01T06:53:22.500272+00:00",
+  "checks": {
+    "final-e14-contracts": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "labs/e13e14",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "tests_run": 60,
+      "skipped": 1
+    },
+    "final-ssh-launcher-check": {
+      "argv": [
+        "D:\\Tools\\Software\\python\\python.exe",
+        "scripts/collect_b2_ssh.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "tests_run": 0,
+      "skipped": 0
+    }
+  },
+  "source_sha256": {
+    "scripts/collect_b2_ssh.py": "af7e9480704f282d97b6767a5eb49def92be5cae12dec4d206db1a4b28e199c3",
+    "scripts/b2_ssh_worker.py": "3a292fc3b26c63144c24055bc90f3c8cce1303961f1ffe61296152f97aedaa57",
+    "labs/e13e14/test_ssh_collection_241880543.py": "29a7d08d1f5510fbfbb510cc6a51ba7dff6a570075099b3d139aa58f1f06f0ae"
+  },
+  "test_scope": "Offline consumer tests with synthetic responses; real SSH and cloud remain unverified by the agent",
+  "new_ssh_tests": 7,
+  "cloud_acceptance_passed": false,
+  "checks_passed": true
+}

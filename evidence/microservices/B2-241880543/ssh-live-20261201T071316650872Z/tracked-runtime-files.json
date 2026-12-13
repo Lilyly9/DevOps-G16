@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "git",
+    "-C",
+    "/root/241880555/DevOps-G16",
+    "ls-tree",
+    "-r",
+    "--name-only",
+    "HEAD",
+    "--",
+    "labs/e13e14",
+    "docs/students/241880555"
+  ],
+  "exit_code": 0
+}

@@ -1,0 +1,6 @@
+# TYPE lab_jobs_total counter
+lab_jobs_total{role="draft",result="SUCCEEDED"} 1
+lab_jobs_total{role="draft",result="TIMED_OUT"} 2
+# TYPE lab_job_duration_seconds summary
+lab_job_duration_seconds_count{role="draft"} 3
+lab_job_duration_seconds_sum{role="draft"} 1204.401940

@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "docker",
+    "logs",
+    "--timestamps",
+    "--since",
+    "48h",
+    "--tail",
+    "50000",
+    "be2d51cb5f4a88b2ceed3e83a358d6ed584aa6544ed3fe9f536ffb83d0cbba17"
+  ],
+  "exit_code": 0
+}

@@ -1,0 +1,126 @@
+{
+  "started_at": "2026-12-01T08:57:26.225090+00:00",
+  "status": "DEPLOYED_AND_VERIFIED",
+  "original_b1_files_changed": false,
+  "acceptance_passed": false,
+  "source_successful_run": "/root/241880555/DevOps-G16/work/e14-real-pair-b1-01",
+  "request": {
+    "repo": "/course/data/e13-pair-b1/repo",
+    "candidate": "/course/data/e13-pair-b1/candidate.Dockerfile",
+    "base": "adf19dc421c99eb44f9be2d2fcc8f2addbd89318",
+    "target": "1b1b0c4712e67e38c703ef6e310776e0c4ce4cb9",
+    "expected_output": "eta_seconds=13",
+    "build_timeout": 600,
+    "profile": true
+  },
+  "project_context": {
+    "input_kind": "DECLARED_PROJECT_PROFILE",
+    "profile_source": "git:1b1b0c4712e67e38c703ef6e310776e0c4ce4cb9:e12-profile.json",
+    "profile_filename": "e12-profile.json",
+    "profile_sha256": "b7d37051c32c3ddb7d5fc6d4f740290bfc3782d4768cbb19856211db4330ec07",
+    "profile_flag_added": true
+  },
+  "business_entry_already_active": true,
+  "installed_sha256": {
+    "labs/e11e12/observability.py": "619f897bb967a786ee03f3d3eaa2915948f91ae79dd868d733a9c692a68e5836",
+    "labs/e13e14/b2_service.py": "fc8813ce1ce9aef88e5437198160deaba747c4b888ef3662485125c985fff29c",
+    "labs/e13e14/compose.b2-observability.yaml": "158ed4832528f23986c295b3cda0e8871db202221cfb0165be4bc3eb0d2df2e3",
+    "labs/e13e14/b2_verify_project.py": "2260b2cc36fb1ad80f1b8a0157b7abe336a47b6a03fa1c9debf154048fc3d138"
+  },
+  "original_image_id": "sha256:f22141ff5d9ca00fbb691e4df240090f1f1673200b54c8bb12d0227ca392205e",
+  "verification_runner_image": "sha256:f22141ff5d9ca00fbb691e4df240090f1f1673200b54c8bb12d0227ca392205e",
+  "deployment_directory": "/root/241880555/DevOps-G16/work/b2-observability-deploy-20261201T085726825470Z",
+  "verification_directory": "/root/241880555/DevOps-G16/work/b2-observability-job-20261201T085726825470Z",
+  "container_switch": {
+    "draft": {
+      "before_id": "9e8e03b47218234f9aa7808f416556bf78154cc62d2953696dc414546b7c4ebe",
+      "after_id": "9e8e03b47218234f9aa7808f416556bf78154cc62d2953696dc414546b7c4ebe",
+      "image_id": "sha256:f22141ff5d9ca00fbb691e4df240090f1f1673200b54c8bb12d0227ca392205e",
+      "command": [
+        "python3",
+        "-B",
+        "labs/e13e14/b2_service.py"
+      ]
+    },
+    "buildchecker": {
+      "before_id": "b01e3e66804a19f04923c38412ec2c13c9c1c9370281fe2bb297b98e5ee662b7",
+      "after_id": "b01e3e66804a19f04923c38412ec2c13c9c1c9370281fe2bb297b98e5ee662b7",
+      "image_id": "sha256:f22141ff5d9ca00fbb691e4df240090f1f1673200b54c8bb12d0227ca392205e",
+      "command": [
+        "python3",
+        "-B",
+        "labs/e13e14/b2_service.py"
+      ]
+    },
+    "echecker": {
+      "before_id": "3365ed6b87f5b5644c42a3c1da224484847553b83033fea7455ef7049f72d73e",
+      "after_id": "3365ed6b87f5b5644c42a3c1da224484847553b83033fea7455ef7049f72d73e",
+      "image_id": "sha256:f22141ff5d9ca00fbb691e4df240090f1f1673200b54c8bb12d0227ca392205e",
+      "command": [
+        "python3",
+        "-B",
+        "labs/e13e14/b2_service.py"
+      ]
+    },
+    "mdfixer": {
+      "before_id": "be2d51cb5f4a88b2ceed3e83a358d6ed584aa6544ed3fe9f536ffb83d0cbba17",
+      "after_id": "be2d51cb5f4a88b2ceed3e83a358d6ed584aa6544ed3fe9f536ffb83d0cbba17",
+      "image_id": "sha256:f22141ff5d9ca00fbb691e4df240090f1f1673200b54c8bb12d0227ca392205e",
+      "command": [
+        "python3",
+        "-B",
+        "labs/e13e14/b2_service.py"
+      ]
+    }
+  },
+  "dashboard": {
+    "status": "ALREADY_PRESENT",
+    "uid": "b16-b2-241880543"
+  },
+  "project_review": {
+    "job_id": "job-b3caf2fc2bba444e8430b12400114f90",
+    "trace_id": "trace-b8470e90ea8f4ba4994d5372fa2d455a",
+    "target_commit": "1b1b0c4712e67e38c703ef6e310776e0c4ce4cb9",
+    "patch_sha256": "02c5087bea9a505a77f83a2fd7955419db8c0a9aa193337a9f26aaa79a8795f0",
+    "validation": {
+      "accepted": true,
+      "checks": {
+        "patch_applies": true,
+        "build": true,
+        "project_make_test": true,
+        "test": true,
+        "header_change": true,
+        "no_missing": true
+      },
+      "error": null,
+      "source_unchanged": false,
+      "rollback": false,
+      "source_sha256_before": "84338a60d7e24c69a997faa64b12c86567318e4a38a4d32b8077a076e082cf29",
+      "source_sha256_after": "1d59da25d908c93b3b1afd85bd8aeeeb8f3d00cdb65895f6807f7fabf64b3869",
+      "patch_sha256": "02c5087bea9a505a77f83a2fd7955419db8c0a9aa193337a9f26aaa79a8795f0",
+      "outputs": {
+        "expected": "eta_seconds=13",
+        "actual": "eta_seconds=13",
+        "expected_after_header_change": "eta_seconds=20",
+        "actual_after_header_change": "eta_seconds=20"
+      }
+    },
+    "remaining_missing": 0,
+    "draft_image_handoff": "not independently established by this E14 observability verification"
+  },
+  "negative_probe": {
+    "job_id": "job-53020bcff3104746ae86badc88fd98ac",
+    "trace_id": "trace-9ec624e68dfc45e79cbaa797dd9e3138",
+    "http_status": 422,
+    "response": {
+      "status": "FAILED",
+      "role": "mdfixer",
+      "error_code": "REPORT_IDENTITY_MISMATCH",
+      "error": "Report identity mismatch"
+    },
+    "makefile_unchanged": true,
+    "output_created": false,
+    "scope": "MDFixer report identity rejection, not the B3 service-stop fault experiment"
+  },
+  "finished_at": "2026-12-01T08:57:37.803912+00:00"
+}

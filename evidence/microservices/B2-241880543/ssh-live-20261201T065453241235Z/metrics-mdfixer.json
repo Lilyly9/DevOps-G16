@@ -1,0 +1,7 @@
+{
+  "url": "http://127.0.0.1:18084/metrics",
+  "status": 200,
+  "content_type": "text/plain; version=0.0.4; charset=utf-8",
+  "sha256": "838872949d610d8ebcc415be3e864bd6a875f9155ed454377f1d16966a3d53ee",
+  "bytes": 225
+}

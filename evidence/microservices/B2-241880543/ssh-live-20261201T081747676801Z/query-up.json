@@ -1,0 +1,7 @@
+{
+  "url": "http://127.0.0.1:19090/api/v1/query?query=up%7Bjob%3D~%22e14-buildchecker%7Ce14-draft%7Ce14-echecker%7Ce14-mdfixer%22%7D",
+  "status": 200,
+  "content_type": "application/json",
+  "sha256": "72774f83f7344a9cc0eae3bc5fd711a2135ff01e403cdcf9e4e2004ca228982a",
+  "bytes": 486
+}

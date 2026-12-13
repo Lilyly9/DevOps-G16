@@ -15,6 +15,7 @@
 | E6 | [自动检测 / 构建验证、状态与报告](e6/README.md) |
 | E7 | [测试、CI 与合并门禁](e7/README.md) |
 | E13-E14 | [交叉测试、质量门禁与候选发布任务分工](E13-14_TASKS.md) |
+| 期末 B2 | [教师实验包](Microservice_Lab/README.md)；[B16/B2接入](Microservice_Lab/docs/04_B16_B2接入.md)；[可观测性与规范](monitoring/README.md)；[个人交付及证据](docs/students/241880543/final/index.md) |
 
 E5–E7 共用一份代码：A 轨道在 `e5/A-buildchecker/`，B 轨道在 `e5/B-draft/`；E6、E7 目录仅存阶段材料。
 

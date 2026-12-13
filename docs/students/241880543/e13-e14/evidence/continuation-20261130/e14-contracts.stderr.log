@@ -1,0 +1,31 @@
+test_changed_inner_artifact_is_rejected (test_handoff.HandoffTests) ... ok
+test_live_a_report_becomes_b_input_with_provenance (test_handoff.HandoffTests) ... ok
+test_other_target_is_rejected (test_handoff.HandoffTests) ... ok
+test_fresh_attempt_after_failure_keeps_previous_evidence_and_new_identity (test_mdfixer_241880543.FourServiceRollbackB2) ... ok
+test_missing_makefile_during_recheck_is_recreated (test_mdfixer_241880543.FourServiceRollbackB2) ... ok
+test_remaining_missing_dependency_restores_remote_candidate (test_mdfixer_241880543.FourServiceRollbackB2) ... ok
+test_remote_http_rejection_keeps_structured_error_and_response_evidence (test_mdfixer_241880543.FourServiceRollbackB2) ... ok
+test_remote_recheck_timeout_restores_remote_candidate (test_mdfixer_241880543.FourServiceRollbackB2) ... ok
+test_remote_repair_failure_restores_before_recheck (test_mdfixer_241880543.FourServiceRollbackB2) ... ok
+test_success_keeps_patch_and_five_stage_artifacts (test_mdfixer_241880543.FourServiceRollbackB2) ... ok
+test_http_handler_preserves_mdfixer_error_code_and_task_identity (test_mdfixer_241880543.ReportAdmissionB2) ... Traceback (most recent call last):
+  File "D:\LearningResources\大三上\DevOps\Project\DevOps-G16\labs\e13e14\service.py", line 145, in do_POST
+    result = run(data)
+  File "D:\LearningResources\大三上\DevOps\Project\DevOps-G16\labs\e13e14\service.py", line 101, in run
+    current = repair_input(envelope, data['target_commit'], 'incremental-check')
+  File "D:\LearningResources\大三上\DevOps\Project\DevOps-G16\labs\e11e12\pipeline.py", line 46, in repair_input
+    raise Failure('STALE_REPORT', 'Report data belongs to another commit')
+pipeline.Failure: Report data belongs to another commit
+127.0.0.1 - - [30/Nov/2026 15:45:43] "POST /v1/run HTTP/1.1" 422 -
+ok
+test_invalid_envelope_and_data_are_schema_errors (test_mdfixer_241880543.ReportAdmissionB2) ... ok
+test_outer_and_inner_stale_reports_are_rejected_before_output_creation (test_mdfixer_241880543.ReportAdmissionB2) ... ok
+test_tampered_report_is_rejected_with_transfer_error (test_mdfixer_241880543.ReportAdmissionB2) ... ok
+test_wrong_job_and_trace_cannot_consume_other_task_reports (test_mdfixer_241880543.ReportAdmissionB2) ... ok
+test_project_path_cannot_escape_snapshot (test_profile_241880543.RealProjectSnapshots) ... ok
+test_real_profile_preserves_source_and_snapshot_identity (test_profile_241880543.RealProjectSnapshots) ... skipped 'Git snapshot integration requires the Linux course host'
+
+----------------------------------------------------------------------
+Ran 17 tests in 23.725s
+
+OK (skipped=1)

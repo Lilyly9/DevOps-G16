@@ -1,0 +1,7 @@
+{
+  "origin": "actual B1 server source collected over SSH",
+  "source_commit": "74743a2e8f25a478f93ac27c47e7f9b13072206c",
+  "source_path": "labs/e13e14/service.py",
+  "sha256": "d70bceb5b78e7652a8d204dc922c9f09321495bab4351480126fc7fae40b30b7",
+  "purpose": "test compatibility against the exact existing handler without importing its real backend implementations"
+}

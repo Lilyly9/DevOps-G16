@@ -1,0 +1,7 @@
+{
+  "url": "http://127.0.0.1:19090/api/v1/query_range?query=sum+by+%28service%2C+result%29+%28devops_task_failures_total%7Bjob%3D%22devops-business%22%7D%29&start=1796106319.441048&end=1796108119.441048&step=30",
+  "status": 200,
+  "content_type": "application/json",
+  "sha256": "5270461ec81028d05a5dc2cd726f822921a8aacd21927e829d8895b3d662f0cc",
+  "bytes": 63
+}

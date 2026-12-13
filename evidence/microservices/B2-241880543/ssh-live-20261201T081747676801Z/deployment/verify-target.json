@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "git",
+    "-C",
+    "/root/241880555/DevOps-G16/data/e13-pair-b1/repo",
+    "cat-file",
+    "-e",
+    "1b1b0c4712e67e38c703ef6e310776e0c4ce4cb9^{commit}"
+  ],
+  "exit_code": 0
+}

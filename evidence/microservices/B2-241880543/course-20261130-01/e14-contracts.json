@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "D:\\Tools\\Software\\python\\python.exe",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "labs/e13e14",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "exit_code": 0,
+  "tests_run": 40,
+  "skipped": 1,
+  "passed": true
+}

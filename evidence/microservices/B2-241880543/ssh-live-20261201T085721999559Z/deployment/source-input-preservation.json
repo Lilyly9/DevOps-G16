@@ -1,0 +1,13 @@
+{
+  "before": {
+    "head": "1b1b0c4712e67e38c703ef6e310776e0c4ce4cb9",
+    "status": "",
+    "candidate_sha256": "10d31438d296566851fda8fa45be9a6baf1ad0e5099bea3bd616316fe73b79db"
+  },
+  "after": {
+    "head": "1b1b0c4712e67e38c703ef6e310776e0c4ce4cb9",
+    "status": "",
+    "candidate_sha256": "10d31438d296566851fda8fa45be9a6baf1ad0e5099bea3bd616316fe73b79db"
+  },
+  "unchanged": true
+}

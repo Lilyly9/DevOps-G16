@@ -1,0 +1,5 @@
+# TYPE lab_jobs_total counter
+lab_jobs_total{role="mdfixer",result="SUCCEEDED"} 1
+# TYPE lab_job_duration_seconds summary
+lab_job_duration_seconds_count{role="mdfixer"} 1
+lab_job_duration_seconds_sum{role="mdfixer"} 1.159862

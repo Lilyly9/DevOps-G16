@@ -1,0 +1,16 @@
+{
+  "implementation_hashes": 6,
+  "archive_hashes_and_crc": 2,
+  "python_syntax": "passed",
+  "workflow_yaml": "passed; remote execution not performed",
+  "local_document_links": "passed",
+  "final_diff_check_exit_code": 0,
+  "review_cli_help_exit_code": 0,
+  "tests": {
+    "e14_passed": 16,
+    "e14_linux_skipped": 1,
+    "e12_rollback_passed": 10,
+    "e12_admission_passed": 10
+  },
+  "publication": "not committed, pushed or remotely checked"
+}

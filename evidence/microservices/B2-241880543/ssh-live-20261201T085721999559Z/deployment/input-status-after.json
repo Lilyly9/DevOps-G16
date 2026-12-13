@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "git",
+    "--no-optional-locks",
+    "-C",
+    "/root/241880555/DevOps-G16/data/e13-pair-b1/repo",
+    "status",
+    "--porcelain"
+  ],
+  "exit_code": 0
+}

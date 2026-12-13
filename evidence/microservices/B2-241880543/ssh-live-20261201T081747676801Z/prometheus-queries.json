@@ -1,0 +1,6 @@
+{
+  "up": "up{job=~\"e14-buildchecker|e14-draft|e14-echecker|e14-mdfixer\"}",
+  "task-results": "sum by (service, result) (devops_tasks_total{job=~\"e14-buildchecker|e14-draft|e14-echecker|e14-mdfixer\"})",
+  "failures": "sum by (service, result) (devops_task_failures_total{job=~\"e14-buildchecker|e14-draft|e14-echecker|e14-mdfixer\"})",
+  "stage-p95": "histogram_quantile(0.95, sum by (le, service, stage) (rate(devops_stage_duration_seconds_bucket{job=~\"e14-buildchecker|e14-draft|e14-echecker|e14-mdfixer\"}[1m])))"
+}

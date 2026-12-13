@@ -1,0 +1,119 @@
+{
+  "grafana": {
+    "id": "8184c0e85db8be9414d3bc2edba77c1248e4701bd2f278da3c96616342b4b9bc",
+    "image_id": "sha256:488984b716c0862639f91a698adbe2862677a5a07bad42da5f03f3030883b205",
+    "image": "grafana/grafana:13.3.0",
+    "name": "/e13e14-grafana-1",
+    "state": "running",
+    "health": null,
+    "started_at": "2026-11-30T05:37:56.72069227Z",
+    "mounts": [
+      {
+        "Source": "/var/lib/docker/volumes/e13e14_grafana-data/_data",
+        "Destination": "/var/lib/grafana",
+        "RW": true
+      },
+      {
+        "Source": "/root/241880555/DevOps-G16/labs/e13e14/monitoring/grafana/provisioning",
+        "Destination": "/etc/grafana/provisioning",
+        "RW": false
+      }
+    ],
+    "compose_files": "/root/241880555/DevOps-G16/labs/e13e14/compose.yaml"
+  },
+  "prometheus": {
+    "id": "89b4272989b40d0cc78fceb006f6c6dde5f68364a86b61a1e11a303b3c9cf0fb",
+    "image_id": "sha256:38c3b05c3bc744ff1b0b7b4eb82196026442845e62a1e2073795565da506d7a2",
+    "image": "prom/prometheus:v3.5.1",
+    "name": "/e13e14-prometheus-1",
+    "state": "running",
+    "health": null,
+    "started_at": "2026-11-30T05:37:56.578660484Z",
+    "mounts": [
+      {
+        "Source": "/root/241880555/DevOps-G16/labs/e13e14/monitoring/prometheus.yml",
+        "Destination": "/etc/prometheus/prometheus.yml",
+        "RW": false
+      },
+      {
+        "Source": "/var/lib/docker/volumes/e13e14_prometheus-data/_data",
+        "Destination": "/prometheus",
+        "RW": true
+      }
+    ],
+    "compose_files": "/root/241880555/DevOps-G16/labs/e13e14/compose.yaml"
+  },
+  "mdfixer": {
+    "id": "2c12feec30817c748f6da480f73d03653946e7927b6a880fd59195e2ab46f4a9",
+    "image_id": "sha256:f22141ff5d9ca00fbb691e4df240090f1f1673200b54c8bb12d0227ca392205e",
+    "image": "course-e11e12:241880555",
+    "name": "/e13e14-mdfixer-1",
+    "state": "running",
+    "health": "healthy",
+    "started_at": "2026-11-30T05:37:50.963558899Z",
+    "mounts": [
+      {
+        "Source": "/root/241880555/DevOps-G16",
+        "Destination": "/course",
+        "RW": true
+      }
+    ],
+    "compose_files": "/root/241880555/DevOps-G16/labs/e13e14/compose.yaml"
+  },
+  "echecker": {
+    "id": "9a2e09a848076ccf0158746cbd8b8c0de41eb659dc3a29a82818a152a8a75e31",
+    "image_id": "sha256:f22141ff5d9ca00fbb691e4df240090f1f1673200b54c8bb12d0227ca392205e",
+    "image": "course-e11e12:241880555",
+    "name": "/e13e14-echecker-1",
+    "state": "running",
+    "health": "healthy",
+    "started_at": "2026-11-30T05:37:45.34407337Z",
+    "mounts": [
+      {
+        "Source": "/root/241880555/DevOps-G16",
+        "Destination": "/course",
+        "RW": true
+      }
+    ],
+    "compose_files": "/root/241880555/DevOps-G16/labs/e13e14/compose.yaml"
+  },
+  "buildchecker": {
+    "id": "07078389d20176678f54f22cce9acc11d970825b07f1358487bd2abfd247a11c",
+    "image_id": "sha256:f22141ff5d9ca00fbb691e4df240090f1f1673200b54c8bb12d0227ca392205e",
+    "image": "course-e11e12:241880555",
+    "name": "/e13e14-buildchecker-1",
+    "state": "running",
+    "health": "healthy",
+    "started_at": "2026-11-30T05:37:39.742023828Z",
+    "mounts": [
+      {
+        "Source": "/root/241880555/DevOps-G16",
+        "Destination": "/course",
+        "RW": true
+      }
+    ],
+    "compose_files": "/root/241880555/DevOps-G16/labs/e13e14/compose.yaml"
+  },
+  "draft": {
+    "id": "3212dbaee0dbf1b8f465726e9c61459e60c782a8e63e11dccf6bdb4bc692a77e",
+    "image_id": "sha256:f22141ff5d9ca00fbb691e4df240090f1f1673200b54c8bb12d0227ca392205e",
+    "image": "course-e11e12:241880555",
+    "name": "/e13e14-draft-1",
+    "state": "running",
+    "health": "healthy",
+    "started_at": "2026-11-30T05:37:34.092492149Z",
+    "mounts": [
+      {
+        "Source": "/var/run/docker.sock",
+        "Destination": "/var/run/docker.sock",
+        "RW": true
+      },
+      {
+        "Source": "/root/241880555/DevOps-G16",
+        "Destination": "/course",
+        "RW": true
+      }
+    ],
+    "compose_files": "/root/241880555/DevOps-G16/labs/e13e14/compose.yaml"
+  }
+}

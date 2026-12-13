@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "docker",
+    "ps",
+    "--filter",
+    "label=com.docker.compose.project=e13e14",
+    "--format",
+    "{{.ID}}"
+  ],
+  "exit_code": 0
+}
