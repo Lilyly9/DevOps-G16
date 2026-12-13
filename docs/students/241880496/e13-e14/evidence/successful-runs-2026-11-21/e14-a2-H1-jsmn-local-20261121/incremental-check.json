@@ -1,0 +1,19 @@
+{
+  "name": "incremental-check",
+  "commit": "948a1d30cd758d32d45a50f788e5a95fb1d89c69",
+  "job_id": "job-9031e40cbcff42f1a5415e1b8eb4efa9",
+  "trace_id": "trace-47090f511ec44967ad6c2fc64f088581",
+  "status": "SUCCEEDED",
+  "data": {
+    "status": "SUCCEEDED",
+    "report": "/course/work/e14-a2-H1-jsmn-local-20261121/incremental/incremental-check.json",
+    "sha256": "b64a6f02a8e284f43c4b3fe1b802a74ae3c257174c4eb09bd2b6bde48795aa55",
+    "findings": [
+      {
+        "type": "MISSING",
+        "target": "helper.o",
+        "dependency": "extra.h"
+      }
+    ]
+  }
+}

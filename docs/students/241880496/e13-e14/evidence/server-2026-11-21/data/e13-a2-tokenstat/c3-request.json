@@ -1,0 +1,10 @@
+{
+  "mode": "e11-b",
+  "repo": "/course/data/e13-a2-tokenstat/repo",
+  "project_path": "projects/tokenstat",
+  "base": "74fd1f2a86ea4e345245e41011f300aa94ae56c1",
+  "target": "7fabf45ec98fb1b7ffe101b3621272b93f0be4d5",
+  "candidate": "/course/data/e13-a2-tokenstat/repo/projects/tokenstat/candidate.Dockerfile",
+  "fixed_report": "/course/data/e13-a2-tokenstat/c3-tampered-report.json",
+  "fixed_report_sha256": "1036c8955fe4bae6664a1bf88879113cc2be48b6d7cd358a0c20b70a505737af"
+}

@@ -1,0 +1,6 @@
+#ifndef SQLITE_HARNESS_QUERY_H
+#define SQLITE_HARNESS_QUERY_H
+
+#define QUERY_SQL "SELECT x FROM t WHERE x > 0"
+
+#endif

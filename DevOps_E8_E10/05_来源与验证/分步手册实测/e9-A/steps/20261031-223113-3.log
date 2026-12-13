@@ -1,0 +1,5 @@
+C1 0fb14cef9460c1d47a8d31bf7b3d5a826d72f7eb
+gcc -O0 -c main.c -o main.o
+gcc main.o helper.o -o app
+
+STEP_EXIT_CODE=0

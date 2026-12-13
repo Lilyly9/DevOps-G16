@@ -1,0 +1,22 @@
+{
+  "status": "SUCCEEDED",
+  "report": "/course/work/e14-a2-fixed-local-lf-20261121/incremental/incremental-check.json",
+  "sha256": "85ef73f7acdceae87a41dedc622850ee5c2fba24bf7dbbc649a61133a5acd459",
+  "findings": [
+    {
+      "type": "MISSING",
+      "target": "main.o",
+      "dependency": "config.h"
+    },
+    {
+      "type": "MISSING",
+      "target": "main.o",
+      "dependency": "extra.h"
+    },
+    {
+      "type": "REDUNDANT",
+      "target": "main.o",
+      "dependency": "unused.h"
+    }
+  ]
+}

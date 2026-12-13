@@ -1,0 +1,232 @@
+{
+  "name": "full-check",
+  "commit": "199580a4b6d1bb449f62bf50784dc6c6d169e10e",
+  "job_id": "job-207b9359db854f218e24d5043f4e0f9b",
+  "trace_id": "trace-08a07b593b98405fb1b7f8801fca0433",
+  "status": "SUCCEEDED",
+  "data": {
+    "base": {
+      "status": "SUCCEEDED",
+      "result": {
+        "status": "SUCCEEDED",
+        "detector": "BUILDCHECKER_TEACHING",
+        "detector_version": "0.2.0-teaching",
+        "trace_id": "e6-03d15c781f7549fab6fae22b5b8d911d",
+        "findings": [
+          {
+            "type": "MISSING",
+            "target": "main.o",
+            "dependency": "config.h",
+            "evidence": [
+              {
+                "source": "system_call",
+                "trace_file": "t.187",
+                "line": 579,
+                "pid": 187,
+                "operation": "openat"
+              },
+              {
+                "source": "system_call",
+                "trace_file": "t.188",
+                "line": 23,
+                "pid": 188,
+                "operation": "openat"
+              }
+            ],
+            "declared_dependencies": [
+              "main.c",
+              "unused.h"
+            ]
+          },
+          {
+            "type": "REDUNDANT",
+            "target": "main.o",
+            "dependency": "unused.h",
+            "evidence": [
+              {
+                "source": "make_database",
+                "artifact": "make-db.txt",
+                "line": 1044,
+                "declaration": "main.o: main.c unused.h"
+              }
+            ],
+            "scope": "Not observed in this recipe job under this build configuration"
+          }
+        ],
+        "scope": "Single Make process; one final output per recipe job; successful read-open observations",
+        "build_command": [
+          "make",
+          "app"
+        ],
+        "clean_command": [
+          "make",
+          "clean"
+        ],
+        "input_sha256": {
+          ".gitignore": "d7bfd39146ded6c9700eb81300e82345464db46cda1e775b8a114a811311bafe",
+          "Dockerfile.broken": "93c5c85d2386f963bbad6bd937c806d5690778e85105e9a97699418fa7645f5d",
+          "Makefile": "9206301c23ce4cb93c3fc1434037e475cf69f53e132dc541f6028d05e30258b2",
+          "config.h": "ac32a92f4af359517c993d6e8583ea2d9b053c2ad171b4c602bc242894bd9696",
+          "e11e12-project.json": "bdade2cdd758de78a4c92731c4f2c1ddc13ae143203414a9f0ff74aa23484439",
+          "extra.h": "5e20ae92639ee989af5638bd0308a6a86e71bdb4345f60b962ba9db7265e4f7c",
+          "helper.c": "90a60f959d215b0b91807c6dd2c94acf6684a9fe26629dc1591e9b2ea773d78c",
+          "main.c": "0da2f94ca7b27cfeae51e4842a4a39f527929b28a82f40b3796d308cc72c1379",
+          "unused.h": "3f7fec0991b34d614462e29b450c76638f07171936a12df337c578c2d1481b37"
+        },
+        "clean_exit_code": 0,
+        "trace_command": [
+          "strace",
+          "-ff",
+          "-s",
+          "4096",
+          "-o",
+          "/course/work/e14-a2-fixed-local-lf-20261121/baseline-full/trace/t",
+          "-e",
+          "trace=%file,%process",
+          "make",
+          "-p",
+          "app"
+        ],
+        "build_exit_code": 0,
+        "observed_targets": [
+          "app",
+          "helper.o",
+          "main.o"
+        ],
+        "artifacts": {
+          "actual_graph": "actual-graph.json",
+          "declared_graph": "declared-graph.json",
+          "processes": "processes.json",
+          "make_database": "make-db.txt",
+          "trace_directory": "trace"
+        },
+        "elapsed_ms": 1973
+      },
+      "artifact": "/course/work/e14-a2-fixed-local-lf-20261121/baseline-full/findings.json"
+    },
+    "target": {
+      "status": "SUCCEEDED",
+      "result": {
+        "status": "SUCCEEDED",
+        "detector": "BUILDCHECKER_TEACHING",
+        "detector_version": "0.2.0-teaching",
+        "trace_id": "e6-05acb37ae21a47ee9090e56a9c1cc419",
+        "findings": [
+          {
+            "type": "MISSING",
+            "target": "main.o",
+            "dependency": "config.h",
+            "evidence": [
+              {
+                "source": "system_call",
+                "trace_file": "t.202",
+                "line": 577,
+                "pid": 202,
+                "operation": "openat"
+              },
+              {
+                "source": "system_call",
+                "trace_file": "t.203",
+                "line": 23,
+                "pid": 203,
+                "operation": "openat"
+              }
+            ],
+            "declared_dependencies": [
+              "main.c",
+              "unused.h"
+            ]
+          },
+          {
+            "type": "MISSING",
+            "target": "main.o",
+            "dependency": "extra.h",
+            "evidence": [
+              {
+                "source": "system_call",
+                "trace_file": "t.202",
+                "line": 101,
+                "pid": 202,
+                "operation": "openat"
+              },
+              {
+                "source": "system_call",
+                "trace_file": "t.203",
+                "line": 23,
+                "pid": 203,
+                "operation": "openat"
+              }
+            ],
+            "declared_dependencies": [
+              "main.c",
+              "unused.h"
+            ]
+          },
+          {
+            "type": "REDUNDANT",
+            "target": "main.o",
+            "dependency": "unused.h",
+            "evidence": [
+              {
+                "source": "make_database",
+                "artifact": "make-db.txt",
+                "line": 1044,
+                "declaration": "main.o: main.c unused.h"
+              }
+            ],
+            "scope": "Not observed in this recipe job under this build configuration"
+          }
+        ],
+        "scope": "Single Make process; one final output per recipe job; successful read-open observations",
+        "build_command": [
+          "make",
+          "app"
+        ],
+        "clean_command": [
+          "make",
+          "clean"
+        ],
+        "input_sha256": {
+          ".gitignore": "d7bfd39146ded6c9700eb81300e82345464db46cda1e775b8a114a811311bafe",
+          "Dockerfile.broken": "93c5c85d2386f963bbad6bd937c806d5690778e85105e9a97699418fa7645f5d",
+          "Makefile": "9206301c23ce4cb93c3fc1434037e475cf69f53e132dc541f6028d05e30258b2",
+          "config.h": "ac32a92f4af359517c993d6e8583ea2d9b053c2ad171b4c602bc242894bd9696",
+          "e11e12-project.json": "bdade2cdd758de78a4c92731c4f2c1ddc13ae143203414a9f0ff74aa23484439",
+          "extra.h": "5e20ae92639ee989af5638bd0308a6a86e71bdb4345f60b962ba9db7265e4f7c",
+          "helper.c": "90a60f959d215b0b91807c6dd2c94acf6684a9fe26629dc1591e9b2ea773d78c",
+          "main.c": "1e2e75d84a5a28f44438792dbb33ce888a09fad6597094d998ebaf34fa784312",
+          "unused.h": "3f7fec0991b34d614462e29b450c76638f07171936a12df337c578c2d1481b37"
+        },
+        "clean_exit_code": 0,
+        "trace_command": [
+          "strace",
+          "-ff",
+          "-s",
+          "4096",
+          "-o",
+          "/course/work/e14-a2-fixed-local-lf-20261121/target-full/trace/t",
+          "-e",
+          "trace=%file,%process",
+          "make",
+          "-p",
+          "app"
+        ],
+        "build_exit_code": 0,
+        "observed_targets": [
+          "app",
+          "helper.o",
+          "main.o"
+        ],
+        "artifacts": {
+          "actual_graph": "actual-graph.json",
+          "declared_graph": "declared-graph.json",
+          "processes": "processes.json",
+          "make_database": "make-db.txt",
+          "trace_directory": "trace"
+        },
+        "elapsed_ms": 1751
+      },
+      "artifact": "/course/work/e14-a2-fixed-local-lf-20261121/target-full/findings.json"
+    }
+  }
+}

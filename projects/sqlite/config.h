@@ -1,0 +1,6 @@
+#ifndef SQLITE_HARNESS_CONFIG_H
+#define SQLITE_HARNESS_CONFIG_H
+
+#define VALUE 1
+
+#endif

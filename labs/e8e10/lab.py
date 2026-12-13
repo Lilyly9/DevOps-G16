@@ -7,7 +7,7 @@ def save(p, data):
     p.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 
 def run(cmd, cwd):
-    p=subprocess.run(cmd,cwd=cwd,text=True,capture_output=True,timeout=30)
+    p=subprocess.run(cmd,cwd=cwd,text=True,capture_output=True,timeout=600)
     if p.returncode: raise ValueError('COMMAND_FAILED '+repr(cmd)+'\n'+p.stdout+p.stderr)
     return p.stdout
 
@@ -59,9 +59,9 @@ def invalidation(key, old):
 def scan(p, old=None, *, targets=None, execute=run):
     mapping = DEFAULT_TARGETS if targets is None else targets
     start=time.perf_counter(); declared,flags=declarations(p, mapping)
-    if flags not in ['-O0','-O1','-O0 -DMODE=1']: raise ValueError('UNSUPPORTED_FLAGS')
+    if flags not in ['-O0','-O1','-O0 -DMODE=1','-O3 -g3','-O3 -g3 -flto']: raise ValueError('UNSUPPORTED_FLAGS')
     # Conservative invalidation: all local preprocessor lines, source set and recipes.
-    files={x.name:x.read_text() for x in sorted(p.glob('*')) if x.suffix in ['.c','.h']}
+    files={x.name:x.read_text(encoding='utf-8') for x in sorted(p.glob('*')) if x.suffix in ['.c','.h']}
     key={'directives':{n:[l for l in t.splitlines() if l.lstrip().startswith('#')] for n,t in files.items()},
          'recipes':[l for l in (p/'Makefile').read_text().splitlines() if l.startswith('\t')],
          'flags':flags,'compiler':execute(['gcc','--version'],p).splitlines()[0]}

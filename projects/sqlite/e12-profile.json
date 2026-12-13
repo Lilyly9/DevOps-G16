@@ -1,0 +1,19 @@
+{
+  "schema_version": "e12-project-1",
+  "targets": {
+    "main.o": "main.c",
+    "helper.o": "helper.c",
+    "sqlite3.o": "sqlite3.c"
+  },
+  "clean_target": "clean",
+  "build_target": "app",
+  "test_target": "test",
+  "program": ["./app"],
+  "expected_output": "value=1 rows=4",
+  "header_change": {
+    "file": "query.h",
+    "before": "#define QUERY_SQL \"SELECT x FROM t WHERE x > 0\"",
+    "after": "#define QUERY_SQL \"SELECT x FROM t WHERE x > 2\"",
+    "expected_output": "value=1 rows=2"
+  }
+}

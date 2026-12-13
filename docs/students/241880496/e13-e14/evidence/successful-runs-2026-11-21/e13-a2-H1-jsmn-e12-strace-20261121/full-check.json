@@ -1,0 +1,88 @@
+{
+  "schema_version": "e11e12-1",
+  "job_id": "job-070b682748c64331afa1d7815439098e",
+  "trace_id": "trace-d39a25f8bae5477d9e80b82ac444d4a3",
+  "kind": "full-check",
+  "commit": "66a6dafcc20cea76bf017923d3db725d78407845",
+  "status": "SUCCEEDED",
+  "data": {
+    "status": "SUCCEEDED",
+    "detector": "BUILDCHECKER_TEACHING",
+    "detector_version": "0.2.0-teaching",
+    "trace_id": "e6-c0e9f98d355d4d8e9e335dcdda47e7ff",
+    "findings": [],
+    "scope": "Single Make process; one final output per recipe job; successful read-open observations",
+    "build_command": [
+      "make",
+      "app"
+    ],
+    "clean_command": [
+      "make",
+      "clean"
+    ],
+    "input_sha256": {
+      ".gitignore": "d7bfd39146ded6c9700eb81300e82345464db46cda1e775b8a114a811311bafe",
+      "Dockerfile.broken": "671d99aa36739f90e971acb45f36f86a0e1f42c02bd1def74fbbd1a764b22154",
+      "LICENSE.upstream": "4675b94a50d2afe811c52785463c854f1156056632cce17cc7133939eac8ed55",
+      "Makefile": "a1454316799ab120853f00410eb2f2bfeb60cc62456783225ca13cf97ecaae93",
+      "UPSTREAM.md": "8a6f420be5af0e8e26322a722f1dbb73f03d7c12e2e9e4b5bc981ee4ee58da4e",
+      "config.h": "ac32a92f4af359517c993d6e8583ea2d9b053c2ad171b4c602bc242894bd9696",
+      "extra.h": "9b7f2ff66b880085fd47117f4d643f71795b991e6d5e8f73acf0b59d21cfb7d4",
+      "helper.c": "414ac705e0bf65e944e0c7eeb3b34997aceaaa6d637da0527f30b91a60636451",
+      "jsmn.h": "c04533e9181e1e33baceb0f55ac449b05145bb936e8c68cc77dfe0d8277514fb",
+      "main.c": "4f8535dc013d26d7d3f90c2b340c9adcf7c179e3afcaf4b64d51a90d96f780c8",
+      "unused.h": "e2780d03dc96f11919fe5856b9e3026bd1e1e76ec1a9612f789c4dd204b09b06"
+    },
+    "clean_exit_code": 0,
+    "trace_command": [
+      "strace",
+      "-ff",
+      "-s",
+      "4096",
+      "-o",
+      "/root/devops-students/241880496/DevOps-G16/work/e13-a2-H1-jsmn-e12-strace-20261121/baseline-full/trace/t",
+      "-e",
+      "trace=%file,%process",
+      "make",
+      "-p",
+      "app"
+    ],
+    "build_exit_code": 0,
+    "observed_targets": [
+      "app",
+      "helper.o",
+      "main.o"
+    ],
+    "artifacts": {
+      "actual_graph": "actual-graph.json",
+      "declared_graph": "declared-graph.json",
+      "processes": "processes.json",
+      "make_database": "make-db.txt",
+      "trace_directory": "trace"
+    },
+    "elapsed_ms": 138
+  },
+  "artifacts": [
+    {
+      "uri": "artifact://job-070b682748c64331afa1d7815439098e/baseline-full/actual-graph.json",
+      "sha256": "3020370b88329ae956f3e60beb96933ec33aec4aea64a9acd66149440015f626",
+      "bytes": 1443
+    },
+    {
+      "uri": "artifact://job-070b682748c64331afa1d7815439098e/baseline-full/findings.json",
+      "sha256": "ea095989bbbe10d569114d707745a8cd412fb5b1c7646ac78e632b9220dc9093",
+      "bytes": 1956
+    },
+    {
+      "uri": "artifact://job-070b682748c64331afa1d7815439098e/baseline-cache.json",
+      "sha256": "5e37b08c506b45f31b0527a526d9b3f3f2e30885ef52e83b517d198565e585c6",
+      "bytes": 2330
+    },
+    {
+      "uri": "artifact://job-070b682748c64331afa1d7815439098e/baseline-full/image-execution/01.json",
+      "sha256": "686ea0e11e71d3dc5f277bb87a0075cda5461362c02b7a7449480417d5fd44dc",
+      "bytes": 3950
+    }
+  ],
+  "image_id": "sha256:b34e18e15363ef86412b81a3d8800c7bc922714cfd1146be857ef0e1ecec10da"
+}

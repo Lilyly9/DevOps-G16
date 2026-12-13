@@ -1,0 +1,4 @@
+*.o
+imgpipe
+imgpipe.exe
+test-output.txt

@@ -1,0 +1,18 @@
+test_include_added_invalidates_cache (test_profile.ProfileTests.test_include_added_invalidates_cache) ... ok
+test_independent_known_edges (test_profile.ProfileTests.test_independent_known_edges) ... ok
+test_old_report_rejected (test_profile.ProfileTests.test_old_report_rejected) ... ok
+test_patch_preserves_redundant_dependency (test_profile.ProfileTests.test_patch_preserves_redundant_dependency) ... ok
+test_unchanged_reuses_both_targets (test_profile.ProfileTests.test_unchanged_reuses_both_targets) ... ok
+test_unsafe_dependency_rejected (test_profile.ProfileTests.test_unsafe_dependency_rejected) ... ok
+test_unsupported_configuration_rejected (test_profile.ProfileTests.test_unsupported_configuration_rejected) ... ok
+test_transitive_include_matches_full_scan (test_profile.StudentE10A.test_transitive_include_matches_full_scan) ... ok
+test_build_failure_keeps_original_makefile (test_profile.StudentE10B.test_build_failure_keeps_original_makefile) ... ok
+test_declaration_change_reuses_actual_graph (test_profile.StudentE8A.test_declaration_change_reuses_actual_graph) ... ok
+test_patch_keeps_recipe_bytes (test_profile.StudentE8B.test_patch_keeps_recipe_bytes) ... ok
+test_include_inside_header_invalidates (test_profile.StudentE9A.test_include_inside_header_invalidates) ... ok
+test_macro_style_patch_updates_definition (test_profile.StudentE9B.test_macro_style_patch_updates_definition) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.471s
+
+OK

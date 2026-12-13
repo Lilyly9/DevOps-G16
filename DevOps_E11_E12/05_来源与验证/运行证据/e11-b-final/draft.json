@@ -1,0 +1,89 @@
+{
+  "schema_version": "e11e12-1",
+  "job_id": "job-0de1a1a7aa214ac0888e1204d8b8c784",
+  "trace_id": "trace-765e89cea0c644abbfc5445c7342cfc5",
+  "kind": "draft",
+  "commit": "dbc6e56aad6b8615edac94c9f2f7fd6a84aa2890",
+  "status": "SUCCEEDED",
+  "data": {
+    "status": "SUCCEEDED",
+    "detector": "DRAFT_TEACHING_REPLAY",
+    "trace_id": "e6-b-c712714c64ab45a4991d7f69b02edd20",
+    "candidate_source": "Manual model response replay; no model/API call in this command",
+    "candidate_sha256": "c2f7a9f70caf44bbf4852a1c61e262203de9f28cd6fbe3aa2dec5adf6d34c6da",
+    "attempts": [
+      {
+        "iteration": 1,
+        "tag": "e6-draft-replay:c712714c64ab45a4991d7f69b02edd20-1",
+        "command": [
+          "docker",
+          "build",
+          "--progress=plain",
+          "-f",
+          "/mnt/e/Codex/DevOps+/course_e11_e12/DevOps_E11_E12/03_实验包/work/e11-b-final/draft-build/iter-01/Dockerfile",
+          "-t",
+          "e6-draft-replay:c712714c64ab45a4991d7f69b02edd20-1",
+          "/mnt/e/Codex/DevOps+/course_e11_e12/DevOps_E11_E12/03_实验包/work/e11-b-final/draft-build/project"
+        ],
+        "build_exit_code": 1,
+        "failure_class": "MISSING_MAKE"
+      },
+      {
+        "iteration": 2,
+        "tag": "e6-draft-replay:c712714c64ab45a4991d7f69b02edd20-2",
+        "command": [
+          "docker",
+          "build",
+          "--progress=plain",
+          "-f",
+          "/mnt/e/Codex/DevOps+/course_e11_e12/DevOps_E11_E12/03_实验包/work/e11-b-final/draft-build/iter-02/Dockerfile",
+          "-t",
+          "e6-draft-replay:c712714c64ab45a4991d7f69b02edd20-2",
+          "/mnt/e/Codex/DevOps+/course_e11_e12/DevOps_E11_E12/03_实验包/work/e11-b-final/draft-build/project"
+        ],
+        "build_exit_code": 0,
+        "image_id": "sha256:4ffa80f4783aaba59e67ce6629f16d8fc9e85e44759b62cb43bc2c76f069289e"
+      }
+    ],
+    "input_sha256": {
+      ".gitignore": "d7bfd39146ded6c9700eb81300e82345464db46cda1e775b8a114a811311bafe",
+      "Dockerfile.broken": "493f94f95181dd9f4cfb8f47beeed4bfd86e3395ab354742d1d201c409a3e745",
+      "Makefile": "9206301c23ce4cb93c3fc1434037e475cf69f53e132dc541f6028d05e30258b2",
+      "config.h": "ac32a92f4af359517c993d6e8583ea2d9b053c2ad171b4c602bc242894bd9696",
+      "extra.h": "5e20ae92639ee989af5638bd0308a6a86e71bdb4345f60b962ba9db7265e4f7c",
+      "helper.c": "90a60f959d215b0b91807c6dd2c94acf6684a9fe26629dc1591e9b2ea773d78c",
+      "main.c": "1e2e75d84a5a28f44438792dbb33ce888a09fad6597094d998ebaf34fa784312",
+      "unused.h": "3f7fec0991b34d614462e29b450c76638f07171936a12df337c578c2d1481b37"
+    },
+    "verification": {
+      "command": [
+        "docker",
+        "run",
+        "--rm",
+        "--network",
+        "none",
+        "--cpus",
+        "1",
+        "--memory",
+        "128m",
+        "--pids-limit",
+        "64",
+        "--cidfile",
+        "/mnt/e/Codex/DevOps+/course_e11_e12/DevOps_E11_E12/03_实验包/work/e11-b-final/draft-build/verify-container-id.txt",
+        "sha256:4ffa80f4783aaba59e67ce6629f16d8fc9e85e44759b62cb43bc2c76f069289e"
+      ],
+      "exit_code": 0,
+      "expected_output": "1",
+      "actual_output": "1\n",
+      "output_matches": true
+    },
+    "elapsed_ms": 4439
+  },
+  "artifacts": [
+    {
+      "uri": "artifact://job-0de1a1a7aa214ac0888e1204d8b8c784/draft-build/result.json",
+      "sha256": "386fc59f5c4ea7b2e57efd9672d06f8f08510dfc17b4edc6e5019433d838adc9",
+      "bytes": 2813
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+COMMIT 6346c0e58fa26858dbede5a9d84b0e21fe24d676
+{'case': 'header', 'repeat': 1, 'equal': True, 'incremental_s': 0.016134379024151713, 'full_s': 0.013172441977076232, 'reused': 0, 'refreshed': 2}
+{'case': 'header', 'repeat': 2, 'equal': True, 'incremental_s': 0.013160410977434367, 'full_s': 0.01290134503506124, 'reused': 0, 'refreshed': 2}
+{'case': 'header', 'repeat': 3, 'equal': True, 'incremental_s': 0.015173755993600935, 'full_s': 0.012359760992694646, 'reused': 0, 'refreshed': 2}
+{'case': 'header', 'repeat': 4, 'equal': True, 'incremental_s': 0.011886314954608679, 'full_s': 0.01285938499495387, 'reused': 0, 'refreshed': 2}
+{'case': 'header', 'repeat': 5, 'equal': True, 'incremental_s': 0.0122288609854877, 'full_s': 0.01322506699943915, 'reused': 0, 'refreshed': 2}
+HEADER_FIVE_REPEATS_PASS
+STEP_EXIT_CODE=0

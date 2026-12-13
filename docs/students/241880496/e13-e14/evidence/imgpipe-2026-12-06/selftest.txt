@@ -1,0 +1,39 @@
+imgpipe project self-test (2026-12-06)
+
+Repository: Lilyly9/DevOps-G16 (branch student/241880496/e13-e14)
+Project path: projects/imgpipe
+base   = aa072f033226b5fdf44ac2f36c4d135666378815
+target = 647ecf22951238ebbfc28f311a367732541b609f
+Upstream: nothings/stb stb_image.h v2.34 @ 1da9ade1e66195252114f5da497f244704a6c58d
+stb_image.h sha256 = dfc2aadda6295f67f677587773f25e5bf8c8ad427ed0db7c518525c91e72e020
+
+1. Profile validation (labs/e11e12/project_profile.py)
+   load_profile(projects/imgpipe) -> build_target imgpipe, test_target test,
+   expected value=1 edges=3242, header_change extra.h 1 -> 2 => value=1 edges=332
+   validate_sources(base commit archive) -> OK (base has no e12-profile.json)
+   HeaderChange.apply -> exactly one line changed
+
+2. BuildChecker/EChecker scan (labs/e8e10/lab.py scan with targets main.o/helper.o)
+   declared helper.o = helper.c filter.h stb_image.h sample_image.h
+   actual   helper.o = helper.c extra.h filter.h stb_image.h sample_image.h
+   findings: MISSING(helper.o, extra.h)
+   patch() -> direct style edit appended extra.h to the helper.o rule
+
+3. Native build (MinGW gcc 15.2, mingw32-make)
+   clean build -> value=1 edges=3242
+   extra.h changed to EDGE_DIVISOR 2 with the unpatched Makefile
+     -> make relinks only, helper.o not rebuilt -> value=1 edges=3242 (stale)
+   after applying repair patch -> helper.o rebuilt -> value=1 edges=332
+
+4. Docker validation (Docker Desktop 29.5.2)
+   docker build -f projects/imgpipe/candidate.Dockerfile -t imgpipe-selftest:local projects/imgpipe  -> SUCCEEDED
+   image id 6b568fc89cc3
+   docker run --rm imgpipe-selftest:local -> value=1 edges=3242
+   inside container:
+     make test -> value=1 edges=3242 (smoke passes)
+     sed EDGE_DIVISOR 1 -> 2, make imgpipe -> "make: 'imgpipe' is up to date." -> value=1 edges=3242
+     sed Makefile helper.o rule += extra.h, make imgpipe -> recompiles helper.o -> value=1 edges=332
+
+Result: project meets the E12 exchange shape and reproduces the missing-dependency scenario end to end.
+Not executed here: full run_e11e12.py E12 pipeline (needs the API host /course mount), make clean on this
+Windows host (recipe uses rm), and push/CI.
